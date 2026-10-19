@@ -8,9 +8,10 @@ permalink: /fi/terms/
 
 # Accent-sovelluksen käyttöehdot
 
-Voimassa: 8. lokakuuta 2026. Päivitetty viimeksi: 10. lokakuuta 2026.
 
 Nämä ehdot koskevat Reo Morishigen (森重 玲生, ‘kehittäjä’) tarjoaman Accent-sovelluksen (‘sovellus’) käyttöä. Lue ehdot ennen sovelluksen käyttöä.
+
+Päivitetty: 19. lokakuuta 2026
 
 ## 1. Ominaisuudet ja vaatimukset
 
@@ -28,17 +29,21 @@ Oikeudet sovellukseen tuotuihin materiaaleihin ja sommitelmiin säilyvät sinull
 
 Älä käytä sovellusta sovellettavan lain tai yleisen järjestyksen vastaisesti, loukkaa kolmannen osapuolen oikeuksia tai häiritse Sovelluksen tai siihen liittyvien palvelujen toimintaa tai turvallisuutta. Itse sovelluksen luvaton kopioiminen tai jakelu on kielletty. Tämä ei rajoita sovellettavan lain sallimaa toimintaa.
 
-## 4. Mainonta, suunniteltu mainokseton vaihtoehto ja ostot
+## 4. Apin sisäiset ostot
 
-Nykyinen versio on ilmainen käyttää, eikä siinä ole sovelluksen sisäisiä ostoksia tai tilauksia. Olet vastuussa internet- ja mobiilidatamaksuista.
+Mainosten poisto ja kokonaissuunnittelu ovat erillisiä kertaostoja. Hinnat soveltuvine veroineen näkyvät ennen ostoa. Ilmaistoiminnoissa on bannerimainoksia ilman mainosten poiston ostoa.
 
-Sovellus näyttää Google AdMob-bannerimainoksia käyttöliittymässään. Mainokset eivät sisälly widgetteihisi tai vietyihin kuviisi. Mainossisältö ja saatavuus riippuvat kolmannen osapuolen mainospalveluista; Kehittäjä ei takaa mainostetuille tuotteille tai palveluille. Maksullinen vaihtoehto mainosten piilottamiseen on suunniteltu, eikä sitä tällä hetkellä voi ostaa.
+Luo yhteensopivat taustakuvat ja widgetit koko Koti-valikkoon. Mainosten poisto myydään erikseen.
 
-Mainokseton vaihtoehto on suunniteltu sovelluksen sisäiseksi ostoksi Applen App Store -palvelussa. Ennen ostoa näytetään, mitä mainoksia vaihtoehto koskee, hinta veroineen, ostotyyppi ja sovellettavat ehdot. Kertaostos ilmoitetaan sellaiseksi. Jos tarjotaan tilaus, sen kesto, automaattisen uusimisen ehdot ja peruutustapa kerrotaan. Ostosten palauttaminen tai käyttö toisella laitteella riippuu ostoon käytetystä Apple Account -tilistä, ostotyypistä ja Applen toiminnoista.
+Piilota Accent-sovelluksen bannerimainokset. Kokonaissuunnittelu myydään erikseen.
 
-Lähetä hyvityspyynnöt Applen hyvityspalvelun kautta. Kehittäjä ei voi suoraan hyvittää App Store-maksuja. Hyvityskelpoisuus on Applen sovellettavien ehtojen alainen, eikä se rajoita oikeuksiasi sovellettavan lain mukaan.
+Molemmat ostot ovat pysyviä kertaostoja. Ei tilausta eikä automaattista uusimista.
 
-Jos mainosasetuksia muutetaan tai ostot otetaan käyttöön, nämä ehdot, Tietosuojakäytäntö ja sovelluksen Kaupallisten liiketoimien julkistaminen päivitetään vastaamaan todellista palvelua. Tarvittavat suostumukset ja käyttöoikeudet tarkistetaan.
+Maksu tehdään Applen App Storen kautta ja veloitetaan Apple-tililtäsi, kun vahvistat oston.
+
+Maksulliset toiminnot avautuvat Applen vahvistettua oston. Palauta ostot toisella laitteella samalla Apple-tilillä.
+
+Apple käsittelee hyvityspyynnöt ehtojensa mukaisesti. Kehittäjä ei voi hyvittää App Store -ostoja suoraan. Tämä ei rajoita lakisääteisiä oikeuksiasi.
 
 ## 5. Tallennus ja varmuuskopiot
 

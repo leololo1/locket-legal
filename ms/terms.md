@@ -8,9 +8,10 @@ permalink: /ms/terms/
 
 # Accent Syarat Penggunaan
 
-Berkuatkuasa: 8 Oktober 2026. Kemas kini terakhir: 10 Oktober 2026.
 
 Terma ini menetapkan syarat untuk menggunakan Accent ("Apl"), yang disediakan oleh Reo Morishige (森重 玲生, "Pembangun"). Sila baca syarat ini sebelum menggunakan Apl.
+
+Kemas kini terakhir: 19 Oktober 2026
 
 ## 1. Ciri dan keperluan
 
@@ -28,17 +29,21 @@ Hak untuk bahan dan reka bentuk yang diimport kekal dengan anda atau pemegang ha
 
 Jangan gunakan Apl yang melanggar undang-undang yang terpakai atau ketenteraman awam, melanggar hak pihak ketiga, atau mengganggu operasi atau keselamatan Apl atau perkhidmatan berkaitan. Penyalinan atau pengedaran semula Apl itu sendiri tanpa kebenaran adalah dilarang. Ini tidak menyekat aktiviti yang dibenarkan oleh undang-undang yang terpakai.
 
-## 4. Pengiklanan, pilihan bebas iklan yang dirancang dan pembelian
+## 4. Pembelian Dalam App
 
-Versi semasa adalah percuma untuk digunakan dan tidak mempunyai pembelian dalam apl atau langganan. Anda bertanggungjawab untuk sambungan internet dan caj data mudah alih.
+Pembuangan iklan dan penyelarasan menyeluruh ialah pembelian sekali sahaja yang berasingan. Harga termasuk cukai yang berkenaan dipaparkan sebelum pembelian. Ciri percuma memaparkan iklan sepanduk tanpa pembelian pembuangan iklan.
 
-Apl memaparkan iklan sepanduk Google AdMob dalam antara mukanya. Iklan tidak disertakan dalam widget anda atau imej yang dieksport. Kandungan dan ketersediaan pengiklanan bergantung pada perkhidmatan pengiklanan pihak ketiga; Pembangun tidak menjamin produk atau perkhidmatan yang diiklankan. Pilihan berbayar untuk menyembunyikan iklan telah dirancang dan tidak boleh dibeli pada masa ini.
+Cipta kertas dinding dan widget sepadan untuk seluruh Skrin Utama. Pembuangan iklan dijual berasingan.
 
-Pilihan bebas iklan dirancang sebagai pembelian dalam apl melalui App Store Apple. Sebelum pembelian, skrin pembelian akan memaparkan iklan yang akan dialih keluar oleh pilihan tersebut, harga termasuk cukai, jenis pembelian dan syarat yang berkenaan. Pembelian sekali sahaja akan dikenal pasti seperti itu. Jika langganan ditawarkan, tempohnya, syarat pembaharuan automatik dan kaedah pembatalan akan didedahkan. Memulihkan pembelian atau menggunakannya pada peranti lain akan bergantung pada Akaun Apple yang digunakan untuk pembelian, jenis pembelian dan mekanisme Apple.
+Sembunyikan iklan sepanduk dalam Accent. Penyelarasan menyeluruh dijual berasingan.
 
-Sila serahkan permintaan bayaran balik melalui perkhidmatan bayaran balik Apple. Pembangun tidak boleh membayar balik pembayaran App Store secara langsung. Kelayakan bayaran balik tertakluk kepada syarat terpakai Apple dan tidak menyekat hak anda di bawah undang-undang yang terpakai.
+Kedua-dua pembelian adalah kekal. Tiada langganan atau pembaharuan automatik.
 
-Apabila tetapan pengiklanan berubah atau pembelian diperkenalkan, syarat ini, Dasar Privasi dan Pendedahan Komersial dalam apl akan dikemas kini untuk menggambarkan perkhidmatan sebenar, dengan semakan persetujuan dan kebenaran yang diperlukan.
+Bayaran dibuat melalui App Store Apple dan dicaj kepada Akaun Apple apabila anda mengesahkan pembelian.
+
+Ciri berbayar tersedia selepas Apple mengesahkan pembelian. Pulihkan pembelian pada peranti lain dengan Akaun Apple yang sama.
+
+Apple mengendalikan bayaran balik mengikut terma yang berkenaan. Pembangun tidak boleh membayar balik pembelian App Store secara terus. Hak anda di sisi undang-undang tidak terjejas.
 
 ## 5. Storan dan sandaran
 

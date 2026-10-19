@@ -7,15 +7,16 @@ permalink: /en/privacy/
 
 # Accent Privacy Policy
 
-Effective: October 8, 2026. Last updated: October 10, 2026.
 
 Reo Morishige (森重 玲生, the "Developer") describes below how information is handled in Accent (the "App").
+
+Last updated: October 19, 2026
 
 ## 1. Overview
 
 The App creates widgets from photo cutouts, text, and handwritten drawings. Photos are processed and designs are stored on your device. The App has no account registration feature or feature that sends photos, materials, or designs to a server operated by the Developer.
 
-The App includes Google AdMob banner ads and Google's User Messaging Platform (UMP) for advertising consent. A paid ad-free option is planned and cannot currently be purchased.
+Remove Ads and Total Coordination are separate one-time purchases. Prices including applicable taxes are shown before purchase. Free features display banner ads unless Remove Ads is purchased.
 
 ## 2. Information used on your device
 
@@ -63,11 +64,9 @@ At launch, the App requests an updated consent status from UMP and displays a co
 - [Google Mobile Ads SDK data disclosure for iOS](https://developers.google.com/admob/ios/privacy/data-disclosure)
 - [Personalized and non-personalized ads](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Purchase information for the planned ad-free option
+## 7. Purchases
 
-Purchases are planned to be processed through Apple's App Store in a version that introduces the ad-free option. Apple handles payment information; the Developer does not obtain credit card numbers. The App is expected to handle product identifiers and transaction or entitlement information needed to enable the option, verify purchase status, and restore purchases.
-
-The conditions of the option will be shown before purchase. Disabling ads does not delete advertising information already transmitted or stop Apple's purchase processing, device backups, or similar services. Before purchases are introduced, this policy will be updated to describe the actual implementation's storage and transmission of purchase information.
+Apple handles payments. Accent uses product identifiers and verified purchase history to unlock paid features and restore purchases on your device. The developer does not receive your credit card number or send purchase history to a developer-operated server. Removing ads stops new ad requests, but does not delete information already sent to advertising services.
 
 ## 8. Saving and sharing images
 

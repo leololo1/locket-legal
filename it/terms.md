@@ -8,9 +8,10 @@ permalink: /it/terms/
 
 # Accent Condizioni d'uso
 
-Validità: 8 ottobre 2026. Ultimo aggiornamento: 10 ottobre 2026.
 
 I presenti termini stabiliscono le condizioni per l'utilizzo di Accent (l'"App"), fornita da Reo Morishige (森重 玲生, lo "Sviluppatore"). Si prega di leggerli prima di utilizzare l'App.
+
+Ultimo aggiornamento: 19 ottobre 2026
 
 ## 1. Caratteristiche e requisiti
 
@@ -28,17 +29,21 @@ I diritti sui materiali e sui design importati rimangono di proprietà dell'uten
 
 Non utilizzare l’app per violare la legge applicabile o l’ordine pubblico, i diritti di terzi, oppure per interferire con il funzionamento o la sicurezza dell’app o dei servizi correlati. È vietata la copia o la ridistribuzione non autorizzata dell’app stessa. Ciò non limita le attività consentite dalla legge applicabile.
 
-## 4. Pubblicità, opzione senza pubblicità pianificata e acquisti
+## 4. Acquisti in-app
 
-La versione attuale è gratuita e non prevede acquisti o abbonamenti in-app. Sei responsabile della connessione Internet e dei costi dei dati mobili.
+Rimozione pubblicità e coordinamento totale sono acquisti singoli separati. I prezzi con le imposte applicabili sono mostrati prima dell’acquisto. Senza rimozione pubblicità, le funzioni gratuite mostrano banner pubblicitari.
 
-L'App visualizza banner pubblicitari Google AdMob all'interno della sua interfaccia. Gli annunci non sono inclusi nei widget o nelle immagini esportate. Il contenuto e la disponibilità della pubblicità dipendono dai servizi pubblicitari di terze parti; lo sviluppatore non garantisce i prodotti o servizi pubblicizzati. È prevista un'opzione a pagamento per nascondere gli annunci che al momento non può essere acquistata.
+Crea sfondi e widget coordinati per tutta la schermata Home. Rimozione pubblicità venduta separatamente.
 
-L'opzione senza pubblicità è prevista come acquisto in-app tramite App Store di Apple. Prima dell'acquisto, la schermata di acquisto mostrerà quali annunci verranno rimossi dall’opzione, il prezzo comprensivo di imposte, la tipologia di acquisto e le condizioni applicabili. Un acquisto una tantum verrà identificato come tale. Se viene offerto un abbonamento, verranno divulgati il ​​periodo, le condizioni di rinnovo automatico e il metodo di cancellazione. Il ripristino degli acquisti o il loro utilizzo su un altro dispositivo dipenderà dall'Account Apple utilizzato per l'acquisto, dalla tipologia di acquisto e dai meccanismi di Apple.
+Nascondi i banner pubblicitari in Accent. Il coordinamento totale è venduto separatamente.
 
-Inviare richieste di rimborso tramite il servizio rimborsi di Apple. Lo sviluppatore non può rimborsare direttamente i pagamenti App Store. L'idoneità al rimborso è soggetta alle condizioni applicabili di Apple e non limita i tuoi diritti ai sensi della legge applicabile.
+Entrambi sono acquisti permanenti, senza abbonamento né rinnovo automatico.
 
-Quando vengono modificate le impostazioni pubblicitarie o vengono introdotti acquisti, questi termini, l'Informativa sulla privacy e l'Informativa commerciale in-app verranno aggiornati per riflettere il servizio effettivo, con eventuali controlli di consenso e autorizzazione richiesti.
+Il pagamento avviene tramite l’App Store di Apple e viene addebitato al tuo Apple Account alla conferma dell’acquisto.
+
+Le funzioni a pagamento sono disponibili dopo la conferma di Apple. Ripristina gli acquisti su un altro dispositivo con lo stesso Apple Account.
+
+Apple gestisce i rimborsi secondo le proprie condizioni. Lo sviluppatore non può rimborsare direttamente gli acquisti App Store. I tuoi diritti di legge restano validi.
 
 ## 5. Archiviazione e backup
 

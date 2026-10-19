@@ -8,9 +8,10 @@ permalink: /hr/terms/
 
 # Uvjeti korištenja aplikacije Accent
 
-Na snazi: 8. listopada 2026. Zadnje ažuriranje: 10. listopada 2026.
 
 Ovi uvjeti uređuju korištenje aplikacije Accent („Aplikacija”), koju pruža Reo Morishige (森重 玲生, „Razvojni programer”). Pročitajte ih prije korištenja aplikacije.
+
+Zadnje ažuriranje: 19. listopada 2026.
 
 ## 1. Značajke i zahtjevi
 
@@ -28,17 +29,21 @@ Prava na uvezene materijale i dizajne ostaju vama ili izvornom nositelju prava. 
 
 Nemojte koristiti Aplikaciju u suprotnosti s primjenjivim zakonom ili javnim redom, kršiti prava trećih strana ili ometati rad ili sigurnost Aplikacije ili povezanih usluga. Zabranjeno je neovlašteno kopiranje ili redistribucija same aplikacije. Ovo ne ograničava aktivnosti dopuštene važećim zakonom.
 
-## 4. Oglašavanje, planirana opcija bez oglasa i kupnje
+## 4. Kupnje u aplikaciji
 
-Trenutna verzija je besplatna za korištenje i nema kupnje unutar aplikacije ili pretplate. Vi ste odgovorni za troškove internetske veze i mobilnih podataka.
+Uklanjanje oglasa i cjelovito uređenje zasebne su jednokratne kupnje. Cijene s primjenjivim porezima prikazuju se prije kupnje. Bez uklanjanja oglasa besplatne značajke prikazuju natpisne oglase.
 
-Aplikacija prikazuje Google AdMob banner oglase unutar svog sučelja. Oglasi nisu uključeni u vaše widgete ili izvezene slike. Sadržaj i dostupnost oglašavanja ovise o uslugama oglašavanja trećih strana; Programer ne jamči za reklamirane proizvode ili usluge. Plaćena opcija za skrivanje oglasa je planirana i trenutno se ne može kupiti.
+Izradite usklađene pozadine i widgete za cijeli početni zaslon. Uklanjanje oglasa prodaje se zasebno.
 
-Opcija bez oglasa planirana je kao kupnja unutar aplikacije putem Appleove trgovine App Store. Prije kupnje prikazat će se koje oglase opcija uklanja, cijena s porezom, vrsta kupnje i primjenjivi uvjeti. Jednokratna kupnja bit će izričito označena. Ako se ponudi pretplata, bit će objavljeni njezino trajanje, uvjeti automatskog obnavljanja i način otkazivanja. Obnova kupnji ili njihova uporaba na drugom uređaju ovisit će o Apple Account računu korištenom za kupnju, vrsti kupnje i Appleovim mehanizmima.
+Sakrijte natpisne oglase u Accentu. Cjelovito uređenje prodaje se zasebno.
 
-Zahtjeve za povrat novca podnesite putem Appleove usluge za povrat. Razvojni programer ne može izravno vratiti uplate iz trgovine App Store. Mogućnost povrata podliježe primjenjivim Appleovim uvjetima i ne ograničava vaša zakonska prava.
+Obje su kupnje trajne. Bez pretplate i automatske obnove.
 
-Kada se promijene postavke oglasa ili uvedu kupnje, ovi uvjeti, Pravila o privatnosti i Objava komercijalne transakcije u aplikaciji ažurirat će se u skladu sa stvarnom uslugom, uz potrebne provjere pristanka i dopuštenja.
+Plaćanje se odvija putem Appleova App Storea i naplaćuje se s vašeg Apple računa kada potvrdite kupnju.
+
+Plaćene značajke dostupne su nakon Appleove potvrde kupnje. Obnovite kupnje na drugom uređaju s istim Apple računom.
+
+Apple obrađuje povrate prema svojim uvjetima. Razvojni programer ne može izravno vratiti novac za kupnje u App Storeu. Vaša zakonska prava ostaju očuvana.
 
 ## 5. Pohrana i sigurnosne kopije
 

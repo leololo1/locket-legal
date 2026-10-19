@@ -8,9 +8,10 @@ permalink: /nl-NL/terms/
 
 # Gebruiksvoorwaarden van Accent
 
-Van kracht sinds: 8 oktober 2026. Laatst bijgewerkt: 10 oktober 2026.
 
 Deze voorwaarden regelen het gebruik van Accent (de ‘App’), aangeboden door Reo Morishige (森重 玲生, de ‘Ontwikkelaar’). Lees ze voordat u de App gebruikt.
+
+Laatst bijgewerkt: 19 oktober 2026
 
 ## 1. Kenmerken en vereisten
 
@@ -28,17 +29,21 @@ De rechten op geïmporteerde materialen en ontwerpen blijven bij u of bij de oor
 
 Gebruik de App niet in strijd met de toepasselijke wetgeving of de openbare orde, maak geen inbreuk op de rechten van derden of interfereer met de werking of veiligheid van de App of gerelateerde diensten. Het ongeoorloofd kopiëren of herdistribueren van de App zelf is verboden. Dit beperkt de activiteiten die zijn toegestaan ​​door de toepasselijke wetgeving niet.
 
-## 4. Adverteren, de geplande advertentievrije optie en aankopen
+## 4. In-app-aankopen
 
-De huidige versie is gratis te gebruiken en kent geen in-app aankopen of abonnementen. U bent verantwoordelijk voor de kosten voor de internetverbinding en mobiele data.
+Advertenties verwijderen en totale coördinatie zijn aparte eenmalige aankopen. Prijzen inclusief toepasselijke belastingen worden vóór aankoop getoond. Zonder advertentieverwijdering tonen gratis functies banneradvertenties.
 
-De app geeft Google AdMob-banneradvertenties weer binnen de interface. Advertenties zijn niet opgenomen in uw widgets of geëxporteerde afbeeldingen. Advertentie-inhoud en beschikbaarheid zijn afhankelijk van advertentiediensten van derden; de Ontwikkelaar geeft geen garantie voor de geadverteerde producten of diensten. Een betaalde optie om advertenties te verbergen is gepland en kan momenteel niet worden gekocht.
+Maak bijpassende achtergronden en widgets voor je hele beginscherm. Advertenties verwijderen is apart verkrijgbaar.
 
-De advertentievrije optie is gepland als in-app-aankoop via Apples App Store. Vóór de aankoop toont het aankoopscherm op welke advertenties de optie betrekking heeft, de prijs inclusief belastingen, het aankooptype en de toepasselijke voorwaarden. Een eenmalige aankoop wordt als zodanig aangeduid. Als een abonnement wordt aangeboden, worden de looptijd, voorwaarden voor automatische verlenging en opzegmethode vermeld. Het herstellen van aankopen of gebruik op een ander apparaat hangt af van de Apple Account die voor de aankoop is gebruikt, het aankooptype en de mechanismen van Apple.
+Verberg banneradvertenties in Accent. Totale coördinatie is apart verkrijgbaar.
 
-Dien restitutieverzoeken in via de restitutieservice van Apple. De ontwikkelaar kan App Store-betalingen niet rechtstreeks terugbetalen. Of u in aanmerking komt voor restitutie is onderworpen aan de toepasselijke voorwaarden van Apple en beperkt uw rechten op grond van de toepasselijke wetgeving niet.
+Beide aankopen zijn permanent. Geen abonnement of automatische verlenging.
 
-Wanneer advertentie-instellingen veranderen of aankopen worden ingevoerd, worden deze voorwaarden, het Privacybeleid en de Openbaarmaking van commerciële transacties in de App aangepast aan de daadwerkelijke dienst. Vereiste toestemming en machtigingen worden daarbij gecontroleerd.
+Betaling verloopt via de App Store van Apple. Je Apple Account wordt belast zodra je de aankoop bevestigt.
+
+Betaalde functies zijn beschikbaar na bevestiging door Apple. Herstel aankopen op een ander apparaat met hetzelfde Apple Account.
+
+Apple behandelt terugbetalingen volgens de toepasselijke voorwaarden. De ontwikkelaar kan App Store-aankopen niet rechtstreeks terugbetalen. Je wettelijke rechten blijven gelden.
 
 ## 5. Opslag en back-ups
 

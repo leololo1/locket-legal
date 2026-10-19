@@ -8,15 +8,16 @@ permalink: /nl-NL/privacy/
 
 # Privacybeleid van Accent
 
-Van kracht sinds: 8 oktober 2026. Laatst bijgewerkt: 10 oktober 2026.
 
 Reo Morishige (森重 玲生, de "Ontwikkelaar") beschrijft hieronder hoe informatie wordt verwerkt in Accent (de "App").
+
+Laatst bijgewerkt: 19 oktober 2026
 
 ## 1. Overzicht
 
 De App maakt widgets van uitgeknipte fotomotieven, tekst en handgetekende illustraties. Foto's worden op uw apparaat verwerkt en ontwerpen worden daar opgeslagen. De App biedt geen accountregistratie of functie die foto's, materialen of ontwerpen naar een server van de Ontwikkelaar verstuurt.
 
-De app bevat Google AdMob-banneradvertenties en het User Messaging Platform (UMP) van Google voor advertentietoestemming. Er is een betaalde advertentievrije optie gepland die momenteel niet kan worden gekocht.
+Advertenties verwijderen en totale coördinatie zijn aparte eenmalige aankopen. Prijzen inclusief toepasselijke belastingen worden vóór aankoop getoond. Zonder advertentieverwijdering tonen gratis functies banneradvertenties.
 
 ## 2. Informatie die op uw apparaat wordt gebruikt
 
@@ -70,11 +71,9 @@ Bij het starten vraagt de App UMP om een actuele toestemmingsstatus en toont zo 
 
 - [Gepersonaliseerde en niet-gepersonaliseerde advertenties](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Aankoopinformatie voor de geplande advertentievrije optie
+## 7. In-app-aankopen
 
-Aankopen zullen naar verwachting worden verwerkt via Apple's App Store in een versie die de advertentievrije optie introduceert. Apple verwerkt betalingsinformatie; de Ontwikkelaar verkrijgt geen creditcardnummers. Er wordt verwacht dat de app product-ID's en transactie- of rechteninformatie verwerkt die nodig is om de optie in te schakelen, de aankoopstatus te verifiëren en aankopen te herstellen.
-
-De voorwaarden van de optie worden vóór aankoop getoond. Als u advertenties uitschakelt, wordt de advertentie-informatie die al is verzonden niet verwijderd en worden de aankoopverwerking, back-ups van apparaten of soortgelijke diensten van Apple niet stopgezet. Voordat aankopen worden geïntroduceerd, wordt dit beleid bijgewerkt om de opslag en verzending van aankoopinformatie tijdens de daadwerkelijke implementatie te beschrijven.
+Apple verwerkt betalingen. Accent gebruikt productcodes en de geverifieerde aankoopgeschiedenis op je apparaat om betaalde functies te activeren en aankopen te herstellen. De ontwikkelaar ontvangt geen creditcardnummer en stuurt de geschiedenis niet naar een eigen server. Advertenties verwijderen stopt nieuwe advertentieverzoeken, maar wist geen eerder verzonden informatie.
 
 ## 8. Afbeeldingen opslaan en delen
 

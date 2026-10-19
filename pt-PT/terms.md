@@ -8,9 +8,10 @@ permalink: /pt-PT/terms/
 
 # Accent — Termos de Utilização
 
-Em vigor: 8 de outubro de 2026. Última atualização: 10 de outubro de 2026.
 
 Estes termos estabelecem as condições de utilização do Accent (a "Aplicação"), fornecida por Reo Morishige (森重 玲生, o "Programador"). Por favor, leia-os antes de utilizar a aplicação.
+
+Última atualização: 19 de outubro de 2026
 
 ## 1. Características e requisitos
 
@@ -28,17 +29,21 @@ Os direitos sobre os materiais e designs importados permanecem consigo ou com o 
 
 Não utilize a aplicação para violar a lei aplicável ou a ordem pública, infringir direitos de terceiros ou interferir com o funcionamento ou a segurança da aplicação ou dos serviços relacionados. É proibido copiar ou redistribuir a própria aplicação sem autorização. Isto não restringe as atividades permitidas pela lei aplicável.
 
-## 4. Publicidade, a opção planeada sem anúncios e compras
+## 4. Compras no app
 
-A versão atual é de utilização gratuita e não tem compras ou subscrições na aplicação. É responsável pela ligação à Internet e pelas tarifas de dados móveis.
+A remoção de anúncios e a coordenação total são compras únicas separadas. Os preços com impostos aplicáveis são exibidos antes da compra. As funções gratuitas mostram banners se a remoção de anúncios não for comprada.
 
-A aplicação exibe banners Google AdMob na sua interface. Os anúncios não são incluídos nos seus widgets ou imagens exportadas. O conteúdo e a disponibilidade da publicidade dependem de serviços de publicidade de terceiros; o Programador não garante os produtos ou serviços anunciados. Uma opção paga para ocultar anúncios está planeada e não pode ser adquirida no momento.
+Crie papéis de parede e widgets combinando para toda a ecrã principal. A remoção de anúncios é vendida separadamente.
 
-A opção sem anúncios está planeada como uma compra dentro da aplicação através da App Store da Apple. Antes da compra, o ecrã de compra mostrará quais anúncios serão removidos pela opção, o preço com impostos, o tipo de compra e as condições aplicáveis. Uma compra única será identificada como tal. Caso seja oferecida uma subscrição, serão divulgados o seu período, condições de renovação automática e forma de cancelamento. Restaurar compras ou utilizá-las noutro dispositivo dependerá da Conta Apple utilizada para a compra, do tipo de compra e dos mecanismos da Apple.
+Oculte os banners de anúncios no Accent. A coordenação total é vendida separadamente.
 
-Envie pedidos de reembolso através do serviço de reembolso da Apple. O Programador não pode reembolsar diretamente os pagamentos App Store. A elegibilidade para reembolso está sujeita às condições aplicáveis ​​da Apple e não restringe os seus direitos ao abrigo da lei aplicável.
+Ambas são compras permanentes, sem subscrição nem renovação automática.
 
-Quando as definições de publicidade são alteradas ou são introduzidas compras, estes termos, a Política de Privacidade e a Divulgação Comercial na aplicação serão atualizados para refletir o serviço real, com quaisquer verificações de consentimento e permissão necessárias.
+O pagamento é feito pela App Store da Apple e cobrado da sua Conta Apple ao confirmar a compra.
+
+As funções pagas ficam disponíveis após a confirmação da Apple. Restaure as compras em outro dispositivo com a mesma Conta Apple.
+
+A Apple processa reembolsos conforme os seus termos. O desenvolvedor não pode reembolsar compras da App Store diretamente. Seus direitos legais permanecem válidos.
 
 ## 5. Armazenamento e cópias de segurança
 

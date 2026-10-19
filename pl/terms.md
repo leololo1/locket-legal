@@ -8,9 +8,10 @@ permalink: /pl/terms/
 
 # Accent Warunki użytkowania
 
-Obowiązuje od: 8 października 2026 r. Ostatnia aktualizacja: 10 października 2026 r.
 
 Niniejsze warunki określają warunki korzystania z Accent („Aplikacja”), dostarczanej przez Reo Morishige (森重 玲生, „Programista”). Prosimy o zapoznanie się z nimi przed skorzystaniem z Aplikacji.
+
+Ostatnia aktualizacja: 19 października 2026
 
 ## 1. Funkcje i wymagania
 
@@ -28,17 +29,21 @@ Prawa do importowanych materiałów i projektów pozostają przy Tobie lub pierw
 
 Nie wolno korzystać z Aplikacji naruszając obowiązujące prawo lub porządek publiczny, naruszać prawa osób trzecich lub ingerować w działanie lub bezpieczeństwo Aplikacji lub usług z nią związanych. Nieautoryzowane kopiowanie lub redystrybucja samej Aplikacji jest zabronione. Nie ogranicza to działań dozwolonych obowiązującymi przepisami prawa.
 
-## 4. Reklama, planowana opcja bez reklam i zakupy
+## 4. Zakupy w aplikacji
 
-Aktualna wersja jest bezpłatna i nie zawiera zakupów ani subskrypcji w aplikacji. Ponosisz odpowiedzialność za opłaty za połączenie internetowe i komórkową transmisję danych.
+Usuwanie reklam i pełna aranżacja to oddzielne zakupy jednorazowe. Ceny z odpowiednimi podatkami są widoczne przed zakupem. Bez zakupu usuwania reklam bezpłatne funkcje wyświetlają banery reklamowe.
 
-Aplikacja wyświetla banery reklamowe Google AdMob w swoim interfejsie. Reklamy nie są uwzględniane w widżetach ani eksportowanych obrazach. Treść i dostępność reklam zależą od usług reklamowych stron trzecich; Deweloper nie gwarantuje reklamowanych produktów lub usług. Planowana jest płatna opcja ukrywania reklam, której obecnie nie można kupić.
+Twórz pasujące tapety i widżety dla całego ekranu początkowego. Usuwanie reklam jest sprzedawane oddzielnie.
 
-Opcja bez reklam planowana jest jako zakup w aplikacji za pośrednictwem App Store firmy Apple. Przed zakupem na ekranie zakupu zostaną wyświetlone informacje o reklamach usuwanych przez tę opcję, cena zawierająca podatek, rodzaj zakupu i obowiązujące warunki. Zakup jednorazowy zostanie oznaczony jako taki. Jeżeli zaoferowana zostanie subskrypcja, zostanie ujawniony jej okres, warunki automatycznego przedłużenia i sposób anulowania. Przywracanie zakupów lub używanie ich na innym urządzeniu będzie zależeć od konta Apple użytego do zakupu, rodzaju zakupu i mechanizmów Apple.
+Ukryj banery reklamowe w Accent. Pełna aranżacja jest sprzedawana oddzielnie.
 
-Prosimy o przesyłanie wniosków o zwrot pieniędzy za pośrednictwem usługi zwrotu pieniędzy firmy Apple. Deweloper nie może bezpośrednio zwracać płatności App Store. Uprawnienie do zwrotu podlega obowiązującym warunkom Apple i nie ogranicza Twoich praw wynikających z obowiązującego prawa.
+Oba zakupy są bezterminowe. Bez subskrypcji i automatycznego odnawiania.
 
-W przypadku zmiany ustawień reklamowych lub wprowadzenia zakupów niniejsze warunki, Polityka prywatności i Informacje handlowe w aplikacji zostaną zaktualizowane, aby odzwierciedlały rzeczywistą usługę, po wszelkich wymaganych kontrolach zgód i pozwoleń.
+Płatność odbywa się przez App Store Apple. Twoje konto Apple zostanie obciążone po potwierdzeniu zakupu.
+
+Płatne funkcje są dostępne po potwierdzeniu zakupu przez Apple. Odtwórz zakupy na innym urządzeniu z tym samym kontem Apple.
+
+Apple rozpatruje zwroty zgodnie ze swoimi warunkami. Deweloper nie może bezpośrednio zwracać płatności za zakupy w App Store. Twoje prawa ustawowe pozostają bez zmian.
 
 ## 5. Przechowywanie i kopie zapasowe
 

@@ -8,9 +8,10 @@ permalink: /tr/terms/
 
 # Accent Kullanım Koşulları
 
-Geçerlilik Tarihi: 8 Ekim 2026. Son güncelleme tarihi: 10 Ekim 2026.
 
 Bu şartlar, Reo Morishige (森重 玲生, "Geliştirici") tarafından sağlanan Accent'nin ("Uygulama") kullanımına ilişkin koşulları belirler. Lütfen Uygulamayı kullanmadan önce bunları okuyun.
+
+Son güncelleme: 19 Ekim 2026
 
 ## 1. Özellikler ve gereksinimler
 
@@ -28,17 +29,21 @@ Fotoğrafları, görselleri veya metni kullanmadan önce lütfen telif hakların
 
 Uygulamayı yürürlükteki kanunları veya kamu düzenini ihlal edecek şekilde kullanmayın, üçüncü taraf haklarını ihlal etmeyin veya Uygulamanın veya ilgili hizmetlerin çalışmasına veya güvenliğine müdahale etmeyin. Uygulamanın kendisinin izinsiz kopyalanması veya yeniden dağıtılması yasaktır. Bu, yürürlükteki yasaların izin verdiği faaliyetleri kısıtlamaz.
 
-## 4. Reklamcılık, planlanan reklamsız seçenek ve satın alma işlemleri
+## 4. Uygulama İçi Satın Almalar
 
-Mevcut sürümün kullanımı ücretsizdir ve uygulama içi satın alma veya abonelik yoktur. İnternet bağlantısı ve mobil veri ücretlerinden siz sorumlusunuz.
+Reklam kaldırma ve bütünsel düzenleme ayrı tek seferlik satın almalardır. Geçerli vergileri içeren fiyatlar satın almadan önce gösterilir. Reklam kaldırma alınmadığında ücretsiz özelliklerde banner reklamlar gösterilir.
 
-Uygulama, arayüzünde Google AdMob banner reklamlarını görüntüler. Reklamlar araç takımlarınıza veya dışa aktarılan görsellerinize dahil edilmez. Reklam içeriği ve kullanılabilirliği üçüncü taraf reklam hizmetlerine bağlıdır; Geliştirici, reklamı yapılan ürün veya hizmetleri garanti etmez. Reklamları gizlemek için ücretli bir seçenek planlanmıştır ve şu anda satın alınamamaktadır.
+Tüm Ana Ekranınız için uyumlu duvar kâğıtları ve araç takımları oluşturun. Reklam kaldırma ayrı satılır.
 
-Reklamsız seçenek, Apple'ın App Store aracılığıyla uygulama içi satın alma olarak planlanıyor. Satın almadan önce, satın alma ekranında seçeneğin kaldıracağı reklamlar, vergi dahil fiyat, satın alma türü ve geçerli koşullar gösterilir. Tek seferlik bir satın alma bu şekilde tanımlanacaktır. Abonelik teklif edilmesi durumunda süresi, otomatik yenileme koşulları ve iptal yöntemi açıklanacaktır. Satın alınan öğelerin geri yüklenmesi veya başka bir aygıtta kullanılması, satın alma için kullanılan Apple Hesabına, satın alma türüne ve Apple'ın mekanizmalarına bağlı olacaktır.
+Accent içindeki banner reklamları gizleyin. Bütünsel düzenleme ayrı satılır.
 
-Lütfen geri ödeme taleplerinizi Apple'ın geri ödeme hizmeti aracılığıyla gönderin. Geliştirici, App Store ödemelerini doğrudan iade edemez. Geri ödemeye uygunluk, Apple'ın geçerli koşullarına tabidir ve geçerli yasalar kapsamındaki haklarınızı kısıtlamaz.
+İki satın alma da kalıcıdır. Abonelik veya otomatik yenileme yoktur.
 
-Reklam ayarları değiştiğinde veya satın alma işlemleri başlatıldığında, bu şartlar, Gizlilik Politikası ve uygulama içi Ticari Açıklama, gerekli onay ve izin kontrolleriyle birlikte gerçek hizmeti yansıtacak şekilde güncellenecektir.
+Ödeme Apple’ın App Store’u üzerinden yapılır ve satın almayı onayladığınızda Apple Hesabınıza yansıtılır.
+
+Ücretli özellikler Apple satın almayı doğruladığında açılır. Aynı Apple Hesabıyla başka bir aygıtta satın almaları geri yükleyin.
+
+İadeleri Apple kendi koşullarına göre değerlendirir. Geliştirici App Store satın almalarını doğrudan iade edemez. Yasal haklarınız saklıdır.
 
 ## 5. Depolama ve yedeklemeler
 

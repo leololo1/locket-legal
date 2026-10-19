@@ -8,9 +8,10 @@ permalink: /ca/terms/
 
 # Condicions d'ús de Accent
 
-En vigor: 8 d'octubre de 2026. Última actualització: 10 d'octubre de 2026.
 
 Aquests termes estableixen les condicions per utilitzar Accent (l'"Aplicació"), proporcionades per Reo Morishige (森重 玲生, el "Desenvolupador"). Si us plau, llegiu-los abans d'utilitzar l'aplicació.
+
+Última actualització: 19 d’octubre de 2026
 
 ## 1. Característiques i requisits
 
@@ -28,17 +29,21 @@ Els drets sobre els materials i dissenys importats continuen sent vostres o dels
 
 No utilitzeu l'aplicació per infringir la legislació aplicable o l'ordre públic, vulnerar drets de tercers ni interferir en el funcionament o la seguretat de l'aplicació o dels serveis relacionats. Es prohibeix copiar o redistribuir l'aplicació sense autorització. Això no restringeix les activitats permeses per la legislació aplicable.
 
-## 4. Publicitat, l'opció sense anuncis prevista i compres
+## 4. Compres integrades
 
-La versió actual és gratuïta i no té compres ni subscripcions a l'aplicació. Sou responsable de les despeses de connexió a Internet i dades mòbils.
+L’eliminació d’anuncis i la coordinació total són compres úniques separades. Els preus amb els impostos aplicables es mostren abans de comprar. Sense comprar l’eliminació d’anuncis, les funcions gratuïtes mostren bàners.
 
-L'aplicació mostra anuncis de bàner Google AdMob a la seva interfície. Els anuncis no s'inclouen als vostres widgets ni a les imatges exportades. El contingut i la disponibilitat de la publicitat depenen dels serveis de publicitat de tercers; el Desenvolupador no garanteix els productes o serveis anunciats. S'ha previst una opció de pagament per ocultar anuncis i actualment no es pot comprar.
+Crea fons i ginys a joc per a tota la pantalla d’inici. L’eliminació d’anuncis es ven per separat.
 
-Es preveu oferir l'opció sense anuncis com a compra integrada a través de l'App Store d'Apple. Abans de comprar, la pantalla indicarà quins anuncis cobreix l'opció, el preu amb impostos inclosos, el tipus de compra i les condicions aplicables. Si és una compra única, s'indicarà expressament. Si s'ofereix una subscripció, se n'indicaran la durada, les condicions de renovació automàtica i el mètode de cancel·lació. La restauració de compres o l'ús en un altre dispositiu dependran de l'Apple Account utilitzat per comprar, del tipus de compra i dels mecanismes d'Apple.
+Amaga els bàners publicitaris de l’Accent. La coordinació total es ven per separat.
 
-Envieu les sol·licituds de reemborsament mitjançant el servei d'Apple. El desenvolupador no pot reemborsar directament els pagaments de l'App Store. El dret a reemborsament està subjecte a les condicions aplicables d'Apple i no restringeix els vostres drets legals.
+Totes dues compres són permanents. Sense subscripció ni renovació automàtica.
 
-Quan canviïn els ajustos publicitaris o s'introdueixin compres, aquestes condicions, la Política de privadesa i la Divulgació de transaccions comercials de l'aplicació s'actualitzaran per reflectir el servei real, amb les comprovacions de consentiment i permisos que siguin necessàries.
+El pagament es fa a través de l’App Store d’Apple i es carrega al teu compte d’Apple en confirmar la compra.
+
+Les funcions de pagament s’activen quan Apple confirma la compra. Restaura les compres en un altre dispositiu amb el mateix compte d’Apple.
+
+Apple gestiona els reemborsaments segons les seves condicions. El desenvolupador no pot reemborsar directament les compres de l’App Store. Això no limita els teus drets legals.
 
 ## 5. Emmagatzematge i còpies de seguretat
 

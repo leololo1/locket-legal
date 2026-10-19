@@ -8,15 +8,16 @@ permalink: /ca/privacy/
 
 # Política de privadesa de Accent
 
-En vigor: 8 d'octubre de 2026. Última actualització: 10 d'octubre de 2026.
 
 Reo Morishige (森重 玲生, el "Desenvolupador") descriu a continuació com es gestiona la informació a Accent (l'"Aplicació").
+
+Última actualització: 19 d’octubre de 2026
 
 ## 1. Visió general
 
 L'aplicació crea ginys a partir de retalls de fotos, text i dibuixos a mà. Les fotos es processen i els dissenys s'emmagatzemen al dispositiu. L'aplicació no ofereix registre de compte ni cap funció per enviar fotos, materials o dissenys a un servidor gestionat pel desenvolupador.
 
-L'aplicació inclou anuncis de bàner Google AdMob i la plataforma de missatgeria d'usuari (UMP) de Google per al consentiment publicitari. Es preveu una opció de pagament sense anuncis i actualment no es pot comprar.
+L’eliminació d’anuncis i la coordinació total són compres úniques separades. Els preus amb els impostos aplicables es mostren abans de comprar. Sense comprar l’eliminació d’anuncis, les funcions gratuïtes mostren bàners.
 
 ## 2. Informació utilitzada al dispositiu
 
@@ -70,11 +71,9 @@ En iniciar-se, l'aplicació demana a UMP l'estat de consentiment actualitzat i m
 
 - [Anuncis personalitzats i no personalitzats](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informació de compra per a l'opció sense anuncis prevista
+## 7. Compres integrades
 
-Es preveu processar les compres a través de l'App Store d'Apple en la versió que introdueixi l'opció sense anuncis. Apple gestiona les dades de pagament; el desenvolupador no obté números de targeta de crèdit. Es preveu que l'aplicació tracti identificadors de producte i informació de transaccions o drets de compra necessaris per activar l'opció, comprovar l'estat de la compra i restaurar les compres.
-
-Les condicions de l'opció es mostraran abans de la compra. La desactivació dels anuncis no elimina la informació publicitària que ja s'ha transmès ni atura el processament de compres, les còpies de seguretat del dispositiu o serveis similars d'Apple. Abans d'introduir les compres, aquesta política s'actualitzarà per descriure l'emmagatzematge i la transmissió de la informació de compra de la implementació real.
+Apple processa els pagaments. L’Accent utilitza identificadors de producte i l’historial verificat al dispositiu per activar funcions de pagament i restaurar compres. El desenvolupador no rep números de targeta ni envia l’historial a un servidor propi. Eliminar anuncis atura les noves sol·licituds publicitàries, però no esborra la informació ja enviada.
 
 ## 8. Desar i compartir imatges
 

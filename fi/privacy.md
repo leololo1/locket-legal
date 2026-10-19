@@ -8,15 +8,16 @@ permalink: /fi/privacy/
 
 # Accent-sovelluksen tietosuojakäytäntö
 
-Voimassa: 8. lokakuuta 2026. Päivitetty viimeksi: 10. lokakuuta 2026.
 
 Reo Morishige (森重 玲生, ‘kehittäjä’) kuvaa alla, miten tietoja käsitellään Accent-sovelluksessa (‘sovellus’).
+
+Päivitetty: 19. lokakuuta 2026
 
 ## 1. Yleiskatsaus
 
 Sovellus luo widgetejä valokuvista irrotetuista kohteista, tekstistä ja käsin tehdyistä piirroksista. Valokuvat käsitellään ja sommitelmat tallennetaan omalla laitteellasi. Sovelluksessa ei ole tilin rekisteröintiä tai toimintoa, joka lähettää kuvia, materiaaleja tai sommitelmia kehittäjän ylläpitämälle palvelimelle.
 
-Sovellus sisältää Google AdMob-bannerimainoksia ja Googlen User Messaging Platformin (UMP) mainonnan suostumusta varten. Maksullinen mainokseton vaihtoehto on suunniteltu, eikä sitä tällä hetkellä voi ostaa.
+Mainosten poisto ja kokonaissuunnittelu ovat erillisiä kertaostoja. Hinnat soveltuvine veroineen näkyvät ennen ostoa. Ilmaistoiminnoissa on bannerimainoksia ilman mainosten poiston ostoa.
 
 ## 2. Laitteessa käytetyt tiedot
 
@@ -70,11 +71,9 @@ Käynnistyksen yhteydessä sovellus pyytää UMP:ltä ajantasaisen suostumustila
 
 - [Personoidut ja personoimattomat mainokset](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Ostotiedot suunnitellusta mainoksettomasta vaihtoehdosta
+## 7. Apin sisäiset ostot
 
-Ostokset on tarkoitus käsitellä Applen App Store:n kautta versiossa, jossa on mainokseton vaihtoehto. Apple käsittelee maksutiedot; Kehittäjä ei saa luottokorttien numeroita. Sovelluksen odotetaan käsittelevän tuotetunnisteita ja tapahtuma- tai käyttöoikeustietoja, joita tarvitaan vaihtoehdon mahdollistamiseksi, ostotilan tarkistamiseksi ja ostosten palauttamiseksi.
-
-Vaihtoehdon ehdot näytetään ennen ostoa. Mainosten poistaminen käytöstä ei poista jo lähetettyjä mainostietoja eikä pysäytä Applen ostojen käsittelyä, laitteiden varmuuskopiointia tai vastaavia palveluja. Ennen ostojen käyttöönottoa tämä käytäntö päivitetään kuvaamaan ostotietojen tallennusta ja välitystä toteutettavassa versiossa.
+Apple käsittelee maksut. Accent käyttää laitteessasi tuotetunnuksia ja vahvistettua ostohistoriaa maksullisten toimintojen avaamiseen ja ostojen palauttamiseen. Kehittäjä ei saa korttinumeroita eikä lähetä ostohistoriaa omalle palvelimelleen. Mainosten poisto lopettaa uudet mainospyynnöt, mutta ei poista aiemmin lähetettyjä tietoja.
 
 ## 8. Kuvien tallentaminen ja jakaminen
 

@@ -8,15 +8,16 @@ permalink: /hu/privacy/
 
 # Accent Adatvédelmi szabályzat
 
-Hatályos: 2026. október 8. Utolsó frissítés: 2026. október 10.
 
 Reo Morishige (森重 玲生, a "Fejlesztő") az alábbiakban ismerteti, hogyan kezeli az információkat a Accent (az "alkalmazás").
+
+Utoljára frissítve: 2026. október 19.
 
 ## 1. Áttekintés
 
 Az alkalmazás widgeteket hoz létre fotókivágásokból, szövegekből és kézzel írt rajzokból. A fényképeket a rendszer feldolgozza, és a terveket az eszközön tárolja. Az alkalmazás nem rendelkezik fiókregisztrációs funkcióval, vagy olyan funkcióval, amely fényképeket, anyagokat vagy terveket küldene a Fejlesztő által üzemeltetett szerverre.
 
-Az alkalmazás tartalmazza a Google AdMob szalaghirdetéseket és a Google felhasználói üzenetküldő platformját (UMP) a hirdetési hozzájáruláshoz. Fizetős hirdetésmentes opciót terveznek, és jelenleg nem vásárolható meg.
+A reklámok eltávolítása és a teljes összeállítás külön egyszeri vásárlás. Az árak az alkalmazandó adókkal együtt vásárlás előtt láthatók. Reklámeltávolítás nélkül az ingyenes funkciók szalaghirdetéseket jelenítenek meg.
 
 ## 2. Az eszközön használt információk
 
@@ -70,11 +71,9 @@ Indításkor az alkalmazás frissített hozzájárulási állapotot kér az UMP-
 
 - [Személyre szabott és nem személyre szabott hirdetések](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Vásárlási információ a tervezett hirdetésmentes opcióhoz
+## 7. Alkalmazáson belüli vásárlások
 
-A vásárlásokat a tervek szerint az Apple App Store áruházán keresztül bonyolítják le, egy olyan verzióban, amely bevezeti a hirdetésmentes lehetőséget. Az Apple kezeli a fizetési információkat; a Fejlesztő nem kap hitelkártyaszámokat. Az alkalmazás várhatóan kezelni fogja az opció engedélyezéséhez, a vásárlás állapotának ellenőrzéséhez és a vásárlások visszaállításához szükséges termékazonosítókat és tranzakciós vagy jogosultsági információkat.
-
-Az opció feltételei a vásárlás előtt kerülnek bemutatásra. A hirdetések letiltása nem törli a már továbbított hirdetési információkat, és nem állítja le az Apple vásárlások feldolgozását, az eszközök biztonsági mentését vagy hasonló szolgáltatásait. A vásárlások bevezetése előtt ezt a szabályzatot frissítjük, hogy leírja a vásárlási információk tényleges megvalósításának tárolását és továbbítását.
+A fizetéseket az Apple kezeli. Az Accent a termékazonosítókat és az ellenőrzött vásárlási előzményeket az eszközödön használja a fizetős funkciók aktiválásához és a vásárlások visszaállításához. A fejlesztő nem kap kártyaszámokat, és nem küldi az előzményeket saját szerverre. A reklámok eltávolítása leállítja az új reklámkéréseket, de nem törli a már elküldött adatokat.
 
 ## 8. Képek mentése és megosztása
 

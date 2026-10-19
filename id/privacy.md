@@ -8,15 +8,16 @@ permalink: /id/privacy/
 
 # Accent Kebijakan Privasi
 
-Berlaku: 8 Oktober 2026. Terakhir diperbarui: 10 Oktober 2026.
 
 Reo Morishige (森重 玲生, "Pengembang") menjelaskan di bawah ini bagaimana informasi ditangani di Accent ("Aplikasi").
+
+Terakhir diperbarui: 19 Oktober 2026
 
 ## 1. Ikhtisar
 
 Aplikasi ini membuat widget dari potongan foto, teks, dan gambar tulisan tangan. Foto diproses dan desain disimpan di perangkat Anda. Aplikasi tidak memiliki fitur pendaftaran akun atau fitur yang mengirimkan foto, materi, atau desain ke server yang dioperasikan oleh Pengembang.
 
-Aplikasi ini mencakup iklan banner Google AdMob dan Platform Pesan Pengguna (UMP) Google untuk persetujuan periklanan. Opsi berbayar bebas iklan direncanakan dan saat ini tidak dapat dibeli.
+Hapus Iklan dan Koordinasi Total merupakan pembelian sekali bayar yang terpisah. Harga termasuk pajak yang berlaku ditampilkan sebelum pembelian. Fitur gratis menampilkan iklan banner jika Hapus Iklan tidak dibeli.
 
 ## 2. Informasi yang digunakan pada perangkat Anda
 
@@ -70,11 +71,9 @@ Saat peluncuran, Aplikasi meminta status persetujuan yang diperbarui dari UMP da
 
 - [Iklan yang dipersonalisasi dan tidak dipersonalisasi](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informasi pembelian untuk opsi bebas iklan yang direncanakan
+## 7. Pembelian Dalam App
 
-Pembelian rencananya akan diproses melalui App Store Apple dalam versi yang memperkenalkan opsi bebas iklan. Apple menangani informasi pembayaran; Pengembang tidak memperoleh nomor kartu kredit. Aplikasi ini diharapkan menangani pengidentifikasi produk dan informasi transaksi atau hak yang diperlukan untuk mengaktifkan opsi, memverifikasi status pembelian, dan memulihkan pembelian.
-
-Ketentuan opsi akan ditampilkan sebelum pembelian. Menonaktifkan iklan tidak menghapus informasi iklan yang telah dikirimkan atau menghentikan pemrosesan pembelian Apple, pencadangan perangkat, atau layanan serupa. Sebelum pembelian diperkenalkan, kebijakan ini akan diperbarui untuk menjelaskan penyimpanan dan pengiriman informasi pembelian sesuai implementasi sebenarnya.
+Apple memproses pembayaran. Accent menggunakan ID produk dan riwayat pembelian terverifikasi di perangkat untuk membuka fitur berbayar dan memulihkan pembelian. Pengembang tidak menerima nomor kartu atau mengirim riwayat ke server sendiri. Penghapusan iklan menghentikan permintaan iklan baru, tetapi tidak menghapus informasi yang sudah dikirim.
 
 ## 8. Menyimpan dan berbagi gambar
 

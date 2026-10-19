@@ -8,15 +8,16 @@ permalink: /ro/privacy/
 
 # Accent Politica de confidențialitate
 
-În vigoare: 8 octombrie 2026. Ultima actualizare: 10 octombrie 2026.
 
 Reo Morishige (森重 玲生, „Dezvoltatorul”) descrie mai jos modul în care sunt gestionate informațiile în Accent („Aplicația”).
+
+Ultima actualizare: 19 octombrie 2026
 
 ## 1. Prezentare generală
 
 Aplicația creează widgeturi din decupaje foto, text și desene scrise de mână. Fotografiile sunt procesate și modelele sunt stocate pe dispozitivul dvs. Aplicația nu are nicio funcție de înregistrare a contului sau caracteristică care trimite fotografii, materiale sau modele către un server operat de Dezvoltator.
 
-Aplicația include anunțuri banner Google AdMob și Platforma de mesagerie pentru utilizatori (UMP) Google pentru consimțământul publicitar. Este planificată o opțiune plătită fără anunțuri și nu poate fi achiziționată în prezent.
+Eliminarea reclamelor și coordonarea totală sunt achiziții unice separate. Prețurile cu taxele aplicabile sunt afișate înainte de cumpărare. Funcțiile gratuite afișează bannere fără achiziția eliminării reclamelor.
 
 ## 2. Informații utilizate pe dispozitivul dvs
 
@@ -70,11 +71,9 @@ La lansare, aplicația solicită o stare actualizată a consimțământului de l
 
 - [Anunțuri personalizate și nepersonalizate](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informații despre achiziții pentru opțiunea planificată fără reclame
+## 7. Achiziții în aplicație
 
-Achizițiile sunt planificate să fie procesate prin App Store de la Apple într-o versiune care introduce opțiunea fără anunțuri. Apple se ocupă de informațiile de plată; Dezvoltatorul nu obține numere de card de credit. Se așteaptă ca Aplicația să gestioneze identificatorii de produse și informațiile despre tranzacții sau drepturi necesare pentru a activa opțiunea, a verifica starea achiziției și a restabili achizițiile.
-
-Condițiile opțiunii vor fi afișate înainte de cumpărare. Dezactivarea reclamelor nu șterge informațiile publicitare deja transmise și nici nu oprește procesarea achizițiilor Apple, backup-urile dispozitivelor sau servicii similare. Înainte de introducerea achizițiilor, această politică va fi actualizată pentru a descrie stocarea și transmiterea informațiilor de achiziție în implementarea efectivă.
+Apple procesează plățile. Accent folosește identificatorii produselor și istoricul verificat al cumpărăturilor de pe dispozitiv pentru a activa funcții plătite și a restaura achiziții. Dezvoltatorul nu primește numere de card și nu trimite istoricul unui server propriu. Eliminarea reclamelor oprește cererile noi, dar nu șterge informațiile deja trimise.
 
 ## 8. Salvarea și partajarea imaginilor
 

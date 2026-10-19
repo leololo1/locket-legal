@@ -8,15 +8,16 @@ permalink: /de-DE/privacy/
 
 # Accent Datenschutzerklärung
 
-Gültig seit: 8. Oktober 2026. Zuletzt aktualisiert: 10. Oktober 2026.
 
 Reo Morishige (森重 玲生, der „Entwickler“) beschreibt nachfolgend den Umgang mit Informationen in Accent (der „App“).
+
+Zuletzt aktualisiert: 19. Oktober 2026
 
 ## 1. Überblick
 
 Die App erstellt Widgets aus freigestellten Fotos, Text und handschriftlichen Zeichnungen. Fotos werden auf deinem Gerät verarbeitet und Designs dort gespeichert. Die App bietet weder eine Kontoregistrierung noch eine Funktion, die Fotos, Materialien oder Designs an einen vom Entwickler betriebenen Server sendet.
 
-Die App enthält Google AdMob-Bannerwerbung und Googles User Messaging Platform (UMP) für die Einwilligung in Werbung. Eine kostenpflichtige werbefreie Option ist geplant und kann derzeit nicht gekauft werden.
+Werbeentfernung und Gesamtgestaltung sind separate Einmalkäufe. Preise einschließlich anfallender Steuern werden vor dem Kauf angezeigt. Ohne Werbeentfernung zeigen kostenlose Funktionen Bannerwerbung.
 
 ## 2. Auf deinem Gerät verwendete Informationen
 
@@ -70,11 +71,9 @@ Beim Start fragt die App bei UMP den aktuellen Einwilligungsstatus ab und zeigt 
 
 - [Personalisierte und nicht personalisierte Werbung](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Kaufinformationen zur geplanten werbefreien Option
+## 7. In-App-Käufe
 
-Käufe sollen in einer Version, die die werbefreie Option einführt, über Apples App Store abgewickelt werden. Apple verarbeitet Zahlungsinformationen; der Entwickler erhält keine Kreditkartennummern. Voraussichtlich verarbeitet die App Produktkennungen sowie Transaktions- oder Berechtigungsinformationen, die zum Aktivieren der Option, Prüfen des Kaufstatus und Wiederherstellen von Käufen erforderlich sind.
-
-Die Bedingungen der Option werden vor dem Kauf angezeigt. Das Abschalten von Werbung löscht keine bereits übermittelten Werbeinformationen und beendet weder Apples Kaufabwicklung noch Gerätesicherungen oder ähnliche Dienste. Bevor Käufe eingeführt werden, wird diese Erklärung aktualisiert, um die Speicherung und Übermittlung von Kaufinformationen in der tatsächlichen Implementierung zu beschreiben.
+Apple verarbeitet Zahlungen. Accent verwendet Produktkennungen und den verifizierten Kaufverlauf auf deinem Gerät, um kostenpflichtige Funktionen freizuschalten und Käufe wiederherzustellen. Der Entwickler erhält keine Kreditkartennummer und sendet den Kaufverlauf nicht an einen eigenen Server. Die Werbeentfernung stoppt neue Werbeanfragen, löscht jedoch keine bereits übermittelten Informationen.
 
 ## 8. Speichern und Teilen von Bildern
 

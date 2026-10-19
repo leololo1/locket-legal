@@ -8,9 +8,10 @@ permalink: /sv/terms/
 
 # Accent Användarvillkor
 
-Gäller: 8 oktober 2026. Senast uppdaterad: 10 oktober 2026.
 
 Dessa villkor anger villkoren för att använda Accent ("Appen"), tillhandahållen av Reo Morishige (森重 玲生, "Utvecklaren"). Läs dem innan du använder appen.
+
+Senast uppdaterad: 19 oktober 2026
 
 ## 1. Funktioner och krav
 
@@ -28,17 +29,21 @@ Rättigheterna till importerade material och designer kvarstår hos dig eller de
 
 Använd inte appen för att bryta mot tillämplig lag eller allmän ordning, göra intrång i tredje parts rättigheter eller störa driften eller säkerheten för appen eller relaterade tjänster. Otillåten kopiering eller vidare distribution av själva appen är förbjuden. Detta begränsar inte aktiviteter som är tillåtna enligt tillämplig lag.
 
-## 4. Reklam, det planerade annonsfria alternativet och köp
+## 4. Köp inuti appen
 
-Den aktuella versionen är gratis att använda och har inga köp i appar eller prenumerationer. Du ansvarar för internetuppkoppling och mobildataavgifter.
+Annonsborttagning och helhetsdesign är separata engångsköp. Priser inklusive tillämpliga skatter visas före köpet. Gratisfunktioner visar bannerannonser om annonsborttagning inte köps.
 
-Appen visar Google AdMob-bannerannonser i sitt gränssnitt. Annonser ingår inte i dina widgetar eller exporterade bilder. Annonsinnehåll och tillgänglighet beror på tredjepartsannonseringstjänster; Utvecklaren garanterar inte de annonserade produkterna eller tjänsterna. Ett betalalternativ för att dölja annonser är planerat och kan för närvarande inte köpas.
+Skapa matchande bakgrunder och widgetar för hela hemskärmen. Borttagning av annonser säljs separat.
 
-Det annonsfria alternativet är planerat som ett köp i appen genom Apples App Store. Före köpet visar köpskärmen vilka annonser alternativet tar bort, priset inklusive skatter, köptyp och tillämpliga villkor. Om det är ett engångsköp framgår det. Om en prenumeration erbjuds kommer dess period, villkor för automatisk förnyelse och uppsägningsmetod att anges. Att återställa köp eller använda dem på en annan enhet beror på vilket Apple-konto som används för köpet, köptypen och Apples mekanismer.
+Dölj bannerannonser i Accent. Helhetsdesign säljs separat.
 
-Vänligen skicka återbetalningsbegäranden via Apples återbetalningstjänst. Utvecklaren kan inte direkt återbetala App Store-betalningar. Återbetalningsberättigande är föremål för Apples tillämpliga villkor och begränsar inte dina rättigheter enligt tillämplig lag.
+Båda köpen är permanenta. Ingen prenumeration eller automatisk förnyelse.
 
-När annonsinställningarna ändras eller köp införs kommer dessa villkor, integritetspolicyn och den kommersiella informationen i appen att uppdateras för att återspegla den faktiska tjänsten, med eventuella samtyckes- och tillståndskontroller.
+Betalning sker via Apples App Store och debiteras ditt Apple-konto när du bekräftar köpet.
+
+Betalfunktioner blir tillgängliga när Apple bekräftar köpet. Återställ köp på en annan enhet med samma Apple-konto.
+
+Apple hanterar återbetalningar enligt sina villkor. Utvecklaren kan inte återbetala App Store-köp direkt. Dina lagstadgade rättigheter påverkas inte.
 
 ## 5. Lagring och säkerhetskopior
 

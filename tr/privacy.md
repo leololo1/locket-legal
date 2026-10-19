@@ -8,15 +8,16 @@ permalink: /tr/privacy/
 
 # Accent Gizlilik Politikası
 
-Geçerlilik Tarihi: 8 Ekim 2026. Son güncelleme tarihi: 10 Ekim 2026.
 
 Reo Morishige (森重 玲生, "Geliştirici") aşağıda bilgilerin Accent'de ("Uygulama") nasıl işlendiğini açıklamaktadır.
+
+Son güncelleme: 19 Ekim 2026
 
 ## 1. Genel Bakış
 
 Uygulama, arka planı kaldırılmış fotoğraflar, metin ve elle çizilmiş resimlerden araç takımları oluşturur. Fotoğraflar cihazınızda işlenir ve tasarımlar cihazınızda saklanır. Hesap kaydı özelliği yoktur. Fotoğrafları, malzemeleri veya tasarımları Geliştiricinin işlettiği bir sunucuya gönderen bir özellik de yoktur.
 
-Uygulama, Google AdMob banner reklamları ve reklam izni için Google'ın Kullanıcı Mesajlaşma Platformunu (UMP) içerir. Ücretli, reklamsız bir seçenek planlanmıştır ve şu anda satın alınamamaktadır.
+Reklam kaldırma ve bütünsel düzenleme ayrı tek seferlik satın almalardır. Geçerli vergileri içeren fiyatlar satın almadan önce gösterilir. Reklam kaldırma alınmadığında ücretsiz özelliklerde banner reklamlar gösterilir.
 
 ## 2. Cihazınızda kullanılan bilgiler
 
@@ -70,11 +71,9 @@ Uygulama başlatıldığında, UMP'den güncellenmiş bir izin durumu talep eder
 
 - [Kişiselleştirilmiş ve kişiselleştirilmemiş reklamlar](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Planlanan reklamsız seçenek için satın alma bilgileri
+## 7. Uygulama İçi Satın Almalar
 
-Satın alma işlemlerinin, reklamsız seçeneği sunan bir sürümde Apple'ın App Store aracılığıyla işlenmesi planlanıyor. Ödeme bilgilerini Apple yönetir; Geliştirici kredi kartı numaralarını almaz. Uygulamanın, seçeneği etkinleştirmek, satın alma durumunu doğrulamak ve satın alma işlemlerini geri yüklemek için gereken ürün tanımlayıcıları ve işlem veya yetki bilgilerini işlemesi bekleniyor.
-
-Seçeneğin koşulları satın almadan önce gösterilecektir. Reklamları devre dışı bırakmak, halihazırda iletilen reklam bilgilerini silmez veya Apple'ın satın alma işlemlerini, cihaz yedeklemelerini veya benzer hizmetlerini durdurmaz. Satın almalar uygulamaya konmadan önce bu politika, fiili uygulamanın satın alma bilgilerinin saklanmasını ve iletilmesini açıklayacak şekilde güncellenecektir.
+Ödemeleri Apple işler. Accent, ücretli özellikleri açmak ve satın almaları geri yüklemek için aygıtınızdaki ürün kimliklerini ve doğrulanmış satın alma geçmişini kullanır. Geliştirici kart numaranızı almaz ve geçmişi kendi sunucusuna göndermez. Reklam kaldırma yeni reklam isteklerini durdurur ancak önceden gönderilen bilgileri silmez.
 
 ## 8. Görüntüleri kaydetme ve paylaşma
 

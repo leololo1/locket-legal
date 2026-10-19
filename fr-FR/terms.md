@@ -8,9 +8,10 @@ permalink: /fr-FR/terms/
 
 # Conditions d’utilisation de Accent
 
-Entrée en vigueur : 8 octobre 2026. Dernière mise à jour : 10 octobre 2026.
 
 Ces conditions définissent les modalités d’utilisation de Accent (l’« App »), proposée par Reo Morishige (森重 玲生, le « Développeur »). Veuillez les lire avant d’utiliser l’App.
+
+Dernière mise à jour : 19 octobre 2026
 
 ## 1. Fonctionnalités et exigences
 
@@ -28,17 +29,21 @@ Les droits sur les éléments importés et les modèles restent les vôtres ou c
 
 N’utilisez pas l’App en violation du droit applicable ou de l’ordre public, pour porter atteinte aux droits de tiers ou pour perturber le fonctionnement ou la sécurité de l’App ou des services associés. Toute copie ou redistribution non autorisée de l’App elle-même est interdite. Cette disposition ne restreint pas les activités autorisées par le droit applicable.
 
-## 4. Publicité, option sans publicité prévue et achats
+## 4. Achats intégrés
 
-La version actuelle est gratuite et ne propose ni achat intégré ni abonnement. Les frais de connexion Internet et de données mobiles sont à votre charge.
+La suppression des publicités et la coordination globale sont deux achats uniques distincts. Le prix, taxes comprises, est affiché avant l’achat. Les fonctions gratuites affichent des bannières sans l’achat de suppression des publicités.
 
-L’App affiche des bannières publicitaires Google AdMob dans son interface. Elles ne figurent pas dans vos widgets ou images exportées. Le contenu et la disponibilité des annonces dépendent de services publicitaires tiers ; le Développeur ne garantit pas les produits ou services annoncés. Une option payante pour masquer les annonces est prévue et ne peut pas être achetée actuellement.
+Créez des fonds d’écran et widgets assortis pour tout votre écran d’accueil. Suppression des publicités vendue séparément.
 
-L’option sans publicité est prévue comme achat intégré via l’App Store d’Apple. Avant l’achat, l’écran d’achat indiquera les annonces couvertes par l’option, le prix toutes taxes comprises, le type d’achat et les conditions applicables. Un achat unique sera identifié comme tel. Si un abonnement est proposé, sa durée, ses conditions de renouvellement automatique et son mode de résiliation seront indiqués. La restauration des achats ou leur utilisation sur un autre appareil dépendra du compte Apple utilisé pour l’achat, du type d’achat et des mécanismes d’Apple.
+Masquez les bannières publicitaires dans Accent. La coordination globale est vendue séparément.
 
-Adressez les demandes de remboursement au service de remboursement d’Apple. Le Développeur ne peut pas rembourser directement les paiements de l’App Store. L’admissibilité au remboursement dépend des conditions applicables d’Apple et ne restreint pas vos droits au titre du droit applicable.
+Les deux achats sont définitifs, sans abonnement ni renouvellement automatique.
 
-Lorsque les paramètres publicitaires changeront ou que des achats seront introduits, ces conditions, la Politique de confidentialité et les Informations relatives aux transactions commerciales dans l’App seront mises à jour pour refléter le service réel, avec les vérifications de consentement et d’autorisation requises.
+Le paiement passe par l’App Store d’Apple et est débité de votre compte Apple à la confirmation de l’achat.
+
+Les fonctions payantes sont accessibles après confirmation par Apple. Restaurez vos achats sur un autre appareil avec le même compte Apple.
+
+Apple traite les demandes de remboursement selon ses conditions. Le développeur ne peut pas rembourser directement les achats App Store. Vos droits légaux restent applicables.
 
 ## 5. Stockage et sauvegardes
 

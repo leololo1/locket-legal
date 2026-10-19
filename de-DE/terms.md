@@ -8,9 +8,10 @@ permalink: /de-DE/terms/
 
 # Accent Nutzungsbedingungen
 
-Gültig seit: 8. Oktober 2026. Zuletzt aktualisiert: 10. Oktober 2026.
 
 Diese Bedingungen regeln die Nutzung von Accent (der „App“), bereitgestellt von Reo Morishige (森重 玲生, der „Entwickler“). Bitte lies sie vor der Nutzung der App.
+
+Zuletzt aktualisiert: 19. Oktober 2026
 
 ## 1. Funktionen und Voraussetzungen
 
@@ -28,17 +29,21 @@ Die Rechte an importierten Materialien und Designs verbleiben bei dir oder den u
 
 Verwende die App nicht entgegen geltendem Recht oder der öffentlichen Ordnung, verletze keine Rechte Dritter und beeinträchtige nicht den Betrieb oder die Sicherheit der App oder verbundener Dienste. Unbefugtes Kopieren oder Weiterverbreiten der App selbst ist untersagt. Gesetzlich erlaubte Tätigkeiten werden dadurch nicht eingeschränkt.
 
-## 4. Werbung, die geplante werbefreie Option und Käufe
+## 4. In-App-Käufe
 
-Die aktuelle Version ist kostenlos und enthält keine In-App-Käufe oder Abonnements. Kosten für Internetverbindung und mobile Daten trägst du selbst.
+Werbeentfernung und Gesamtgestaltung sind separate Einmalkäufe. Preise einschließlich anfallender Steuern werden vor dem Kauf angezeigt. Ohne Werbeentfernung zeigen kostenlose Funktionen Bannerwerbung.
 
-Die App zeigt Google AdMob-Bannerwerbung innerhalb ihrer Benutzeroberfläche. Deine Widgets und exportierten Bilder enthalten keine Werbung. Werbeinhalte und deren Verfügbarkeit hängen von externen Werbediensten ab; der Entwickler übernimmt keine Gewähr für beworbene Produkte oder Dienstleistungen. Eine kostenpflichtige Option zum Ausblenden von Werbung ist geplant und kann derzeit nicht gekauft werden.
+Gestalte passende Hintergrundbilder und Widgets für deinen gesamten Home-Bildschirm. Werbeentfernung separat erhältlich.
 
-Die werbefreie Option ist als In-App-Kauf über Apples App Store geplant. Vor dem Kauf zeigt der Kaufbildschirm, welche Werbung die Option abdeckt, den Preis einschließlich Steuern, die Art des Kaufs und die geltenden Bedingungen. Ein einmaliger Kauf wird als solcher gekennzeichnet. Falls ein Abonnement angeboten wird, werden Laufzeit, Bedingungen der automatischen Verlängerung und Kündigungsmethode offengelegt. Die Wiederherstellung von Käufen oder ihre Nutzung auf einem anderen Gerät hängt vom beim Kauf verwendeten Apple Account, der Art des Kaufs und den Funktionen von Apple ab.
+Blende Bannerwerbung in Accent aus. Die Gesamtgestaltung ist separat erhältlich.
 
-Bitte beantrage Rückerstattungen über Apples Erstattungsdienst. Der Entwickler kann App Store-Zahlungen nicht direkt erstatten. Der Anspruch auf Erstattung richtet sich nach Apples geltenden Bedingungen und schränkt deine gesetzlichen Rechte nicht ein.
+Beide Käufe sind dauerhaft. Kein Abonnement und keine automatische Verlängerung.
 
-Wenn Werbeeinstellungen geändert oder Käufe eingeführt werden, werden diese Bedingungen, die Datenschutzerklärung und die Angaben zu kommerziellen Transaktionen in der App an den tatsächlichen Dienst angepasst. Erforderliche Einwilligungen und Berechtigungen werden dabei geprüft.
+Die Zahlung erfolgt über Apples App Store. Dein Apple Account wird bei der Kaufbestätigung belastet.
+
+Kostenpflichtige Funktionen sind nach Apples Kaufbestätigung verfügbar. Käufe lassen sich mit demselben Apple Account auf einem anderen Gerät wiederherstellen.
+
+Apple bearbeitet Erstattungen nach seinen geltenden Bedingungen. Der Entwickler kann App-Store-Käufe nicht direkt erstatten. Deine gesetzlichen Rechte bleiben unberührt.
 
 ## 5. Speicherung und Sicherung
 

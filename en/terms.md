@@ -7,9 +7,10 @@ permalink: /en/terms/
 
 # Accent Terms of Use
 
-Effective: October 8, 2026. Last updated: October 10, 2026.
 
 These terms set out the conditions for using Accent (the "App"), provided by Reo Morishige (森重 玲生, the "Developer"). Please read them before using the App.
+
+Last updated: October 19, 2026
 
 ## 1. Features and requirements
 
@@ -27,17 +28,21 @@ Rights to imported materials and designs remain with you or the original rights 
 
 Do not use the App in violation of applicable law or public order, infringe third-party rights, or interfere with the operation or security of the App or related services. Unauthorized copying or redistribution of the App itself is prohibited. This does not restrict activities permitted by applicable law.
 
-## 4. Advertising, the planned ad-free option, and purchases
+## 4. Purchases
 
-The current version is free to use and has no in-app purchases or subscriptions. You are responsible for internet connection and mobile data charges.
+Remove Ads and Total Coordination are separate one-time purchases. Prices including applicable taxes are shown before purchase. Free features display banner ads unless Remove Ads is purchased.
 
-The App displays Google AdMob banner ads within its interface. Ads are not included in your widgets or exported images. Advertising content and availability depend on third-party advertising services; the Developer does not guarantee the advertised products or services. A paid option to hide ads is planned and cannot currently be purchased.
+Create matching wallpapers and widgets for your whole Home Screen. Ad removal is sold separately.
 
-The ad-free option is planned as an in-app purchase through Apple's App Store. Before purchase, the purchase screen will show the ads covered by the option, the tax-inclusive price, purchase type, and applicable conditions. A one-time purchase will be identified as such. If a subscription is offered, its period, automatic renewal conditions, and cancellation method will be disclosed. Restoring purchases or using them on another device will depend on the Apple Account used for purchase, the purchase type, and Apple's mechanisms.
+Hide banner ads throughout Accent. Total Coordination is sold separately.
 
-Please submit refund requests through Apple's refund service. The Developer cannot directly refund App Store payments. Refund eligibility is subject to Apple's applicable conditions and does not restrict your rights under applicable law.
+Both purchases are non-consumable. There is no subscription or automatic renewal.
 
-When advertising settings change or purchases are introduced, these terms, the Privacy Policy, and the in-app Commercial Disclosure will be updated to reflect the actual service, with any required consent and permission checks.
+Payment is made through Apple’s App Store and charged to your Apple Account when you confirm the purchase.
+
+Paid features become available after Apple confirms the purchase. Restore purchases with the same Apple Account on another device.
+
+Refund requests are handled by Apple under its applicable terms. The developer cannot refund App Store purchases directly. This does not limit your rights under applicable law.
 
 ## 5. Storage and backups
 

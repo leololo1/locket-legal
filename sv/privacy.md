@@ -8,15 +8,16 @@ permalink: /sv/privacy/
 
 # Accent — Integritetspolicy
 
-Gäller: 8 oktober 2026. Senast uppdaterad: 10 oktober 2026.
 
 Reo Morishige (森重 玲生, "Utvecklaren") beskriver nedan hur information hanteras i Accent ("Appen").
+
+Senast uppdaterad: 19 oktober 2026
 
 ## 1. Översikt
 
 Appen skapar widgetar från fotoutklipp, text och handritade teckningar. Foton bearbetas och designen lagras på din enhet. Appen har ingen kontoregistreringsfunktion eller funktion som skickar foton, material eller design till en server som drivs av utvecklaren.
 
-Appen inkluderar Google AdMob bannerannonser och Googles User Messaging Platform (UMP) för annonseringssamtycke. Ett betalt annonsfritt alternativ är planerat och kan för närvarande inte köpas.
+Annonsborttagning och helhetsdesign är separata engångsköp. Priser inklusive tillämpliga skatter visas före köpet. Gratisfunktioner visar bannerannonser om annonsborttagning inte köps.
 
 ## 2. Information som används på din enhet
 
@@ -70,11 +71,9 @@ När appen startas begär appen en uppdaterad samtyckesstatus från UMP och visa
 
 - [Anpassade och icke-anpassade annonser](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Köpinformation för det planerade annonsfria alternativet
+## 7. Köp inuti appen
 
-Inköp planeras att behandlas genom Apples App Store i en version som introducerar alternativet utan annonser. Apple hanterar betalningsinformation; Utvecklaren får inga kreditkortsnummer. Appen förväntas hantera produktidentifierare och transaktions- eller rättighetsinformation som behövs för att aktivera alternativet, verifiera köpstatus och återställa köp.
-
-Villkoren för alternativet kommer att visas före köp. Att inaktivera annonser tar inte bort reklaminformation som redan har överförts och stoppar inte Apples köpbehandling, säkerhetskopiering av enheter eller liknande tjänster. Innan köp införs kommer denna policy att uppdateras för att beskriva den faktiska implementeringens lagring och överföring av köpinformation.
+Apple hanterar betalningar. Accent använder produktidentifierare och verifierad köphistorik på din enhet för att aktivera betalfunktioner och återställa köp. Utvecklaren tar inte emot kortnummer och skickar inte köphistorik till en egen server. Annonsborttagning stoppar nya annonsförfrågningar men raderar inte redan skickad information.
 
 ## 8. Spara och dela bilder
 

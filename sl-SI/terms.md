@@ -8,9 +8,10 @@ permalink: /sl-SI/terms/
 
 # Accent Pogoji uporabe
 
-Veljavno: 8. oktober 2026. Zadnja posodobitev: 10. oktober 2026.
 
 Ti pogoji določajo pogoje za uporabo Accent (»aplikacija«), ki jo zagotavlja Reo Morishige (森重 玲生, »razvijalec«). Pred uporabo aplikacije jih preberite.
+
+Zadnja posodobitev: 19. oktober 2026
 
 ## 1. Funkcije in zahteve
 
@@ -28,17 +29,21 @@ Pravice do uvoženih materialov in modelov ostanejo pri vas ali prvotnem imetnik
 
 Ne uporabljajte aplikacije v nasprotju z veljavno zakonodajo ali javnim redom, ne kršite pravic tretjih oseb in ne posegajte v delovanje ali varnost aplikacije ali povezanih storitev. Nepooblaščeno kopiranje ali redistribucija same aplikacije je prepovedana. To ne omejuje dejavnosti, ki jih dovoljuje veljavna zakonodaja.
 
-## 4. Oglaševanje, načrtovana možnost brez oglasov in nakupi
+## 4. Nakupi v aplikaciji
 
-Trenutna različica je brezplačna za uporabo in nima nakupov v aplikaciji ali naročnin. Vi ste odgovorni za stroške internetne povezave in mobilnih podatkov.
+Odstranitev oglasov in celostna ureditev sta ločena enkratna nakupa. Cene z veljavnimi davki so prikazane pred nakupom. Brez odstranitve oglasov brezplačne funkcije prikazujejo pasične oglase.
 
-Aplikacija v svojem vmesniku prikazuje oglasne pasice Google AdMob. Oglasi niso vključeni v vaše pripomočke ali izvožene slike. Oglaševalska vsebina in razpoložljivost sta odvisni od oglaševalskih storitev tretjih oseb; razvijalec ne jamči za oglaševane izdelke ali storitve. Plačljiva možnost za skrivanje oglasov je načrtovana in je trenutno ni mogoče kupiti.
+Ustvarite ujemajoča se ozadja in gradnike za celoten začetni zaslon. Odstranitev oglasov se prodaja ločeno.
 
-Možnost brez oglasov je načrtovana kot nakup v aplikaciji prek Applovega App Store. Pred nakupom se na nakupovalnem zaslonu prikažejo informacije o oglasih, ki jih možnost odstrani, cena z davkom, vrsta nakupa in veljavni pogoji. Enkratni nakup bo označen kot tak. Če je ponujena naročnina, bodo razkriti njeno obdobje, pogoji samodejnega podaljšanja in način preklica. Obnovitev nakupov ali njihova uporaba v drugi napravi bo odvisna od računa Apple, uporabljenega za nakup, vrste nakupa in Applovih mehanizmov.
+Skrijte pasične oglase v Accentu. Celostna ureditev se prodaja ločeno.
 
-Pošljite zahteve za vračilo prek Applove storitve vračila. Razvijalec ne more neposredno povrniti plačil App Store. Upravičenost do vračila je odvisna od veljavnih pogojev družbe Apple in ne omejuje vaših pravic po veljavni zakonodaji.
+Oba nakupa sta trajna. Brez naročnine ali samodejnega podaljšanja.
 
-Ko se spremenijo nastavitve oglaševanja ali uvedejo nakupi, bodo ti pogoji, pravilnik o zasebnosti in komercialno razkritje v aplikaciji posodobljeni, da bodo odražali dejansko storitev, z vsemi zahtevanimi preverjanji soglasja in dovoljenj.
+Plačilo poteka prek Applove trgovine App Store in bremeni vaš račun Apple ob potrditvi nakupa.
+
+Plačljive funkcije so na voljo po Applovi potrditvi nakupa. Obnovite nakupe v drugi napravi z istim računom Apple.
+
+Apple obravnava vračila po svojih pogojih. Razvijalec ne more neposredno vračati plačil za nakupe v App Storu. Vaše zakonske pravice ostajajo nespremenjene.
 
 ## 5. Shranjevanje in varnostne kopije
 

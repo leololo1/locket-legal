@@ -8,9 +8,10 @@ permalink: /da/terms/
 
 # Brugervilkår for Accent
 
-Gælder: 8. oktober 2026. Sidst opdateret: 10. oktober 2026.
 
 Disse vilkår angiver betingelserne for brug af Accent ("Appen"), leveret af Reo Morishige (森重 玲生, "Udvikleren"). Læs dem, før du bruger appen.
+
+Senest opdateret: 19. oktober 2026
 
 ## 1. Funktioner og krav
 
@@ -28,17 +29,21 @@ Rettighederne til importerede materialer og design forbliver hos dig eller den o
 
 Brug ikke appen i strid med gældende lov eller offentlig orden, til at krænke tredjemands rettigheder eller til at forstyrre driften eller sikkerheden af appen eller tilknyttede tjenester. Uautoriseret kopiering eller videreformidling af selve appen er forbudt. Dette begrænser ikke aktiviteter, som er tilladt efter gældende lov.
 
-## 4. Annoncering, den planlagte reklamefri mulighed og køb
+## 4. Køb i appen
 
-Den aktuelle version er gratis at bruge og har ingen køb eller abonnementer i appen. Du er ansvarlig for internetforbindelse og mobildataafgifter.
+Reklamefjernelse og samlet design er separate engangskøb. Priser inklusive gældende afgifter vises før køb. Gratis funktioner viser bannerreklamer uden køb af reklamefjernelse.
 
-Appen viser Google AdMob-bannerannoncer i sin grænseflade. Annoncer er ikke inkluderet i dine widgets eller eksporterede billeder. Annonceindhold og tilgængelighed afhænger af tredjeparts annonceringstjenester; Udvikleren garanterer ikke de annoncerede produkter eller tjenester. En betalt mulighed for at skjule annoncer er planlagt og kan i øjeblikket ikke købes.
+Lav matchende baggrunde og widgets til hele hjemmeskærmen. Fjernelse af reklamer sælges separat.
 
-Den annoncefri mulighed er planlagt som et køb i appen gennem Apples App Store. Før køb viser købsskærmen, hvilke annoncer muligheden omfatter, prisen inklusive skatter, købstypen og de gældende betingelser. Et engangskøb markeres som sådant. Hvis der tilbydes et abonnement, oplyses perioden, betingelserne for automatisk fornyelse og metoden til opsigelse. Gendannelse af køb eller brug på en anden enhed afhænger af den Apple Account, der blev brugt ved købet, købstypen og Apples funktioner.
+Skjul bannerreklamer i Accent. Samlet design sælges separat.
 
-Send venligst anmodninger om refusion via Apples refusionstjeneste. Udvikleren kan ikke direkte refundere App Store-betalinger. Refusionsberettigelse er underlagt Apples gældende betingelser og begrænser ikke dine rettigheder i henhold til gældende lovgivning.
+Begge køb er permanente. Intet abonnement eller automatisk fornyelse.
 
-Når annonceindstillinger ændres, eller køb indføres, opdateres disse vilkår, Privatlivspolitikken og appens Offentliggørelse af kommercielle transaktioner, så de svarer til den faktiske tjeneste, med de nødvendige kontroller af samtykke og tilladelser.
+Betaling sker via Apples App Store og trækkes fra din Apple-konto, når du bekræfter købet.
+
+Betalte funktioner bliver tilgængelige, når Apple bekræfter købet. Gendan køb på en anden enhed med samme Apple-konto.
+
+Apple behandler tilbagebetalinger efter sine betingelser. Udvikleren kan ikke refundere App Store-køb direkte. Dine lovbestemte rettigheder påvirkes ikke.
 
 ## 5. Lagring og sikkerhedskopier
 

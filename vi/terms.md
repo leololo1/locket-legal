@@ -8,9 +8,10 @@ permalink: /vi/terms/
 
 # Accent — Điều khoản sử dụng
 
-Có hiệu lực: ngày 8 tháng 10 năm 2026. Cập nhật lần cuối: ngày 10 tháng 10 năm 2026.
 
 Các điều khoản này đặt ra các điều kiện để sử dụng Accent ("Ứng dụng"), được cung cấp bởi Reo Morishige (森重 玲生, "Nhà phát triển"). Vui lòng đọc chúng trước khi sử dụng Ứng dụng.
+
+Cập nhật lần cuối: 19 tháng 10 năm 2026
 
 ## 1. Tính năng và yêu cầu
 
@@ -28,17 +29,21 @@ Quyền đối với chất liệu và thiết kế đã nhập vào ứng dụn
 
 Không sử dụng Ứng dụng vi phạm luật hiện hành hoặc trật tự công cộng, vi phạm quyền của bên thứ ba hoặc can thiệp vào hoạt động hoặc bảo mật của Ứng dụng hoặc các dịch vụ liên quan. Việc sao chép hoặc phân phối lại trái phép bản thân Ứng dụng đều bị cấm. Điều này không hạn chế các hoạt động được pháp luật hiện hành cho phép.
 
-## 4. Quảng cáo, tùy chọn không có quảng cáo theo kế hoạch và mua hàng
+## 4. Mua trong ứng dụng
 
-Phiên bản hiện tại được sử dụng miễn phí và không có tính năng mua hoặc đăng ký trong ứng dụng. Bạn chịu trách nhiệm về kết nối internet và phí dữ liệu di động.
+Xóa quảng cáo và phối cảnh tổng thể là hai giao dịch mua một lần riêng biệt. Giá gồm thuế áp dụng được hiển thị trước khi mua. Các tính năng miễn phí hiển thị quảng cáo biểu ngữ nếu chưa mua tính năng xóa quảng cáo.
 
-Ứng dụng hiển thị quảng cáo biểu ngữ Google AdMob trong giao diện của nó. Quảng cáo không được bao gồm trong các tiện ích hoặc hình ảnh được xuất của bạn. Nội dung và tính khả dụng của quảng cáo phụ thuộc vào dịch vụ quảng cáo của bên thứ ba; Nhà phát triển không đảm bảo các sản phẩm hoặc dịch vụ được quảng cáo. Tùy chọn trả phí để ẩn quảng cáo đã được lên kế hoạch và hiện không thể mua được.
+Tạo hình nền và tiện ích đồng bộ cho toàn bộ Màn hình chính. Tính năng xóa quảng cáo được bán riêng.
 
-Tùy chọn không có quảng cáo được lên kế hoạch dưới dạng mua hàng trong ứng dụng thông qua App Store của Apple. Trước khi mua, màn hình mua hàng sẽ hiển thị những quảng cáo mà tùy chọn này sẽ loại bỏ, giá đã bao gồm thuế, loại mua hàng và các điều kiện áp dụng. Việc mua một lần sẽ được xác định như vậy. Nếu đăng ký được cung cấp, thời hạn, điều kiện gia hạn tự động và phương thức hủy sẽ được tiết lộ. Việc khôi phục giao dịch mua hoặc sử dụng chúng trên thiết bị khác sẽ tùy thuộc vào Tài khoản Apple được sử dụng để mua hàng, loại giao dịch mua và cơ chế của Apple.
+Ẩn quảng cáo biểu ngữ trong Accent. Phối cảnh tổng thể được bán riêng.
 
-Vui lòng gửi yêu cầu hoàn tiền thông qua dịch vụ hoàn tiền của Apple. Nhà phát triển không thể hoàn trả trực tiếp các khoản thanh toán App Store. Khả năng đủ điều kiện hoàn tiền phải tuân theo các điều kiện áp dụng của Apple và không hạn chế quyền của bạn theo luật hiện hành.
+Cả hai đều là giao dịch mua vĩnh viễn. Không đăng ký hay tự động gia hạn.
 
-Khi thay đổi cài đặt quảng cáo hoặc giới thiệu giao dịch mua hàng, các điều khoản này, Chính sách quyền riêng tư và Tiết lộ thương mại trong ứng dụng sẽ được cập nhật để phản ánh dịch vụ thực tế, với mọi sự đồng ý và kiểm tra quyền bắt buộc.
+Thanh toán qua App Store của Apple và được tính vào Tài khoản Apple khi bạn xác nhận mua.
+
+Tính năng trả phí được mở sau khi Apple xác nhận giao dịch. Khôi phục trên thiết bị khác bằng cùng Tài khoản Apple.
+
+Apple xử lý yêu cầu hoàn tiền theo điều khoản áp dụng. Nhà phát triển không thể hoàn tiền trực tiếp cho giao dịch App Store. Các quyền theo luật của bạn không bị hạn chế.
 
 ## 5. Lưu trữ và sao lưu
 

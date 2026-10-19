@@ -8,15 +8,16 @@ permalink: /sk/privacy/
 
 # Accent Zásady ochrany osobných údajov
 
-Účinné: 8. októbra 2026. Posledná aktualizácia: 10. októbra 2026.
 
 Reo Morishige (森重 玲生, „Vývojár“) nižšie popisuje, ako sa s informáciami narába v Accent (ďalej len „Aplikácia“).
+
+Posledná aktualizácia: 19. októbra 2026
 
 ## 1. Prehľad
 
 Aplikácia vytvára miniaplikácie z výrezov fotografií, textu a ručne písaných kresieb. Fotografie sú spracované a návrhy sú uložené vo vašom zariadení. Aplikácia nemá žiadnu funkciu registrácie účtu ani funkciu, ktorá odosiela fotografie, materiály alebo návrhy na server prevádzkovaný Vývojárom.
 
-Aplikácia obsahuje bannerové reklamy Google AdMob a platformu Google User Messaging Platform (UMP) na získanie súhlasu s inzerciou. Plánuje sa platená možnosť bez reklám a momentálne sa nedá kúpiť.
+Odstránenie reklám a celkové zladenie sú samostatné jednorazové nákupy. Ceny vrátane príslušných daní sa zobrazia pred nákupom. Bez zakúpenia odstránenia reklám sa pri bezplatných funkciách zobrazujú bannery.
 
 ## 2. Informácie používané vo vašom zariadení
 
@@ -70,11 +71,9 @@ Pri spustení aplikácia požaduje od UMP aktualizovaný stav súhlasu a v príp
 
 - [Prispôsobené a neprispôsobené reklamy](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informácie o kúpe plánovanej možnosti bez reklám
+## 7. Nákupy v apke
 
-Nákupy sa plánujú spracovávať prostredníctvom Apple App Store vo verzii, ktorá zavádza možnosť bez reklám. Apple spracováva informácie o platbe; Vývojár nezíska čísla kreditných kariet. Očakáva sa, že aplikácia bude spracovávať identifikátory produktov a informácie o transakciách alebo nárokoch, ktoré sú potrebné na aktiváciu možnosti, overenie stavu nákupu a obnovenie nákupov.
-
-Podmienky možnosti sa zobrazia pred zakúpením. Zakázaním reklám sa neodstránia už prenesené reklamné informácie ani sa nezastaví spracovávanie nákupov spoločnosti Apple, zálohovanie zariadení alebo podobné služby. Pred zavedením nákupov budú tieto zásady aktualizované tak, aby popisovali uchovávanie a prenos informácií o nákupe v skutočnej implementácii.
+Platby spracúva Apple. Accent používa identifikátory produktov a overenú históriu nákupov vo vašom zariadení na aktiváciu platených funkcií a obnovu nákupov. Vývojár nezískava čísla kariet ani neposiela históriu na vlastný server. Odstránenie reklám zastaví nové požiadavky na reklamy, ale nevymaže už odoslané informácie.
 
 ## 8. Ukladanie a zdieľanie obrázkov
 

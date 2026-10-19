@@ -8,15 +8,16 @@ permalink: /pt-PT/privacy/
 
 # Accent — Política de Privacidade
 
-Em vigor: 8 de outubro de 2026. Última atualização: 10 de outubro de 2026.
 
 Reo Morishige (森重 玲生, o "Programador") descreve abaixo como a informação é tratada no Accent (a "Aplicação").
+
+Última atualização: 19 de outubro de 2026
 
 ## 1. Visão geral
 
 A aplicação cria widgets a partir de recortes de fotografias, texto e desenhos manuscritos. As fotografias são processadas e os designs são armazenados no seu dispositivo. A Aplicação não possui uma funcionalidade de registo de conta ou uma funcionalidade que envie fotos, materiais ou designs para um servidor operado pelo Programador.
 
-A aplicação inclui anúncios de banner Google AdMob e a plataforma de mensagens do utilizador (UMP) da Google para consentimento publicitário. Uma opção paga sem anúncios está planeada e não pode ser adquirida no momento.
+A remoção de anúncios e a coordenação total são compras únicas separadas. Os preços com impostos aplicáveis são exibidos antes da compra. As funções gratuitas mostram banners se a remoção de anúncios não for comprada.
 
 ## 2. Informação utilizada no seu dispositivo
 
@@ -70,11 +71,9 @@ No arranque, a aplicação solicita um estado de consentimento atualizado do UMP
 
 - [Anúncios personalizados e não personalizados](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informação de compra para a opção planeada sem anúncios
+## 7. Compras no app
 
-As compras estão planeadas para serem processadas através da App Store da Apple numa versão que apresenta a opção sem anúncios. A Apple trata das informações de pagamento; o Programador não obtém números de cartão de crédito. Espera-se que a Aplicação lide com os identificadores de produtos e as informações de transações ou direitos necessários para ativar a opção, verificar o estado da compra e restaurar as compras.
-
-As condições da opção serão mostradas antes da compra. A desativação de anúncios não elimina informações publicitárias já transmitidas nem interrompe o processamento de compras, cópias de segurança de dispositivos ou serviços semelhantes da Apple. Antes da introdução das compras, esta política será atualizada para descrever o armazenamento e a transmissão de informações de compra da implementação real.
+A Apple processa os pagamentos. O Accent usa identificadores de produtos e o histórico verificado de compras no dispositivo para ativar funções pagas e restaurar compras. O desenvolvedor não recebe números de cartão nem envia o histórico a um servidor próprio. A remoção de anúncios interrompe novas solicitações de anúncios, mas não apaga informações já enviadas.
 
 ## 8. Guardar e partilhar imagens
 

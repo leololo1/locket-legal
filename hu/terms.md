@@ -8,9 +8,10 @@ permalink: /hu/terms/
 
 # Accent Felhasználási feltételek
 
-Hatályos: 2026. október 8. Utolsó frissítés: 2026. október 10.
 
 Ezek a feltételek meghatározzák a Reo Morishige (森重 玲生, a "Fejlesztő") által biztosított Accent (az "alkalmazás") használatának feltételeit. Kérjük, olvassa el ezeket az alkalmazás használata előtt.
+
+Utoljára frissítve: 2026. október 19.
 
 ## 1. Funkciók és követelmények
 
@@ -28,17 +29,21 @@ Az importált anyagokra és tervekre vonatkozó jogok Önnél vagy az eredeti jo
 
 Ne használja az Alkalmazást a vonatkozó törvények vagy közrend megsértésével, harmadik felek jogainak megsértésével, és ne zavarja az Alkalmazás vagy a kapcsolódó szolgáltatások működését vagy biztonságát. Tilos magának az Alkalmazásnak az engedély nélküli másolása vagy továbbterjesztése. Ez nem korlátozza a vonatkozó jogszabályok által engedélyezett tevékenységeket.
 
-## 4. Reklámozás, a tervezett hirdetésmentes lehetőség és vásárlások
+## 4. Alkalmazáson belüli vásárlások
 
-A jelenlegi verzió ingyenesen használható, és nincs benne alkalmazáson belüli vásárlás vagy előfizetés. Ön felelős az internetkapcsolat és a mobil adatátviteli díjakért.
+A reklámok eltávolítása és a teljes összeállítás külön egyszeri vásárlás. Az árak az alkalmazandó adókkal együtt vásárlás előtt láthatók. Reklámeltávolítás nélkül az ingyenes funkciók szalaghirdetéseket jelenítenek meg.
 
-Az alkalmazás Google AdMob szalaghirdetéseket jelenít meg a felületén. A widgetek vagy az exportált képek nem tartalmaznak hirdetéseket. A hirdetési tartalom és elérhetőség harmadik fél hirdetési szolgáltatásaitól függ; a Fejlesztő nem vállal garanciát a hirdetett termékekért vagy szolgáltatásokért. A hirdetések elrejtésének fizetős lehetősége van tervbe véve, és jelenleg nem vásárolható meg.
+Készíts összeillő háttérképeket és widgeteket az egész Főképernyőre. A reklámok eltávolítása külön vásárolható meg.
 
-A hirdetésmentes opciót alkalmazáson belüli vásárlásként tervezzük az Apple App Store-jén keresztül. Vásárlás előtt a vásárlási képernyőn megjelennek az opcióval eltávolítható hirdetések, az adót tartalmazó ár, a vásárlás típusa és a vonatkozó feltételek. Az egyszeri vásárlás ilyenként kerül azonosításra. Ha előfizetést kínálnak, annak időtartama, az automatikus megújítás feltételei és a lemondás módja nyilvánosságra kerül. A vásárlások visszaállítása vagy más eszközön való használata a vásárláshoz használt Apple-fióktól, a vásárlás típusától és az Apple mechanizmusaitól függ.
+Rejtsd el az Accent szalaghirdetéseit. A teljes összeállítás külön vásárolható meg.
 
-Kérjük, visszatérítési kérelmet nyújtson be az Apple visszatérítési szolgáltatásán keresztül. A Fejlesztő közvetlenül nem térítheti vissza az App Store kifizetéseket. A visszatérítésre való jogosultság az Apple vonatkozó feltételeitől függ, és nem korlátozza a vonatkozó törvények szerinti jogait.
+Mindkét vásárlás végleges. Nincs előfizetés vagy automatikus megújítás.
 
-A hirdetési beállítások módosítása vagy a vásárlások bevezetésekor ezek a feltételek, az Adatvédelmi irányelvek és az alkalmazáson belüli Kereskedelmi Tájékoztató frissülnek, hogy tükrözzék a tényleges szolgáltatást, a szükséges hozzájárulással és engedélyek ellenőrzésével.
+A fizetés az Apple App Store-ján keresztül történik. A vásárlás megerősítésekor az Apple-fiókodat terheljük.
+
+A fizetős funkciók az Apple visszaigazolása után érhetők el. Másik eszközön ugyanazzal az Apple-fiókkal állíthatod vissza a vásárlásokat.
+
+A visszatérítéseket az Apple kezeli a feltételei szerint. A fejlesztő nem térítheti vissza közvetlenül az App Store-vásárlásokat. Törvényes jogaid nem sérülnek.
 
 ## 5. Tárolás és biztonsági mentések
 

@@ -8,15 +8,16 @@ permalink: /no/privacy/
 
 # Accent Retningslinjer for personvern
 
-Gjelder: 8. oktober 2026. Sist oppdatert: 10. oktober 2026.
 
 Reo Morishige (森重 玲生, "Utvikleren") beskriver nedenfor hvordan informasjon håndteres i Accent ("Appen").
+
+Sist oppdatert: 19. oktober 2026
 
 ## 1. Oversikt
 
 Appen lager widgeter fra fotoutklipp, tekst og håndskrevne tegninger. Bilder behandles og design lagres på enheten din. Appen har ingen kontoregistreringsfunksjon eller funksjon som sender bilder, materialer eller design til en server som drives av utvikleren.
 
-Appen inkluderer Google AdMob bannerannonser og Googles User Messaging Platform (UMP) for annonseringssamtykke. Et betalt annonsefritt alternativ er planlagt og kan for øyeblikket ikke kjøpes.
+Annonsefjerning og helhetsdesign er separate engangskjøp. Priser inkludert gjeldende avgifter vises før kjøp. Gratis funksjoner viser bannerannonser uten kjøp av annonsefjerning.
 
 ## 2. Informasjon brukt på enheten din
 
@@ -70,11 +71,9 @@ Ved lansering ber appen om en oppdatert samtykkestatus fra UMP og viser et samty
 
 - [Personlig tilpassede og ikke-tilpassede annonser](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Kjøpsinformasjon for det planlagte annonsefrie alternativet
+## 7. Kjøp i appen
 
-Kjøp er planlagt behandlet gjennom Apples App Store i en versjon som introduserer det annonsefrie alternativet. Apple håndterer betalingsinformasjon; Utvikleren får ikke kredittkortnumre. Appen forventes å håndtere produktidentifikatorer og transaksjons- eller rettighetsinformasjon som er nødvendig for å aktivere alternativet, bekrefte kjøpsstatus og gjenopprette kjøp.
-
-Betingelsene for alternativet vil bli vist før kjøp. Deaktivering av annonser sletter ikke reklameinformasjon som allerede er overført eller stopper Apples kjøpsbehandling, sikkerhetskopiering av enheter eller lignende tjenester. Før kjøp introduseres, vil denne policyen bli oppdatert for å beskrive den faktiske implementeringens lagring og overføring av kjøpsinformasjon.
+Apple håndterer betalinger. Accent bruker produktidentifikatorer og bekreftet kjøpshistorikk på enheten din for å aktivere betalte funksjoner og gjenopprette kjøp. Utvikleren mottar ikke kortnumre og sender ikke kjøpshistorikk til en egen server. Annonsefjerning stopper nye annonseforespørsler, men sletter ikke tidligere sendt informasjon.
 
 ## 8. Lagre og dele bilder
 

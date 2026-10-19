@@ -8,9 +8,10 @@ permalink: /ro/terms/
 
 # Accent Termeni de utilizare
 
-În vigoare: 8 octombrie 2026. Ultima actualizare: 10 octombrie 2026.
 
 Acești termeni stabilesc condițiile de utilizare a Accent („Aplicația”), furnizată de Reo Morishige (森重 玲生, „Dezvoltatorul”). Vă rugăm să le citiți înainte de a utiliza aplicația.
+
+Ultima actualizare: 19 octombrie 2026
 
 ## 1. Caracteristici și cerințe
 
@@ -28,17 +29,21 @@ Drepturile asupra materialelor și modelelor importate rămân în proprietatea 
 
 Nu utilizați aplicația cu încălcarea legii aplicabile sau a ordinii publice, nu încălcați drepturile terților și nu interferați cu funcționarea sau securitatea aplicației sau a serviciilor conexe. Copierea sau redistribuirea neautorizată a aplicației în sine este interzisă. Acest lucru nu restricționează activitățile permise de legea aplicabilă.
 
-## 4. Publicitate, opțiunea planificată fără anunțuri și achiziții
+## 4. Achiziții în aplicație
 
-Versiunea actuală este gratuită și nu are achiziții sau abonamente în aplicație. Sunteți responsabil pentru conexiunea la internet și taxele de date mobile.
+Eliminarea reclamelor și coordonarea totală sunt achiziții unice separate. Prețurile cu taxele aplicabile sunt afișate înainte de cumpărare. Funcțiile gratuite afișează bannere fără achiziția eliminării reclamelor.
 
-Aplicația afișează anunțuri banner Google AdMob în interfața sa. Anunțurile nu sunt incluse în widgeturile sau imaginile exportate. Conținutul publicitar și disponibilitatea depind de serviciile de publicitate ale terților; Dezvoltatorul nu garantează produsele sau serviciile promovate. Este planificată o opțiune plătită pentru a ascunde reclamele și nu poate fi achiziționată în prezent.
+Creează imagini de fundal și widgeturi asortate pentru întregul ecran principal. Eliminarea reclamelor se vinde separat.
 
-Opțiunea fără anunțuri este planificată ca achiziție în aplicație prin App Store de la Apple. Înainte de cumpărare, ecranul de achiziție va afișa ce anunțuri vor fi eliminate prin această opțiune, prețul cu taxe incluse, tipul de achiziție și condițiile aplicabile. O achiziție unică va fi identificată ca atare. Dacă este oferit un abonament, perioada acestuia, condițiile de reînnoire automată și metoda de anulare vor fi dezvăluite. Restaurarea achizițiilor sau utilizarea acestora pe alt dispozitiv va depinde de Contul Apple utilizat pentru achiziție, de tipul de achiziție și de mecanismele Apple.
+Ascunde bannerele publicitare din Accent. Coordonarea totală se vinde separat.
 
-Vă rugăm să trimiteți cereri de rambursare prin serviciul de rambursare Apple. Dezvoltatorul nu poate rambursa direct plățile App Store. Eligibilitatea rambursării este supusă condițiilor aplicabile Apple și nu vă limitează drepturile conform legislației în vigoare.
+Ambele achiziții sunt permanente. Fără abonament sau reînnoire automată.
 
-Când setările de publicitate se modifică sau sunt introduse achiziții, acești termeni, Politica de confidențialitate și Dezvăluirea comercială în aplicație vor fi actualizate pentru a reflecta serviciul real, cu verificările necesare privind consimțământul și permisiunile.
+Plata se face prin App Store de la Apple și este debitată din contul Apple la confirmarea achiziției.
+
+Funcțiile plătite devin disponibile după confirmarea Apple. Restaurează achizițiile pe alt dispozitiv cu același cont Apple.
+
+Apple gestionează rambursările conform condițiilor sale. Dezvoltatorul nu poate rambursa direct achizițiile din App Store. Drepturile tale legale nu sunt limitate.
 
 ## 5. Stocare și copii de rezervă
 

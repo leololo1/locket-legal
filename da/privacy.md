@@ -8,15 +8,16 @@ permalink: /da/privacy/
 
 # Privatlivspolitik for Accent
 
-Gælder: 8. oktober 2026. Sidst opdateret: 10. oktober 2026.
 
 Reo Morishige (森重 玲生, "Udvikleren") beskriver nedenfor, hvordan information håndteres i Accent ("Appen").
+
+Senest opdateret: 19. oktober 2026
 
 ## 1. Oversigt
 
 Appen opretter widgets fra udklippede motiver, tekst og håndtegnede illustrationer. Fotos behandles, og designs gemmes på din enhed. Appen har ingen kontoregistrering eller funktion, der sender fotos, materialer eller designs til en server drevet af udvikleren.
 
-Appen inkluderer Google AdMob bannerannoncer og Googles User Messaging Platform (UMP) til annonceringssamtykke. En betalt annoncefri mulighed er planlagt og kan i øjeblikket ikke købes.
+Reklamefjernelse og samlet design er separate engangskøb. Priser inklusive gældende afgifter vises før køb. Gratis funktioner viser bannerreklamer uden køb af reklamefjernelse.
 
 ## 2. Oplysninger brugt på din enhed
 
@@ -70,11 +71,9 @@ Ved start indhenter appen en opdateret samtykkestatus fra UMP og viser en samtyk
 
 - [Personaliserede og ikke-personaliserede annoncer](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Købsoplysninger for den planlagte reklamefri mulighed
+## 7. Køb i appen
 
-Køb er planlagt til at blive behandlet gennem Apples App Store i en version, der introducerer annoncefri mulighed. Apple håndterer betalingsoplysninger; Udvikleren får ikke kreditkortnumre. Appen forventes at håndtere produktidentifikatorer og transaktions- eller berettigelsesoplysninger, der er nødvendige for at aktivere muligheden, bekræfte købsstatus og gendanne køb.
-
-Betingelserne for muligheden vises før køb. Hvis du slår annoncer fra, slettes allerede overførte annonceoplysninger ikke, og Apples behandling af køb, sikkerhedskopier af enheden eller lignende tjenester stopper ikke. Før køb indføres, opdateres denne politik, så den beskriver lagring og overførsel af købsoplysninger i den faktiske implementering.
+Apple håndterer betalinger. Accent bruger produkt-id’er og bekræftet købshistorik på din enhed til at aktivere betalte funktioner og gendanne køb. Udvikleren modtager ikke kortnumre og sender ikke købshistorik til egen server. Reklamefjernelse stopper nye reklameanmodninger, men sletter ikke allerede sendte oplysninger.
 
 ## 8. Lagring og deling af billeder
 

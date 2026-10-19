@@ -8,9 +8,10 @@ permalink: /id/terms/
 
 # Accent Ketentuan Penggunaan
 
-Berlaku: 8 Oktober 2026. Terakhir diperbarui: 10 Oktober 2026.
 
 Ketentuan ini menetapkan ketentuan untuk menggunakan Accent ("Aplikasi"), yang disediakan oleh Reo Morishige (森重 玲生, "Pengembang"). Harap membacanya sebelum menggunakan Aplikasi.
+
+Terakhir diperbarui: 19 Oktober 2026
 
 ## 1. Fitur dan persyaratan
 
@@ -28,17 +29,21 @@ Hak atas bahan dan desain yang diimpor tetap menjadi milik Anda atau pemegang ha
 
 Jangan menggunakan Aplikasi dengan melanggar hukum atau ketertiban umum yang berlaku, melanggar hak pihak ketiga, atau mengganggu pengoperasian atau keamanan Aplikasi atau layanan terkait. Penyalinan atau pendistribusian ulang Aplikasi itu sendiri secara tidak sah dilarang. Hal ini tidak membatasi aktivitas yang diizinkan oleh hukum yang berlaku.
 
-## 4. Periklanan, opsi bebas iklan yang direncanakan, dan pembelian
+## 4. Pembelian Dalam App
 
-Versi saat ini gratis untuk digunakan dan tidak memiliki pembelian dalam aplikasi atau langganan. Anda bertanggung jawab atas koneksi internet dan biaya data seluler.
+Hapus Iklan dan Koordinasi Total merupakan pembelian sekali bayar yang terpisah. Harga termasuk pajak yang berlaku ditampilkan sebelum pembelian. Fitur gratis menampilkan iklan banner jika Hapus Iklan tidak dibeli.
 
-Aplikasi ini menampilkan iklan banner Google AdMob dalam antarmukanya. Iklan tidak disertakan dalam widget atau gambar yang diekspor. Konten dan ketersediaan iklan bergantung pada layanan periklanan pihak ketiga; Pengembang tidak menjamin produk atau layanan yang diiklankan. Opsi berbayar untuk menyembunyikan iklan direncanakan dan saat ini tidak dapat dibeli.
+Buat wallpaper dan widget serasi untuk seluruh Layar Utama. Penghapusan iklan dijual terpisah.
 
-Opsi bebas iklan direncanakan sebagai pembelian dalam aplikasi melalui App Store Apple. Sebelum membeli, layar pembelian akan menampilkan iklan yang akan dihapus oleh opsi tersebut, harga termasuk pajak, jenis pembelian, dan ketentuan yang berlaku. Pembelian satu kali akan diidentifikasi seperti itu. Jika langganan ditawarkan, jangka waktu, ketentuan perpanjangan otomatis, dan metode pembatalan akan diungkapkan. Memulihkan pembelian atau menggunakannya di perangkat lain akan bergantung pada Akun Apple yang digunakan untuk pembelian, jenis pembelian, dan mekanisme Apple.
+Sembunyikan iklan banner di Accent. Koordinasi total dijual terpisah.
 
-Silakan kirimkan permintaan pengembalian dana melalui layanan pengembalian dana Apple. Pengembang tidak dapat mengembalikan pembayaran App Store secara langsung. Kelayakan pengembalian dana tunduk pada ketentuan Apple yang berlaku dan tidak membatasi hak Anda berdasarkan hukum yang berlaku.
+Kedua pembelian berlaku permanen. Tanpa langganan atau perpanjangan otomatis.
 
-Ketika pengaturan periklanan berubah atau pembelian diperkenalkan, ketentuan ini, Kebijakan Privasi, dan Pengungkapan Komersial dalam aplikasi akan diperbarui untuk mencerminkan layanan sebenarnya, dengan persetujuan dan pemeriksaan izin yang diperlukan.
+Pembayaran melalui App Store Apple dan ditagihkan ke Akun Apple saat Anda mengonfirmasi pembelian.
+
+Fitur berbayar tersedia setelah Apple mengonfirmasi pembelian. Pulihkan pembelian di perangkat lain dengan Akun Apple yang sama.
+
+Apple menangani pengembalian dana sesuai ketentuannya. Pengembang tidak dapat mengembalikan dana pembelian App Store secara langsung. Hak Anda berdasarkan hukum tetap berlaku.
 
 ## 5. Penyimpanan dan pencadangan
 

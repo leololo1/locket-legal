@@ -8,9 +8,10 @@ permalink: /sk/terms/
 
 # Accent Podmienky používania
 
-Účinné: 8. októbra 2026. Posledná aktualizácia: 10. októbra 2026.
 
 Tieto podmienky stanovujú podmienky používania Accent („Aplikácia“), ktorú poskytuje Reo Morishige (森重 玲生, „Vývojár“). Pred použitím aplikácie si ich prečítajte.
+
+Posledná aktualizácia: 19. októbra 2026
 
 ## 1. Funkcie a požiadavky
 
@@ -28,17 +29,21 @@ Práva na materiály importované do aplikácie a návrhy zostávajú vám alebo
 
 Nepoužívajte aplikáciu v rozpore s platnými zákonmi alebo verejným poriadkom, neporušujte práva tretích strán ani nezasahujte do prevádzky alebo bezpečnosti aplikácie alebo súvisiacich služieb. Neoprávnené kopírovanie alebo redistribúcia samotnej aplikácie je zakázaná. Toto neobmedzuje činnosti povolené platnými zákonmi.
 
-## 4. Reklama, plánovaná možnosť bez reklám a nákupy
+## 4. Nákupy v apke
 
-Aktuálna verzia je zadarmo na použitie a nemá žiadne nákupy v aplikácii ani predplatné. Zodpovedáte za internetové pripojenie a poplatky za mobilné dáta.
+Odstránenie reklám a celkové zladenie sú samostatné jednorazové nákupy. Ceny vrátane príslušných daní sa zobrazia pred nákupom. Bez zakúpenia odstránenia reklám sa pri bezplatných funkciách zobrazujú bannery.
 
-Aplikácia zobrazuje bannerové reklamy Google AdMob vo svojom rozhraní. Reklamy nie sú zahrnuté vo vašich miniaplikáciách ani exportovaných obrázkoch. Obsah reklamy a dostupnosť závisí od reklamných služieb tretích strán; Vývojár neručí za inzerované produkty alebo služby. Plánuje sa platená možnosť skrytia reklám a momentálne sa nedá kúpiť.
+Vytvorte zladené tapety a widgety pre celú plochu. Odstránenie reklám sa predáva samostatne.
 
-Možnosť bez reklám je plánovaná ako nákup v aplikácii cez Apple App Store. Pred nákupom sa na obrazovke nákupu zobrazia informácie o reklamách, ktoré sa touto možnosťou odstránia, cena vrátane dane, typ nákupu a príslušné podmienky. Jednorazový nákup bude označený ako taký. Ak je ponúkané predplatné, jeho obdobie, podmienky automatického obnovenia a spôsob zrušenia budú zverejnené. Obnovenie nákupov alebo ich používanie na inom zariadení bude závisieť od účtu Apple použitého na nákup, typu nákupu a mechanizmov spoločnosti Apple.
+Skryte bannerové reklamy v Accente. Celkové zladenie sa predáva samostatne.
 
-Žiadosti o vrátenie platby odošlite prostredníctvom služby vrátenia peňazí spoločnosti Apple. Vývojár nemôže priamo vrátiť platby App Store. Nárok na vrátenie peňazí podlieha príslušným podmienkam spoločnosti Apple a neobmedzuje vaše práva podľa platných zákonov.
+Oba nákupy sú trvalé. Bez predplatného a automatického obnovenia.
 
-Keď sa zmenia nastavenia reklamy alebo sa zavedú nákupy, tieto podmienky, Zásady ochrany osobných údajov a Komerčné zverejnenie v aplikácii sa aktualizujú tak, aby odrážali skutočnú službu, a to so všetkými potrebnými kontrolami súhlasu a povolení.
+Platba prebieha cez App Store spoločnosti Apple a účtuje sa vášmu Apple účtu pri potvrdení nákupu.
+
+Platené funkcie sa sprístupnia po potvrdení nákupu spoločnosťou Apple. Nákupy môžete obnoviť na inom zariadení s rovnakým Apple účtom.
+
+Žiadosti o vrátenie peňazí vybavuje Apple podľa svojich podmienok. Vývojár nemôže priamo vracať platby za nákupy v App Store. Vaše zákonné práva zostávajú zachované.
 
 ## 5. Úložisko a zálohy
 

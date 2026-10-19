@@ -8,15 +8,16 @@ permalink: /vi/privacy/
 
 # Accent — Chính sách quyền riêng tư
 
-Có hiệu lực: ngày 8 tháng 10 năm 2026. Cập nhật lần cuối: ngày 10 tháng 10 năm 2026.
 
 Reo Morishige (森重 玲生, "Nhà phát triển") mô tả bên dưới cách xử lý thông tin trong Accent ("Ứng dụng").
+
+Cập nhật lần cuối: 19 tháng 10 năm 2026
 
 ## 1. Tổng quan
 
 Ứng dụng tạo các tiện ích từ các ảnh cắt ra, văn bản và hình vẽ tay. Ảnh được xử lý và thiết kế được lưu trữ trên thiết bị của bạn. Ứng dụng không có tính năng đăng ký tài khoản hoặc tính năng gửi ảnh, chất liệu hoặc thiết kế đến máy chủ do Nhà phát triển vận hành.
 
-Ứng dụng bao gồm quảng cáo biểu ngữ Google AdMob và Nền tảng nhắn tin người dùng (UMP) của Google để lấy sự đồng ý quảng cáo. Tùy chọn trả phí không có quảng cáo đã được lên kế hoạch và hiện không thể mua được.
+Xóa quảng cáo và phối cảnh tổng thể là hai giao dịch mua một lần riêng biệt. Giá gồm thuế áp dụng được hiển thị trước khi mua. Các tính năng miễn phí hiển thị quảng cáo biểu ngữ nếu chưa mua tính năng xóa quảng cáo.
 
 ## 2. Thông tin được sử dụng trên thiết bị của bạn
 
@@ -70,11 +71,9 @@ Khi khởi chạy, Ứng dụng yêu cầu trạng thái đồng ý cập nhật
 
 - [Quảng cáo được cá nhân hóa và không được cá nhân hóa](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Thông tin mua hàng cho tùy chọn không có quảng cáo theo kế hoạch
+## 7. Mua trong ứng dụng
 
-Các giao dịch mua dự kiến được xử lý qua App Store của Apple trong phiên bản cung cấp tùy chọn không có quảng cáo. Apple xử lý thông tin thanh toán; Nhà phát triển không nhận số thẻ tín dụng. Ứng dụng dự kiến xử lý mã nhận dạng sản phẩm và thông tin giao dịch hoặc quyền sử dụng cần thiết để kích hoạt tùy chọn, kiểm tra trạng thái mua và khôi phục giao dịch mua.
-
-Các điều kiện của tùy chọn sẽ được hiển thị trước khi mua. Việc tắt quảng cáo không xóa thông tin quảng cáo đã được truyền đi hoặc dừng quá trình xử lý mua hàng, sao lưu thiết bị hoặc các dịch vụ tương tự của Apple. Trước khi triển khai các giao dịch mua, chính sách này sẽ được cập nhật để mô tả việc lưu trữ và truyền tải thông tin mua hàng trong quá trình triển khai thực tế.
+Apple xử lý thanh toán. Accent dùng mã sản phẩm và lịch sử mua đã xác minh trên thiết bị để mở tính năng trả phí và khôi phục giao dịch mua. Nhà phát triển không nhận số thẻ và không gửi lịch sử đến máy chủ riêng. Xóa quảng cáo ngừng các yêu cầu quảng cáo mới nhưng không xóa thông tin đã gửi.
 
 ## 8. Lưu và chia sẻ hình ảnh
 

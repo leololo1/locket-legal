@@ -8,15 +8,16 @@ permalink: /hr/privacy/
 
 # Pravila o privatnosti aplikacije Accent
 
-Na snazi: 8. listopada 2026. Zadnje ažuriranje: 10. listopada 2026.
 
 Reo Morishige (森重 玲生, „Razvojni programer”) u nastavku opisuje kako se obrađuju informacije u aplikaciji Accent („Aplikacija”).
+
+Zadnje ažuriranje: 19. listopada 2026.
 
 ## 1. Pregled
 
 Aplikacija stvara widgete od izrezanih motiva s fotografija, teksta i ručnih crteža. Fotografije se obrađuju, a dizajni pohranjuju na vašem uređaju. Aplikacija ne omogućuje registraciju računa niti slanje fotografija, materijala ili dizajna na poslužitelj kojim upravlja Razvojni programer.
 
-Aplikacija uključuje Google AdMob oglase u obliku bannera i Google User Messaging Platform (UMP) za pristanak na oglašavanje. Plaćena opcija bez oglasa je planirana i trenutačno se ne može kupiti.
+Uklanjanje oglasa i cjelovito uređenje zasebne su jednokratne kupnje. Cijene s primjenjivim porezima prikazuju se prije kupnje. Bez uklanjanja oglasa besplatne značajke prikazuju natpisne oglase.
 
 ## 2. Podaci koji se koriste na vašem uređaju
 
@@ -70,11 +71,9 @@ Prilikom pokretanja aplikacija traži ažurirani status pristanka od UMP-a i po 
 
 - [Personalizirani i nepersonalizirani oglasi](https://support.google.com/admob/answer/7676680?hl=en)
 
-## 7. Informacije o kupnji za planiranu opciju bez oglasa
+## 7. Kupnje u aplikaciji
 
-Kupnje se planiraju obrađivati putem Appleove trgovine App Store u verziji koja uvodi opciju bez oglasa. Apple obrađuje podatke o plaćanju; Razvojni programer ne dobiva brojeve kreditnih kartica. Predviđa se da će aplikacija obrađivati identifikatore proizvoda te informacije o transakcijama ili pravima na kupnju potrebne za omogućavanje opcije, provjeru statusa kupnje i obnovu kupnji.
-
-Uvjeti opcije bit će prikazani prije kupnje. Onemogućivanjem oglasa ne brišu se već poslane reklamne informacije niti se zaustavlja Appleova obrada kupnje, sigurnosno kopiranje uređaja ili slične usluge. Prije uvođenja kupnji, ova će se politika ažurirati kako bi se opisala pohrana i prijenos podataka o kupnji stvarne implementacije.
+Apple obrađuje plaćanja. Accent koristi identifikatore proizvoda i provjerenu povijest kupnji na vašem uređaju za aktivaciju plaćenih značajki i obnovu kupnji. Razvojni programer ne prima brojeve kartica niti šalje povijest na vlastiti poslužitelj. Uklanjanje oglasa zaustavlja nove zahtjeve, ali ne briše već poslane podatke.
 
 ## 8. Spremanje i dijeljenje slika
 
