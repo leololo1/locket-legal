@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Suporte & legal"
+title: "Cutout Widget — Suporte & legal"
 lang: "pt-PT"
 text_direction: ltr
 permalink: /pt-PT/
 ---
 
-# Accent — Suporte & legal
+# Cutout Widget — Suporte & legal
 
-Crie widgets do ecrã principal e do ecrã de bloqueio a partir de recortes de fotografias e texto, diretamente no seu dispositivo.
+Recorte motivos das suas fotografias para criar autocolantes para widgets no ecrã principal. Um autocolante dá-lhe três sugestões com disposições, cores e padrões diferentes.
 
 - [Termos de Utilização](terms/)
 
@@ -16,4 +16,4 @@ Crie widgets do ecrã principal e do ecrã de bloqueio a partir de recortes de f
 
 Para visualizar a divulgação de acordo com a Lei Japonesa sobre Transações Comerciais Específicas, abra **Definições → Suporte & legal → Divulgação de transações comerciais** na aplicação.
 
-Contacto: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contacto: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Felhasználási feltételek"
+title: "Cutout Widget Felhasználási feltételek"
 lang: "hu"
 text_direction: ltr
 permalink: /hu/terms/
 ---
 
-# Accent Felhasználási feltételek
+# Cutout Widget Felhasználási feltételek
 
 
-Ezek a feltételek meghatározzák a Reo Morishige (森重 玲生, a "Fejlesztő") által biztosított Accent (az "alkalmazás") használatának feltételeit. Kérjük, olvassa el ezeket az alkalmazás használata előtt.
+Ezek a feltételek meghatározzák a Reo Morishige (森重 玲生, a "Fejlesztő") által biztosított Cutout Widget (az "alkalmazás") használatának feltételeit. Kérjük, olvassa el ezeket az alkalmazás használata előtt.
 
-Utoljára frissítve: 2026. október 19.
+Utoljára frissítve: 2026-12-05
 
 ## 1. Funkciók és követelmények
 
-Az alkalmazással fényképeket importálhat vagy készíthet, körülvághatja őket és elválaszthatja a témát a háttértől, kezelheti az anyagokat, fényképekből, szövegből és kézzel rajzolt grafikákból terveket állíthat össze, képeket exportálhat és widgeteket jeleníthet meg. A fotókivágások és a mentett tervek feldolgozása és tárolása az eszközén történik.
+Vágj ki részleteket a fotóidból, és készíts matricákat a főképernyő widgetjeihez. Egy matricához három különböző elrendezést, színpalettát és mintát kapsz.
 
 Az alkalmazáshoz iOS / iPadOS 26.0 vagy újabb verziót futtató iPhone vagy iPad szükséges. A widgetek elhelyezése, megjelenése és frissítési időzítése az eszköztől és az operációs rendszertől függ. Az alkalmazás nem garantálja, hogy minden fénykép kivágható vagy pontosan úgy jeleníthető meg, ahogyan azt tervezték.
 
@@ -31,13 +31,9 @@ Ne használja az Alkalmazást a vonatkozó törvények vagy közrend megsértés
 
 ## 4. Alkalmazáson belüli vásárlások
 
-A reklámok eltávolítása és a teljes összeállítás külön egyszeri vásárlás. Az árak az alkalmazandó adókkal együtt vásárlás előtt láthatók. Reklámeltávolítás nélkül az ingyenes funkciók szalaghirdetéseket jelenítenek meg.
+Az árak az alkalmazandó adókkal együtt vásárlás előtt láthatók. Reklámeltávolítás nélkül az ingyenes funkciók szalaghirdetéseket jelenítenek meg. Az ingyenes verzióban legfeljebb 5 widget készíthető.
 
-Készíts összeillő háttérképeket és widgeteket az egész Főképernyőre. A reklámok eltávolítása külön vásárolható meg.
-
-Rejtsd el az Accent szalaghirdetéseit. A teljes összeállítás külön vásárolható meg.
-
-Mindkét vásárlás végleges. Nincs előfizetés vagy automatikus megújítás.
+Rejtsd el a reklámsávokat, és készíts korlátlan számú widgetet. Egyszeri vásárlás. Nincs előfizetés.
 
 A fizetés az Apple App Store-ján keresztül történik. A vásárlás megerősítésekor az Apple-fiókodat terheljük.
 
@@ -77,4 +73,4 @@ Ezekre a feltételekre a japán jog az irányadó, a vonatkozó kötelező törv
 
 Fejlesztő: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

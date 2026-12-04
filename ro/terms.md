@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Termeni de utilizare"
+title: "Cutout Widget Termeni de utilizare"
 lang: "ro"
 text_direction: ltr
 permalink: /ro/terms/
 ---
 
-# Accent Termeni de utilizare
+# Cutout Widget Termeni de utilizare
 
 
-Acești termeni stabilesc condițiile de utilizare a Accent („Aplicația”), furnizată de Reo Morishige (森重 玲生, „Dezvoltatorul”). Vă rugăm să le citiți înainte de a utiliza aplicația.
+Acești termeni stabilesc condițiile de utilizare a Cutout Widget („Aplicația”), furnizată de Reo Morishige (森重 玲生, „Dezvoltatorul”). Vă rugăm să le citiți înainte de a utiliza aplicația.
 
-Ultima actualizare: 19 octombrie 2026
+Ultima actualizare: 2026-12-05
 
 ## 1. Caracteristici și cerințe
 
-Aplicația permite importarea sau realizarea fotografiilor, decuparea lor și separarea subiectelor de fundal, gestionarea materialelor, compunerea designurilor cu fotografii, text și desene de mână, exportarea imaginilor și afișarea widgeturilor. Decupajele foto și designurile salvate sunt procesate și stocate pe dispozitivul dvs.
+Decupează elemente din fotografii și creează abțibilduri pentru widgeturile de pe ecranul principal. Un abțibild îți oferă trei propuneri de aranjare, culori și modele.
 
 Aplicația necesită un iPhone sau iPad care rulează iOS / iPadOS 26.0 sau o versiune ulterioară. Plasarea widgetului, aspectul și timpul de reîmprospătare depind de dispozitiv și de sistemul de operare. Aplicația nu garantează că fiecare fotografie poate fi decupată sau afișată exact așa cum este prevăzut.
 
@@ -31,13 +31,9 @@ Nu utilizați aplicația cu încălcarea legii aplicabile sau a ordinii publice,
 
 ## 4. Achiziții în aplicație
 
-Eliminarea reclamelor și coordonarea totală sunt achiziții unice separate. Prețurile cu taxele aplicabile sunt afișate înainte de cumpărare. Funcțiile gratuite afișează bannere fără achiziția eliminării reclamelor.
+Prețurile cu taxele aplicabile sunt afișate înainte de cumpărare. Funcțiile gratuite afișează bannere fără achiziția eliminării reclamelor. Versiunea gratuită permite până la 5 widgeturi.
 
-Creează imagini de fundal și widgeturi asortate pentru întregul ecran principal. Eliminarea reclamelor se vinde separat.
-
-Ascunde bannerele publicitare din Accent. Coordonarea totală se vinde separat.
-
-Ambele achiziții sunt permanente. Fără abonament sau reînnoire automată.
+Ascunde bannerele publicitare și creează widgeturi nelimitate. Achiziție unică. Fără abonament.
 
 Plata se face prin App Store de la Apple și este debitată din contul Apple la confirmarea achiziției.
 
@@ -77,4 +73,4 @@ Acești termeni sunt guvernați de legea japoneză, fără a limita protecția o
 
 Dezvoltator: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Support og juridiske oplysninger"
+title: "Cutout Widget — Support og juridiske oplysninger"
 lang: "da"
 text_direction: ltr
 permalink: /da/
 ---
 
-# Accent — Support og juridiske oplysninger
+# Cutout Widget — Support og juridiske oplysninger
 
-Opret widgets til hjemmeskærmen og låseskærmen med udklippede motiver fra fotos og tekst direkte på din enhed.
+Fritlæg motiver fra dine billeder, og lav klistermærker til widgets på hjemmeskærmen. Få tre forslag med forskellige placeringer, farver og mønstre fra ét mærke.
 
 - [Brugervilkår](terms/)
 
@@ -16,4 +16,4 @@ Opret widgets til hjemmeskærmen og låseskærmen med udklippede motiver fra fot
 
 Oplysninger i henhold til Japans lov om bestemte kommercielle transaktioner findes i appen under **Indstillinger → Support & juridiske oplysninger → Offentliggørelse af kommercielle transaktioner**.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

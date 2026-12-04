@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Ketentuan Penggunaan"
+title: "Cutout Widget Ketentuan Penggunaan"
 lang: "id"
 text_direction: ltr
 permalink: /id/terms/
 ---
 
-# Accent Ketentuan Penggunaan
+# Cutout Widget Ketentuan Penggunaan
 
 
-Ketentuan ini menetapkan ketentuan untuk menggunakan Accent ("Aplikasi"), yang disediakan oleh Reo Morishige (森重 玲生, "Pengembang"). Harap membacanya sebelum menggunakan Aplikasi.
+Ketentuan ini menetapkan ketentuan untuk menggunakan Cutout Widget ("Aplikasi"), yang disediakan oleh Reo Morishige (森重 玲生, "Pengembang"). Harap membacanya sebelum menggunakan Aplikasi.
 
-Terakhir diperbarui: 19 Oktober 2026
+Terakhir diperbarui: 2026-12-05
 
 ## 1. Fitur dan persyaratan
 
-Aplikasi ini memungkinkan Anda mengimpor atau mengambil foto, memangkas foto dan memisahkan subjek dari latar belakang, mengelola materi, menyusun desain dengan foto, teks, dan gambar tangan, mengekspor gambar, serta menampilkan widget. Potongan foto dan desain yang disimpan diproses dan disimpan di perangkat Anda.
+Potong subjek dari foto untuk membuat stiker bagi widget Layar Utama. Pilih satu stiker dan dapatkan tiga desain dengan tata letak, warna, dan pola berbeda.
 
 Aplikasi ini memerlukan iPhone atau iPad yang menjalankan iOS / iPadOS 26.0 atau lebih baru. Penempatan widget, tampilan, dan waktu penyegaran bergantung pada perangkat dan sistem operasi. Aplikasi tidak menjamin bahwa setiap foto dapat dipotong atau ditampilkan persis seperti yang dimaksudkan.
 
@@ -31,13 +31,9 @@ Jangan menggunakan Aplikasi dengan melanggar hukum atau ketertiban umum yang ber
 
 ## 4. Pembelian Dalam App
 
-Hapus Iklan dan Koordinasi Total merupakan pembelian sekali bayar yang terpisah. Harga termasuk pajak yang berlaku ditampilkan sebelum pembelian. Fitur gratis menampilkan iklan banner jika Hapus Iklan tidak dibeli.
+Harga termasuk pajak yang berlaku ditampilkan sebelum pembelian. Fitur gratis menampilkan iklan banner jika Hapus Iklan tidak dibeli. Versi gratis memungkinkan hingga 5 widget.
 
-Buat wallpaper dan widget serasi untuk seluruh Layar Utama. Penghapusan iklan dijual terpisah.
-
-Sembunyikan iklan banner di Accent. Koordinasi total dijual terpisah.
-
-Kedua pembelian berlaku permanen. Tanpa langganan atau perpanjangan otomatis.
+Sembunyikan iklan banner dan buat widget tanpa batas. Pembelian sekali bayar. Tanpa langganan.
 
 Pembayaran melalui App Store Apple dan ditagihkan ke Akun Apple saat Anda mengonfirmasi pembelian.
 
@@ -77,4 +73,4 @@ Ketentuan ini diatur oleh hukum Jepang, tanpa membatasi perlindungan yang diberi
 
 Pengembang: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

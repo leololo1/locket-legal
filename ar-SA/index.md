@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — الدعم والشؤون القانونية"
+title: "Cutout Widget — الدعم والشؤون القانونية"
 lang: "ar-SA"
 text_direction: rtl
 permalink: /ar-SA/
 ---
 
-# Accent — الدعم والشؤون القانونية
+# Cutout Widget — الدعم والشؤون القانونية
 
-قم بإنشاء عناصر واجهة مستخدم للشاشة الرئيسية وشاشة القفل من قصاصات الصور والنصوص، مباشرة على جهازك.
+حوّل صورك إلى ملصقات لأدوات الشاشة الرئيسية. اختر ملصقًا لتحصل على ثلاثة تصاميم بتوزيعات وألوان ونقوش مختلفة.
 
 - [شروط الاستخدام](terms/)
 
@@ -16,4 +16,4 @@ permalink: /ar-SA/
 
 لعرض الإفصاح بموجب القانون الياباني بشأن المعاملات التجارية المحددة، افتح **الإعدادات → الدعم والشؤون القانونية → الإفصاح التجاري** في التطبيق.
 
-جهة الاتصال: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+جهة الاتصال: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

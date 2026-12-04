@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Pomoc i informacje prawne"
+title: "Cutout Widget — Pomoc i informacje prawne"
 lang: "pl"
 text_direction: ltr
 permalink: /pl/
 ---
 
-# Accent — Pomoc i informacje prawne
+# Cutout Widget — Pomoc i informacje prawne
 
-Twórz widżety ekranu głównego i ekranu blokady z wycinków zdjęć i tekstu bezpośrednio na swoim urządzeniu.
+Wytnij motywy ze zdjęć i stwórz naklejki do widżetów na ekranie początkowym. Z jednej naklejki otrzymasz trzy propozycje z różnymi układami, kolorami i wzorami.
 
 - [Warunki korzystania](terms/)
 
@@ -16,4 +16,4 @@ Twórz widżety ekranu głównego i ekranu blokady z wycinków zdjęć i tekstu 
 
 Aby wyświetlić informacje zgodnie z japońską ustawą o określonych transakcjach handlowych, otwórz w aplikacji **Ustawienia → Pomoc i informacje prawne → Ujawnianie transakcji handlowych**.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

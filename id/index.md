@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Dukungan & Legal"
+title: "Cutout Widget — Dukungan & Legal"
 lang: "id"
 text_direction: ltr
 permalink: /id/
 ---
 
-# Accent — Dukungan & Legal
+# Cutout Widget — Dukungan & Legal
 
-Buat widget layar beranda dan kunci layar dari potongan foto dan teks, langsung di perangkat Anda.
+Potong subjek dari foto untuk membuat stiker bagi widget Layar Utama. Pilih satu stiker dan dapatkan tiga desain dengan tata letak, warna, dan pola berbeda.
 
 - [Ketentuan Penggunaan](terms/)
 
@@ -16,4 +16,4 @@ Buat widget layar beranda dan kunci layar dari potongan foto dan teks, langsung 
 
 Untuk melihat pengungkapan berdasarkan Undang-undang Jepang tentang Transaksi Komersial Tertentu, buka **Pengaturan → Dukungan & Legal → Pengungkapan Transaksi Komersial** di aplikasi.
 
-Kontak: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontak: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

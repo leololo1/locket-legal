@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Supporto e informazioni legali"
+title: "Cutout Widget — Supporto e informazioni legali"
 lang: "it"
 text_direction: ltr
 permalink: /it/
 ---
 
-# Accent — Supporto e informazioni legali
+# Cutout Widget — Supporto e informazioni legali
 
-Crea widget per la schermata Home e la schermata di blocco da ritagli di foto e testo, direttamente sul tuo dispositivo.
+Ritaglia le tue foto e crea adesivi per i widget della schermata Home. Da un solo adesivo ottieni tre proposte con layout, colori e motivi diversi.
 
 - [Condizioni d'uso](terms/)
 
@@ -16,4 +16,4 @@ Crea widget per la schermata Home e la schermata di blocco da ritagli di foto e 
 
 Per visualizzare l’informativa prevista dalla legge giapponese sulle transazioni commerciali specificate, apri **Impostazioni → Supporto & informazioni legali → Divulgazione delle transazioni commerciali** nell’app.
 
-Contatto: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contatto: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

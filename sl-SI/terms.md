@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Pogoji uporabe"
+title: "Cutout Widget Pogoji uporabe"
 lang: "sl-SI"
 text_direction: ltr
 permalink: /sl-SI/terms/
 ---
 
-# Accent Pogoji uporabe
+# Cutout Widget Pogoji uporabe
 
 
-Ti pogoji določajo pogoje za uporabo Accent (»aplikacija«), ki jo zagotavlja Reo Morishige (森重 玲生, »razvijalec«). Pred uporabo aplikacije jih preberite.
+Ti pogoji določajo pogoje za uporabo Cutout Widget (»aplikacija«), ki jo zagotavlja Reo Morishige (森重 玲生, »razvijalec«). Pred uporabo aplikacije jih preberite.
 
-Zadnja posodobitev: 19. oktober 2026
+Zadnja posodobitev: 2026-12-05
 
 ## 1. Funkcije in zahteve
 
-Aplikacija vam omogoča uvoz ali fotografiranje, obrezovanje in izrezovanje predmetov, upravljanje materialov, sestavljanje dizajnov s fotografijami, besedilom in ročno napisanimi risbami, izvoz slik in prikaz pripomočkov. Izrezi fotografij in shranjeni dizajni se obdelajo in shranijo v vaši napravi.
+Izrežite motive s fotografij in ustvarite nalepke za pripomočke na domačem zaslonu. Ena nalepka prinese tri različne postavitve, barve in vzorce.
 
 Aplikacija zahteva iPhone ali iPad z operacijskim sistemom iOS / iPadOS 26.0 ali novejšim. Postavitev pripomočka, videz in čas osveževanja so odvisni od naprave in operacijskega sistema. Aplikacija ne jamči, da je mogoče vsako fotografijo izrezati ali prikazati točno tako, kot je predvideno.
 
@@ -31,13 +31,9 @@ Ne uporabljajte aplikacije v nasprotju z veljavno zakonodajo ali javnim redom, n
 
 ## 4. Nakupi v aplikaciji
 
-Odstranitev oglasov in celostna ureditev sta ločena enkratna nakupa. Cene z veljavnimi davki so prikazane pred nakupom. Brez odstranitve oglasov brezplačne funkcije prikazujejo pasične oglase.
+Cene z veljavnimi davki so prikazane pred nakupom. Brez odstranitve oglasov brezplačne funkcije prikazujejo pasične oglase. Brezplačna različica omogoča do 5 pripomočkov.
 
-Ustvarite ujemajoča se ozadja in gradnike za celoten začetni zaslon. Odstranitev oglasov se prodaja ločeno.
-
-Skrijte pasične oglase v Accentu. Celostna ureditev se prodaja ločeno.
-
-Oba nakupa sta trajna. Brez naročnine ali samodejnega podaljšanja.
+Skrijte oglasne pasice in ustvarjajte neomejeno število pripomočkov. Enkratni nakup. Brez naročnine.
 
 Plačilo poteka prek Applove trgovine App Store in bremeni vaš račun Apple ob potrditvi nakupa.
 
@@ -77,4 +73,4 @@ Te pogoje ureja japonska zakonodaja, ne da bi omejevala zaščito, ki vam jo zag
 
 Razvijalec: Reo Morishige (森重 玲生)
 
-E-pošta: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-pošta: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent — Chính sách quyền riêng tư"
+title: "Cutout Widget — Chính sách quyền riêng tư"
 lang: "vi"
 text_direction: ltr
 permalink: /vi/privacy/
 ---
 
-# Accent — Chính sách quyền riêng tư
+# Cutout Widget — Chính sách quyền riêng tư
 
 
-Reo Morishige (森重 玲生, "Nhà phát triển") mô tả bên dưới cách xử lý thông tin trong Accent ("Ứng dụng").
+Reo Morishige (森重 玲生, "Nhà phát triển") mô tả bên dưới cách xử lý thông tin trong Cutout Widget ("Ứng dụng").
 
-Cập nhật lần cuối: 19 tháng 10 năm 2026
+Cập nhật lần cuối: 2026-12-05
 
 ## 1. Tổng quan
 
-Ứng dụng tạo các tiện ích từ các ảnh cắt ra, văn bản và hình vẽ tay. Ảnh được xử lý và thiết kế được lưu trữ trên thiết bị của bạn. Ứng dụng không có tính năng đăng ký tài khoản hoặc tính năng gửi ảnh, chất liệu hoặc thiết kế đến máy chủ do Nhà phát triển vận hành.
+Tách chủ thể khỏi ảnh để làm sticker cho tiện ích trên Màn hình chính. Chọn một sticker để nhận ba thiết kế với bố cục, màu sắc và họa tiết khác nhau.
 
-Xóa quảng cáo và phối cảnh tổng thể là hai giao dịch mua một lần riêng biệt. Giá gồm thuế áp dụng được hiển thị trước khi mua. Các tính năng miễn phí hiển thị quảng cáo biểu ngữ nếu chưa mua tính năng xóa quảng cáo.
+Ảnh được xử lý và thiết kế được lưu trữ trên thiết bị của bạn. Ứng dụng không có tính năng đăng ký tài khoản hoặc tính năng gửi ảnh, chất liệu hoặc thiết kế đến máy chủ do Nhà phát triển vận hành.
 
 ## 2. Thông tin được sử dụng trên thiết bị của bạn
 
@@ -25,11 +25,7 @@ Xóa quảng cáo và phối cảnh tổng thể là hai giao dịch mua một l
 
 - Ảnh bạn chọn hoặc chụp, ảnh đã cắt hoặc tách nền, để tạo, hiển thị và chỉnh sửa chất liệu.
 
-- Hình vẽ tay và dữ liệu nét vẽ, để hiển thị, chỉnh sửa và sử dụng lại bản vẽ.
-
 - Tên chất liệu và thư mục, văn bản và cài đặt thiết kế như vị trí, màu sắc và kiểu dáng, để quản lý chất liệu và chỉnh sửa hoặc mở lại thiết kế.
-
-- Hình ảnh và cài đặt tiện ích, để hiển thị các thiết kế trên màn hình chính và màn hình khóa.
 
 - Chuyển động của thiết bị, chẳng hạn như nghiêng, trong khi hiển thị các hiệu ứng được hỗ trợ, để thay đổi phản xạ. Chuyển động không được lưu dưới dạng lịch sử đang diễn ra hoặc gửi tới Nhà phát triển.
 
@@ -47,6 +43,8 @@ Dữ liệu ứng dụng được lưu trên thiết bị của bạn. Hình ả
 
 Quyền được yêu cầu thông qua hệ điều hành và có thể thay đổi trong cài đặt thiết bị. Việc từ chối quyền có thể khiến tính năng liên quan không hoạt động được.
 
+Đọc lịch để hiển thị các sự kiện hôm nay trong tiện ích. Cutout Widget không chỉnh sửa hay tải sự kiện lên máy chủ.
+
 ## 5. Kết nối bên ngoài và dịch vụ của bên thứ ba
 
 Ảnh cắt ra được xử lý trên thiết bị của bạn. Ứng dụng liên lạc với các dịch vụ của Google được mô tả bên dưới để lấy quảng cáo và lấy sự đồng ý. Không có dịch vụ phân tích hành vi riêng biệt nào được tích hợp.
@@ -57,7 +55,7 @@ Chẩn đoán hệ điều hành, sao lưu thiết bị và đồng bộ hóa �
 
 ## 6. Quảng cáo và sự đồng ý của Google AdMob
 
-Ứng dụng hiển thị quảng cáo biểu ngữ bằng SDK quảng cáo trên thiết bị di động của Google và sử dụng SDK Google UMP để có các lựa chọn về sự đồng ý và quyền riêng tư tùy thuộc vào khu vực và hoàn cảnh của bạn. Quảng cáo xuất hiện trong giao diện của Ứng dụng; chúng không được bao gồm trong các tiện ích trên màn hình chính hoặc màn hình khóa hoặc hình ảnh được lưu hoặc chia sẻ từ Ứng dụng.
+Ứng dụng hiển thị quảng cáo biểu ngữ bằng SDK quảng cáo trên thiết bị di động của Google và sử dụng SDK Google UMP để có các lựa chọn về sự đồng ý và quyền riêng tư tùy thuộc vào khu vực và hoàn cảnh của bạn.
 
 Tùy thuộc vào cài đặt SDK, sự đồng ý của bạn và quyền của hệ điều hành, các thông tin như địa chỉ IP, thông tin và số nhận dạng thiết bị và ứng dụng, số lần hiển thị và tương tác quảng cáo cũng như chẩn đoán có thể được gửi tới Google. Vị trí gần đúng có thể được suy ra từ một địa chỉ IP. Thông tin này được sử dụng để phân phối và đo lường quảng cáo, ngăn chặn gian lận, duy trì và cải thiện dịch vụ cũng như quản lý sự đồng ý. Ứng dụng không chuyển ảnh, chất liệu cắt bỏ, nội dung văn bản hoặc thiết kế hay chuyển động của thiết bị tới SDK quảng cáo.
 
@@ -73,7 +71,7 @@ Khi khởi chạy, Ứng dụng yêu cầu trạng thái đồng ý cập nhật
 
 ## 7. Mua trong ứng dụng
 
-Apple xử lý thanh toán. Accent dùng mã sản phẩm và lịch sử mua đã xác minh trên thiết bị để mở tính năng trả phí và khôi phục giao dịch mua. Nhà phát triển không nhận số thẻ và không gửi lịch sử đến máy chủ riêng. Xóa quảng cáo ngừng các yêu cầu quảng cáo mới nhưng không xóa thông tin đã gửi.
+Apple xử lý thanh toán. Cutout Widget dùng mã sản phẩm và lịch sử mua đã xác minh trên thiết bị để mở tính năng trả phí và khôi phục giao dịch mua. Nhà phát triển không nhận số thẻ và không gửi lịch sử đến máy chủ riêng. Xóa quảng cáo ngừng các yêu cầu quảng cáo mới nhưng không xóa thông tin đã gửi.
 
 ## 8. Lưu và chia sẻ hình ảnh
 
@@ -103,4 +101,4 @@ Chính sách này sẽ được cập nhật khi các tính năng hoặc cách x
 
 Nhà phát triển: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

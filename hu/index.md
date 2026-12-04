@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Támogatás és jogi információk"
+title: "Cutout Widget — Támogatás és jogi információk"
 lang: "hu"
 text_direction: ltr
 permalink: /hu/
 ---
 
-# Accent — Támogatás és jogi információk
+# Cutout Widget — Támogatás és jogi információk
 
-Készítsen widgeteket fotókivágásokból és szövegből a Főképernyőre és a zárolási képernyőre, közvetlenül az eszközén.
+Vágj ki részleteket a fotóidból, és készíts matricákat a főképernyő widgetjeihez. Egy matricához három különböző elrendezést, színpalettát és mintát kapsz.
 
 - [Felhasználási feltételek](terms/)
 
@@ -16,4 +16,4 @@ Készítsen widgeteket fotókivágásokból és szövegből a Főképernyőre é
 
 A meghatározott kereskedelmi ügyletekről szóló japán törvény szerinti tájékoztatás megtekintéséhez nyissa meg az alkalmazásban a **Beállítások → Támogatás & jogi információk → Kereskedelmi tranzakció közzététele** menüpontot.
 
-Kapcsolat: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kapcsolat: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

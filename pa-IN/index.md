@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — ਮੱਦਦ ਅਤੇ ਕਾਨੂੰਨੀ"
+title: "Cutout Widget — ਮੱਦਦ ਅਤੇ ਕਾਨੂੰਨੀ"
 lang: "pa-IN"
 text_direction: ltr
 permalink: /pa-IN/
 ---
 
-# Accent — ਮੱਦਦ ਅਤੇ ਕਾਨੂੰਨੀ
+# Cutout Widget — ਮੱਦਦ ਅਤੇ ਕਾਨੂੰਨੀ
 
-ਆਪਣੀ ਡਿਵਾਈਸ 'ਤੇ, ਫੋਟੋ ਕਟਆਊਟ ਅਤੇ ਟੈਕਸਟ ਤੋਂ ਹੋਮ ਸਕ੍ਰੀਨ ਅਤੇ ਲੌਕ ਸਕ੍ਰੀਨ ਵਿਜੇਟਸ ਬਣਾਓ।
+ਫ਼ੋਟੋ ਵਿੱਚੋਂ ਆਪਣੀ ਪਸੰਦ ਦੀ ਚੀਜ਼ ਕੱਟ ਕੇ ਹੋਮ ਸਕ੍ਰੀਨ ਵਿਜੇਟ ਲਈ ਸਟਿੱਕਰ ਬਣਾਓ। ਇੱਕ ਸਟਿੱਕਰ ਨਾਲ ਵੱਖਰੀ ਸਜਾਵਟ, ਰੰਗ ਅਤੇ ਨਮੂਨੇ ਵਾਲੇ ਤਿੰਨ ਡਿਜ਼ਾਈਨ ਮਿਲਦੇ ਹਨ।
 
 - [ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ](terms/)
 
@@ -16,4 +16,4 @@ permalink: /pa-IN/
 
 ਜਾਪਾਨ ਦੇ ਖਾਸ ਵਪਾਰਕ ਲੈਣ-ਦੇਣ ਸੰਬੰਧੀ ਕਾਨੂੰਨ ਤਹਿਤ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਦੇਖਣ ਲਈ, ਐਪ ਵਿੱਚ **ਸੈਟਿੰਗ → ਮੱਦਦ ਅਤੇ ਕਾਨੂੰਨੀ → ਵਪਾਰਕ ਟ੍ਰਾਂਜੈਕਸ਼ਨ ਖੁਲਾਸਾ** ਖੋਲ੍ਹੋ।
 
-ਸੰਪਰਕ: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+ਸੰਪਰਕ: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

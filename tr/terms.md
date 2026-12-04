@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Kullanım Koşulları"
+title: "Cutout Widget Kullanım Koşulları"
 lang: "tr"
 text_direction: ltr
 permalink: /tr/terms/
 ---
 
-# Accent Kullanım Koşulları
+# Cutout Widget Kullanım Koşulları
 
 
-Bu şartlar, Reo Morishige (森重 玲生, "Geliştirici") tarafından sağlanan Accent'nin ("Uygulama") kullanımına ilişkin koşulları belirler. Lütfen Uygulamayı kullanmadan önce bunları okuyun.
+Bu şartlar, Reo Morishige (森重 玲生, "Geliştirici") tarafından sağlanan Cutout Widget'nin ("Uygulama") kullanımına ilişkin koşulları belirler. Lütfen Uygulamayı kullanmadan önce bunları okuyun.
 
-Son güncelleme: 19 Ekim 2026
+Son güncelleme: 2026-12-05
 
 ## 1. Özellikler ve gereksinimler
 
-Uygulama, fotoğrafları içe aktarmanıza veya çekmenize, nesneleri kırpmanıza ve kesmenize, malzemeleri yönetmenize, fotoğraflarla, metinlerle ve elle çizilmiş resimlerle tasarımlar oluşturmanıza, görüntüleri dışa aktarmanıza ve araç takımları görüntülemenize olanak tanır. Arka planı kaldırılmış fotoğraflar ve kaydedilen tasarımlar cihazınızda işlenir ve saklanır.
+Fotoğraflarındaki nesneleri kesip Ana Ekran araç takımları için çıkartmaya dönüştür. Bir çıkartmayla farklı düzen, renk ve desenlere sahip üç tasarım al.
 
 Uygulama, iOS / iPadOS 26.0 veya üzerini çalıştıran bir iPhone veya iPad gerektirir. Araç takımı yerleşimi, görünümü ve yenileme zamanlaması cihaza ve işletim sistemine bağlıdır. Uygulama, her fotoğrafın tam olarak istendiği gibi kesilip görüntülenebileceğini garanti etmez.
 
@@ -31,13 +31,9 @@ Uygulamayı yürürlükteki kanunları veya kamu düzenini ihlal edecek şekilde
 
 ## 4. Uygulama İçi Satın Almalar
 
-Reklam kaldırma ve bütünsel düzenleme ayrı tek seferlik satın almalardır. Geçerli vergileri içeren fiyatlar satın almadan önce gösterilir. Reklam kaldırma alınmadığında ücretsiz özelliklerde banner reklamlar gösterilir.
+Geçerli vergileri içeren fiyatlar satın almadan önce gösterilir. Reklam kaldırma alınmadığında ücretsiz özelliklerde banner reklamlar gösterilir. Ücretsiz sürümde en fazla 5 araç takımı oluşturabilirsiniz.
 
-Tüm Ana Ekranınız için uyumlu duvar kâğıtları ve araç takımları oluşturun. Reklam kaldırma ayrı satılır.
-
-Accent içindeki banner reklamları gizleyin. Bütünsel düzenleme ayrı satılır.
-
-İki satın alma da kalıcıdır. Abonelik veya otomatik yenileme yoktur.
+Banner reklamları kaldırın ve sınırsız araç takımı oluşturun. Tek seferlik satın alma. Abonelik yok.
 
 Ödeme Apple’ın App Store’u üzerinden yapılır ve satın almayı onayladığınızda Apple Hesabınıza yansıtılır.
 
@@ -77,4 +73,4 @@ Bu şartlar, yürürlükteki zorunlu yasaların size sağladığı korumaları s
 
 Geliştirici: Reo Morishige (森重 玲生)
 
-E-posta: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-posta: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

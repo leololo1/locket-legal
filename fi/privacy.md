@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent-sovelluksen tietosuojakäytäntö"
+title: "Cutout Widget-sovelluksen tietosuojakäytäntö"
 lang: "fi"
 text_direction: ltr
 permalink: /fi/privacy/
 ---
 
-# Accent-sovelluksen tietosuojakäytäntö
+# Cutout Widget-sovelluksen tietosuojakäytäntö
 
 
-Reo Morishige (森重 玲生, ‘kehittäjä’) kuvaa alla, miten tietoja käsitellään Accent-sovelluksessa (‘sovellus’).
+Reo Morishige (森重 玲生, ‘kehittäjä’) kuvaa alla, miten tietoja käsitellään Cutout Widget-sovelluksessa (‘sovellus’).
 
-Päivitetty: 19. lokakuuta 2026
+Päivitetty: 2026-12-05
 
 ## 1. Yleiskatsaus
 
-Sovellus luo widgetejä valokuvista irrotetuista kohteista, tekstistä ja käsin tehdyistä piirroksista. Valokuvat käsitellään ja sommitelmat tallennetaan omalla laitteellasi. Sovelluksessa ei ole tilin rekisteröintiä tai toimintoa, joka lähettää kuvia, materiaaleja tai sommitelmia kehittäjän ylläpitämälle palvelimelle.
+Rajaa kuvistasi kohteita tarroiksi ja asettele ne Koti-valikon widgetteihin. Yhdestä tarrasta saat kolme ehdotusta eri asetteluilla, väreillä ja kuvioilla.
 
-Mainosten poisto ja kokonaissuunnittelu ovat erillisiä kertaostoja. Hinnat soveltuvine veroineen näkyvät ennen ostoa. Ilmaistoiminnoissa on bannerimainoksia ilman mainosten poiston ostoa.
+Valokuvat käsitellään ja sommitelmat tallennetaan omalla laitteellasi. Sovelluksessa ei ole tilin rekisteröintiä tai toimintoa, joka lähettää kuvia, materiaaleja tai sommitelmia kehittäjän ylläpitämälle palvelimelle.
 
 ## 2. Laitteessa käytetyt tiedot
 
@@ -25,11 +25,7 @@ Sovellus käsittelee seuraavia tietoja paikallisesti tarjotakseen ominaisuuksia:
 
 - Valitsemasi tai ottamasi valokuvat sekä rajatut tai leikatut kuvat materiaalien luomista, näyttämistä ja muokkaamista varten.
 
-- Käsin tehdyt piirrokset ja viivojen tiedot piirrosten näyttämiseen, muokkaamiseen ja uudelleenkäyttöön.
-
 - Materiaalien ja kansioiden nimet, teksti sekä sommitteluvalinnat, kuten sijainti, väri ja tyyli, materiaalien hallintaan ja sommitelmien muokkaamiseen tai uudelleen avaamiseen.
-
-- Widget-kuvat ja asetukset sommitelmien näyttämiseen Koti-valikossa ja lukitulla näytöllä.
 
 - Laitteen liike, kuten kallistus, tuettujen tehosteiden näyttämisen aikana heijastusten vaihtelemiseksi. Liikettä ei tallenneta jatkuvana historiana tai lähetetä kehittäjälle.
 
@@ -47,6 +43,8 @@ Kuvat tuodaan käyttöjärjestelmän kuvavalitsimella, ja sovellus käsittelee v
 
 Lupia pyydetään käyttöjärjestelmän kautta, ja niitä voidaan muuttaa laitteen asetuksissa. Luvan epääminen voi estää kyseisen ominaisuuden toiminnan.
 
+Lukee kalenteriasi näyttääkseen tämän päivän tapahtumat widgetissä. Cutout Widget ei muokkaa tapahtumia eikä lähetä niitä palvelimelle.
+
 ## 5. Ulkoiset yhteydet ja kolmannen osapuolen palvelut
 
 Valokuvaleikkaukset käsitellään laitteellasi. Sovellus on yhteydessä alla kuvattuihin Google-palveluihin saadakseen mainoksia ja suostumusta. Erillistä käyttäytymisanalyysipalvelua ei ole integroitu.
@@ -57,7 +55,7 @@ Käyttöjärjestelmän diagnostiikka, laitteiden varmuuskopiot ja kuvien synkron
 
 ## 6. Google AdMob -mainokset ja suostumus
 
-Sovellus näyttää bannerimainoksia Google Mobile Ads SDK:n avulla ja käyttää Google UMP SDK:ta suostumukseen ja tietosuojavalintoihin alueesi ja olosuhteidesi mukaan. Mainokset näkyvät sovelluksen käyttöliittymässä; ne eivät sisälly Koti-valikon tai lukitun näytön widgeteihin eivätkä sovelluksesta tallennettuihin tai jaettuihin kuviin.
+Sovellus näyttää bannerimainoksia Google Mobile Ads SDK:n avulla ja käyttää Google UMP SDK:ta suostumukseen ja tietosuojavalintoihin alueesi ja olosuhteidesi mukaan.
 
 SDK-asetuksista, suostumuksestasi ja käyttöjärjestelmän käyttöoikeuksista riippuen Googlelle voidaan lähettää tietoja, kuten IP-osoitteita, laite- ja sovellustietoja ja tunnisteita, mainosten näyttökertoja ja vuorovaikutuksia sekä diagnostiikkatietoja. Arvioitu sijainti voidaan päätellä IP-osoitteesta. Näitä tietoja käytetään mainosten toimittamiseen ja mittaamiseen, petosten ehkäisyyn, palvelun ylläpitoon ja parantamiseen sekä suostumuksen hallintaan. Sovellus ei välitä valokuvia, leikkausmateriaaleja, tekstiä tai suunnittelusisältöä tai laitteen liikettä mainonta-SDK:lle.
 
@@ -73,7 +71,7 @@ Käynnistyksen yhteydessä sovellus pyytää UMP:ltä ajantasaisen suostumustila
 
 ## 7. Apin sisäiset ostot
 
-Apple käsittelee maksut. Accent käyttää laitteessasi tuotetunnuksia ja vahvistettua ostohistoriaa maksullisten toimintojen avaamiseen ja ostojen palauttamiseen. Kehittäjä ei saa korttinumeroita eikä lähetä ostohistoriaa omalle palvelimelleen. Mainosten poisto lopettaa uudet mainospyynnöt, mutta ei poista aiemmin lähetettyjä tietoja.
+Apple käsittelee maksut. Cutout Widget käyttää laitteessasi tuotetunnuksia ja vahvistettua ostohistoriaa maksullisten toimintojen avaamiseen ja ostojen palauttamiseen. Kehittäjä ei saa korttinumeroita eikä lähetä ostohistoriaa omalle palvelimelleen. Mainosten poisto lopettaa uudet mainospyynnöt, mutta ei poista aiemmin lähetettyjä tietoja.
 
 ## 8. Kuvien tallentaminen ja jakaminen
 
@@ -103,4 +101,4 @@ Tämä käytäntö päivitetään, kun ominaisuudet tai tietojen käsittely muut
 
 Kehittäjä: Reo Morishige (森重 玲生)
 
-Sähköposti: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Sähköposti: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

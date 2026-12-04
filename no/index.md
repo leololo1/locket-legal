@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Støtte & juridisk"
+title: "Cutout Widget — Støtte & juridisk"
 lang: "no"
 text_direction: ltr
 permalink: /no/
 ---
 
-# Accent — Støtte & juridisk
+# Cutout Widget — Støtte & juridisk
 
-Lag widgeter for Hjem-skjerm og låseskjerm fra bildeutskjæringer og tekst, rett på enheten din.
+Frilegg motiver fra bildene dine og lag klistremerker til widgeter på Hjem-skjermen. Velg ett klistremerke og få tre forslag med ulik plassering, farger og mønstre.
 
 - [Vilkår for bruk](terms/)
 
@@ -16,4 +16,4 @@ Lag widgeter for Hjem-skjerm og låseskjerm fra bildeutskjæringer og tekst, ret
 
 For å se opplysningene som kreves etter Japans lov om spesifiserte kommersielle transaksjoner, åpne **Innstillinger → Støtte & juridisk → Offentliggjøring av kommersielle transaksjoner** i appen.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

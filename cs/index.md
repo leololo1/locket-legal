@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Podpora a právní informace"
+title: "Cutout Widget — Podpora a právní informace"
 lang: "cs"
 text_direction: ltr
 permalink: /cs/
 ---
 
-# Accent — Podpora a právní informace
+# Cutout Widget — Podpora a právní informace
 
-Vytvářejte přímo na svém zařízení widgety pro plochu a zamknutou obrazovku z výřezů fotografií a textu.
+Vystřihněte motivy z fotek a vytvořte samolepky pro widgety na ploše. Z jedné samolepky získáte tři návrhy s různým rozvržením, barvami a vzory.
 
 - [Podmínky použití](terms/)
 
@@ -16,4 +16,4 @@ Vytvářejte přímo na svém zařízení widgety pro plochu a zamknutou obrazov
 
 Informace podle japonského zákona o určitých obchodních transakcích najdete v aplikaci v části **Nastavení → Podpora & právní informace → Informace o obchodních podmínkách**.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

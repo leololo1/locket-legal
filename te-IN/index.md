@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — మద్దతు & చట్టపరమైన"
+title: "Cutout Widget — మద్దతు & చట్టపరమైన"
 lang: "te-IN"
 text_direction: ltr
 permalink: /te-IN/
 ---
 
-# Accent — మద్దతు & చట్టపరమైన
+# Cutout Widget — మద్దతు & చట్టపరమైన
 
-మీ పరికరంలోనే ఫోటో కటౌట్‌లు మరియు టెక్స్ట్ నుండి హోమ్ స్క్రీన్ మరియు లాక్ స్క్రీన్ విడ్జెట్‌లను సృష్టించండి.
+ఫోటోల్లోని అంశాలను కత్తిరించి హోమ్ స్క్రీన్ విడ్జెట్‌ల కోసం స్టిక్కర్లు చేయండి. ఒక స్టిక్కర్‌తో వేర్వేరు అమరికలు, రంగులు, నమూనాలున్న మూడు డిజైన్లు పొందండి.
 
 - [వినియోగ నిబంధనలు](terms/)
 
@@ -16,4 +16,4 @@ permalink: /te-IN/
 
 జపాన్ నిర్దిష్ట వాణిజ్య లావాదేవీల చట్టం ప్రకారమైన సమాచారాన్ని చూడటానికి యాప్‌లో **సెట్టింగ్‌లు → సహాయం మరియు చట్టపరమైన సమాచారం → వాణిజ్య లావాదేవీ బహిర్గతం** తెరవండి.
 
-సంప్రదించండి: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+సంప్రదించండి: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

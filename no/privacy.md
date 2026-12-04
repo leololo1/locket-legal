@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Retningslinjer for personvern"
+title: "Cutout Widget Retningslinjer for personvern"
 lang: "no"
 text_direction: ltr
 permalink: /no/privacy/
 ---
 
-# Accent Retningslinjer for personvern
+# Cutout Widget Retningslinjer for personvern
 
 
-Reo Morishige (森重 玲生, "Utvikleren") beskriver nedenfor hvordan informasjon håndteres i Accent ("Appen").
+Reo Morishige (森重 玲生, "Utvikleren") beskriver nedenfor hvordan informasjon håndteres i Cutout Widget ("Appen").
 
-Sist oppdatert: 19. oktober 2026
+Sist oppdatert: 2026-12-05
 
 ## 1. Oversikt
 
-Appen lager widgeter fra fotoutklipp, tekst og håndskrevne tegninger. Bilder behandles og design lagres på enheten din. Appen har ingen kontoregistreringsfunksjon eller funksjon som sender bilder, materialer eller design til en server som drives av utvikleren.
+Frilegg motiver fra bildene dine og lag klistremerker til widgeter på Hjem-skjermen. Velg ett klistremerke og få tre forslag med ulik plassering, farger og mønstre.
 
-Annonsefjerning og helhetsdesign er separate engangskjøp. Priser inkludert gjeldende avgifter vises før kjøp. Gratis funksjoner viser bannerannonser uten kjøp av annonsefjerning.
+Bilder behandles og design lagres på enheten din. Appen har ingen kontoregistreringsfunksjon eller funksjon som sender bilder, materialer eller design til en server som drives av utvikleren.
 
 ## 2. Informasjon brukt på enheten din
 
@@ -25,11 +25,7 @@ Appen håndterer følgende informasjon lokalt for å tilby funksjonene:
 
 - Bilder du velger eller tar, og beskjærte eller klippede bilder, for å lage, vise og redigere materialer.
 
-- Håndskrevne tegninger og strekdata, for å vise, redigere og gjenbruke tegninger.
-
 - Materiale- og mappenavn, tekst og designinnstillinger som posisjon, farge og stil, for å administrere materialer og redigere eller gjenåpne design.
-
-- Widgetbilder og -innstillinger for å vise design på Hjem-skjermen og låseskjermen.
 
 - Enhetsbevegelse, for eksempel tilt, mens den viser støttede effekter, for å variere refleksjoner. Bevegelse lagres ikke som en løpende historikk eller sendes til utvikleren.
 
@@ -47,6 +43,8 @@ Bilder importeres ved hjelp av operativsystemets bildevelger; appen behandler bi
 
 Tillatelser er forespurt gjennom operativsystemet og kan endres i enhetsinnstillingene. Å nekte tillatelse kan forhindre at den relevante funksjonen fungerer.
 
+Leser kalenderen din for å vise dagens hendelser i widgeten. Cutout Widget endrer ikke hendelser og sender dem ikke til en server.
+
 ## 5. Eksterne tilkoblinger og tredjepartstjenester
 
 Fotoutskjæringer behandles på enheten din. Appen kommuniserer med Google-tjenestene beskrevet nedenfor for annonser og samtykke. Ingen egen atferdsanalysetjeneste er integrert.
@@ -57,7 +55,7 @@ Operativsystemdiagnostikk, sikkerhetskopiering av enheter og bildesynkronisering
 
 ## 6. Google AdMob annonser og samtykke
 
-Appen viser bannerannonser ved hjelp av Google Mobile Ads SDK og bruker Google UMP SDK for samtykke og personvernvalg avhengig av din region og omstendigheter. Annonser vises i appens grensesnitt; de er ikke inkludert i Hjem-skjerm- eller låseskjermwidgeter, eller bilder som er lagret eller delt fra appen.
+Appen viser bannerannonser ved hjelp av Google Mobile Ads SDK og bruker Google UMP SDK for samtykke og personvernvalg avhengig av din region og omstendigheter.
 
 Avhengig av SDK-innstillinger, ditt samtykke og operativsystemtillatelser, kan informasjon som IP-adresser, enhets- og appinformasjon og identifikatorer, annonsevisninger og interaksjoner og diagnostikk sendes til Google. Omtrentlig plassering kan utledes fra en IP-adresse. Denne informasjonen brukes til annonselevering og -måling, svindelforebygging, servicevedlikehold og -forbedring og samtykkebehandling. Appen sender ikke bilder, utklippsmaterialer, tekst eller designinnhold eller enhetsbevegelser til annonserings-SDK-en.
 
@@ -73,7 +71,7 @@ Ved lansering ber appen om en oppdatert samtykkestatus fra UMP og viser et samty
 
 ## 7. Kjøp i appen
 
-Apple håndterer betalinger. Accent bruker produktidentifikatorer og bekreftet kjøpshistorikk på enheten din for å aktivere betalte funksjoner og gjenopprette kjøp. Utvikleren mottar ikke kortnumre og sender ikke kjøpshistorikk til en egen server. Annonsefjerning stopper nye annonseforespørsler, men sletter ikke tidligere sendt informasjon.
+Apple håndterer betalinger. Cutout Widget bruker produktidentifikatorer og bekreftet kjøpshistorikk på enheten din for å aktivere betalte funksjoner og gjenopprette kjøp. Utvikleren mottar ikke kortnumre og sender ikke kjøpshistorikk til en egen server. Annonsefjerning stopper nye annonseforespørsler, men sletter ikke tidligere sendt informasjon.
 
 ## 8. Lagre og dele bilder
 
@@ -103,4 +101,4 @@ Denne policyen vil bli oppdatert når funksjoner eller informasjonshåndtering e
 
 Utvikler: Reo Morishige (森重 玲生)
 
-E-post: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-post: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent 使用條款"
+title: "Cutout Widget 使用條款"
 lang: "zh-Hant"
 text_direction: ltr
 permalink: /zh-Hant/terms/
 ---
 
-# Accent 使用條款
+# Cutout Widget 使用條款
 
 
-這些條款規定了使用Reo Morishige（森重 玲生，「開發者」）提供的Accent（「應用程式」）的條件。請在使用該應用程式之前閱讀它們。
+這些條款規定了使用Reo Morishige（森重 玲生，「開發者」）提供的Cutout Widget（「應用程式」）的條件。請在使用該應用程式之前閱讀它們。
 
-最後更新：2026年10月19日
+最後更新：2026年12月5日
 
 ## 1.特點及要求
 
-本應用程式提供照片匯入與拍攝、裁剪與去背、素材管理、照片與文字及手繪內容的組合設計、圖片匯出和小工具顯示功能。照片去背和作品儲存均在裝置上完成。
+將照片中的主體去背做成貼紙，再放進主畫面小工具。選一張貼紙，就能取得三種不同的版面、配色和背景圖案。
 
 該應用程式需要運行 iOS / iPadOS 26.0 或更高版本的 iPhone 或 iPad。小部件的放置、外觀和刷新時間取決於裝置和作業系統。該應用程式不保證每張照片都能完全按照預期剪切或顯示。
 
@@ -31,13 +31,9 @@ permalink: /zh-Hant/terms/
 
 ## 4. App內購買
 
-移除廣告與整體搭配是獨立的一次性購買項目。含適用稅費的價格會在購買前顯示。未購買移除廣告時，免費功能會顯示橫幅廣告。
+含適用稅費的價格會在購買前顯示。未購買移除廣告時，免費功能會顯示橫幅廣告。 免費版最多可以建立5個小工具。
 
-為整個主畫面製作搭配的背景圖片與小工具。移除廣告需另外購買。
-
-隱藏Accent中的橫幅廣告。整體搭配需另外購買。
-
-兩項均為永久有效的一次性購買，無訂閱或自動續訂。
+隱藏橫幅廣告，建立不限數量的小工具。 一次性購買，無訂閱。
 
 透過Apple的App Store付款，確認購買時將向您的Apple帳號收費。
 
@@ -77,4 +73,4 @@ Apple確認購買後即可使用付費功能。使用同一Apple帳號可在其�
 
 開發者：Reo Morishige(森重 玲生)
 
-電子郵件：[leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+電子郵件：[leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent - ಬೆಂಬಲ ಮತ್ತು ಕಾನೂನು"
+title: "Cutout Widget - ಬೆಂಬಲ ಮತ್ತು ಕಾನೂನು"
 lang: "kn-IN"
 text_direction: ltr
 permalink: /kn-IN/
 ---
 
-# Accent - ಬೆಂಬಲ ಮತ್ತು ಕಾನೂನು
+# Cutout Widget - ಬೆಂಬಲ ಮತ್ತು ಕಾನೂನು
 
-ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿಯೇ ಫೋಟೋ ಕಟೌಟ್‌ಗಳು ಮತ್ತು ಪಠ್ಯದಿಂದ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಮತ್ತು ಲಾಕ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳನ್ನು ರಚಿಸಿ.
+ಫೋಟೋದಲ್ಲಿನ ವಿಷಯವನ್ನು ಕತ್ತರಿಸಿ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳಿಗೆ ಸ್ಟಿಕ್ಕರ್ ಮಾಡಿ. ಒಂದೇ ಸ್ಟಿಕ್ಕರ್‌ನಿಂದ ಬೇರೆ ವಿನ್ಯಾಸ, ಬಣ್ಣ ಮತ್ತು ಹಿನ್ನೆಲೆ ಮಾದರಿಗಳ ಮೂರು ಆಯ್ಕೆಗಳನ್ನು ಪಡೆಯಿರಿ.
 
 - [ಬಳಕೆಯ ನಿಯಮಗಳು](terms/)
 
@@ -16,4 +16,4 @@ permalink: /kn-IN/
 
 ಜಪಾನ್‌ನ ನಿರ್ದಿಷ್ಟ ವಾಣಿಜ್ಯ ವಹಿವಾಟುಗಳ ಕಾಯಿದೆಯಡಿಯಲ್ಲಿ ನೀಡಿರುವ ಮಾಹಿತಿಯನ್ನು ನೋಡಲು, ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ **ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಬೆಂಬಲ ಮತ್ತು ಕಾನೂನು → ವಾಣಿಜ್ಯ ವಹಿವಾಟು ಬಹಿರಂಗಪಡಿಸುವಿಕೆ** ತೆರೆಯಿರಿ.
 
-ಸಂಪರ್ಕ: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+ಸಂಪರ್ಕ: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

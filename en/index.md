@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Accent — Support & Legal
+title: Cutout Widget — Support & Legal
 lang: "en"
 permalink: /en/
 ---
 
-# Accent — Support & Legal
+# Cutout Widget — Support & Legal
 
-Create home screen and lock screen widgets from photo cutouts and text, right on your device.
+Cutout Widget turns photo cutouts into Home Screen widgets. Choose a photo sticker to get three designs with different layouts, colors, and background patterns.
 
 - [Terms of Use](terms/)
 - [Privacy Policy](privacy/)
@@ -15,4 +15,4 @@ Create home screen and lock screen widgets from photo cutouts and text, right on
 
 To view the disclosure under Japan's Act on Specified Commercial Transactions, open **Settings → Support & Legal → Commercial Transaction Disclosure** in the app.
 
-Contact: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contact: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

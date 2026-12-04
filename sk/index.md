@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Podpora a právne informácie"
+title: "Cutout Widget — Podpora a právne informácie"
 lang: "sk"
 text_direction: ltr
 permalink: /sk/
 ---
 
-# Accent — Podpora a právne informácie
+# Cutout Widget — Podpora a právne informácie
 
-Vytvorte si miniaplikácie na domovskej obrazovke a uzamknutej obrazovke z výrezov fotografií a textu priamo na vašom zariadení.
+Vystrihnite motívy z fotiek a vytvorte nálepky pre widgety na ploche. Z jednej nálepky získate tri návrhy s rôznym rozložením, farbami a vzormi.
 
 - [Podmienky používania](terms/)
 
@@ -16,4 +16,4 @@ Vytvorte si miniaplikácie na domovskej obrazovke a uzamknutej obrazovke z výre
 
 Informácie podľa japonského zákona o určených obchodných transakciách nájdete v aplikácii cez **Nastavenia → Podpora a právne informácie → Informácie podľa zákona o obchodných transakciách**.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

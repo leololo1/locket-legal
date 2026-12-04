@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Tuki ja lakiasiat"
+title: "Cutout Widget — Tuki ja lakiasiat"
 lang: "fi"
 text_direction: ltr
 permalink: /fi/
 ---
 
-# Accent — Tuki ja lakiasiat
+# Cutout Widget — Tuki ja lakiasiat
 
-Luo omalla laitteellasi widgetejä Koti-valikkoon ja lukittuun näyttöön valokuvista irrotetuista kohteista ja tekstistä.
+Rajaa kuvistasi kohteita tarroiksi ja asettele ne Koti-valikon widgetteihin. Yhdestä tarrasta saat kolme ehdotusta eri asetteluilla, väreillä ja kuvioilla.
 
 - [Käyttöehdot](terms/)
 
@@ -16,4 +16,4 @@ Luo omalla laitteellasi widgetejä Koti-valikkoon ja lukittuun näyttöön valok
 
 Japanin tiettyjä kaupallisia liiketoimia koskevan lain mukaiset tiedot löytyvät sovelluksesta kohdasta **Asetukset → Tuki & lakiasiat → Kaupallisten liiketoimien julkistaminen**.
 
-Yhteystiedot: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Yhteystiedot: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

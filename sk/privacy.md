@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Zásady ochrany osobných údajov"
+title: "Cutout Widget Zásady ochrany osobných údajov"
 lang: "sk"
 text_direction: ltr
 permalink: /sk/privacy/
 ---
 
-# Accent Zásady ochrany osobných údajov
+# Cutout Widget Zásady ochrany osobných údajov
 
 
-Reo Morishige (森重 玲生, „Vývojár“) nižšie popisuje, ako sa s informáciami narába v Accent (ďalej len „Aplikácia“).
+Reo Morishige (森重 玲生, „Vývojár“) nižšie popisuje, ako sa s informáciami narába v Cutout Widget (ďalej len „Aplikácia“).
 
-Posledná aktualizácia: 19. októbra 2026
+Posledná aktualizácia: 2026-12-05
 
 ## 1. Prehľad
 
-Aplikácia vytvára miniaplikácie z výrezov fotografií, textu a ručne písaných kresieb. Fotografie sú spracované a návrhy sú uložené vo vašom zariadení. Aplikácia nemá žiadnu funkciu registrácie účtu ani funkciu, ktorá odosiela fotografie, materiály alebo návrhy na server prevádzkovaný Vývojárom.
+Vystrihnite motívy z fotiek a vytvorte nálepky pre widgety na ploche. Z jednej nálepky získate tri návrhy s rôznym rozložením, farbami a vzormi.
 
-Odstránenie reklám a celkové zladenie sú samostatné jednorazové nákupy. Ceny vrátane príslušných daní sa zobrazia pred nákupom. Bez zakúpenia odstránenia reklám sa pri bezplatných funkciách zobrazujú bannery.
+Fotografie sú spracované a návrhy sú uložené vo vašom zariadení. Aplikácia nemá žiadnu funkciu registrácie účtu ani funkciu, ktorá odosiela fotografie, materiály alebo návrhy na server prevádzkovaný Vývojárom.
 
 ## 2. Informácie používané vo vašom zariadení
 
@@ -25,11 +25,7 @@ Aplikácia spracováva nasledujúce informácie lokálne, aby poskytovala svoje 
 
 - Fotografie, ktoré vyberiete alebo nasnímate, a orezané alebo vystrihnuté obrázky na vytváranie, zobrazovanie a úpravu materiálov.
 
-- Ručne písané kresby a údaje o ťahoch na zobrazenie, úpravu a opätovné použitie kresieb.
-
 - Názvy materiálov a priečinkov, text a nastavenia dizajnu, ako je poloha, farba a štýl, na správu materiálov a úpravu alebo opätovné otvorenie návrhov.
-
-- Obrázky a nastavenia miniaplikácií na zobrazenie návrhov na domovskej a uzamknutej obrazovke.
 
 - Pohyb zariadenia, napríklad naklonenie, pri zobrazovaní podporovaných efektov na zmenu odrazov. Pohyb sa neuloží ako prebiehajúca história ani sa neodošle vývojárovi.
 
@@ -47,6 +43,8 @@ Fotografie sa importujú pomocou nástroja na výber fotografií operačného sy
 
 Povolenia sa vyžadujú prostredníctvom operačného systému a možno ich zmeniť v nastaveniach zariadenia. Odmietnutie povolenia môže zabrániť fungovaniu príslušnej funkcie.
 
+Číta váš kalendár a zobrazuje dnešné udalosti vo widgete. Cutout Widget udalosti neupravuje ani ich neposiela na server.
+
 ## 5. Externé pripojenia a služby tretích strán
 
 Výrezy fotografií sú spracované vo vašom zariadení. Aplikácia komunikuje so službami Google popísanými nižšie na účely reklám a súhlasu. Nie je integrovaná žiadna samostatná služba analýzy správania.
@@ -57,7 +55,7 @@ Diagnostika operačného systému, zálohy zariadenia a synchronizácia fotograf
 
 ## 6. Google AdMob reklamy a súhlas
 
-Aplikácia zobrazuje bannerové reklamy pomocou súpravy Google Mobile Ads SDK a používa súpravu Google UMP SDK na výber súhlasu a ochrany osobných údajov v závislosti od vášho regiónu a okolností. Reklamy sa zobrazujú v rozhraní aplikácie; nie sú zahrnuté v miniaplikáciách na domovskej obrazovke alebo na uzamknutej obrazovke, ani na obrázkoch uložených alebo zdieľaných z aplikácie.
+Aplikácia zobrazuje bannerové reklamy pomocou súpravy Google Mobile Ads SDK a používa súpravu Google UMP SDK na výber súhlasu a ochrany osobných údajov v závislosti od vášho regiónu a okolností.
 
 V závislosti od nastavení súpravy SDK, vášho súhlasu a povolení operačného systému sa môžu spoločnosti Google odosielať informácie, ako sú adresy IP, informácie a identifikátory zariadení a aplikácií, zobrazenia reklám a interakcie a diagnostika. Približná poloha sa dá odvodiť z adresy IP. Tieto informácie sa používajú na doručovanie a meranie reklamy, predchádzanie podvodom, údržbu a zlepšovanie služieb a správu súhlasov. Aplikácia neposiela do reklamnej súpravy SDK fotografie, výrezové materiály, textový alebo dizajnový obsah ani pohyb zariadenia.
 
@@ -73,7 +71,7 @@ Pri spustení aplikácia požaduje od UMP aktualizovaný stav súhlasu a v príp
 
 ## 7. Nákupy v apke
 
-Platby spracúva Apple. Accent používa identifikátory produktov a overenú históriu nákupov vo vašom zariadení na aktiváciu platených funkcií a obnovu nákupov. Vývojár nezískava čísla kariet ani neposiela históriu na vlastný server. Odstránenie reklám zastaví nové požiadavky na reklamy, ale nevymaže už odoslané informácie.
+Platby spracúva Apple. Cutout Widget používa identifikátory produktov a overenú históriu nákupov vo vašom zariadení na aktiváciu platených funkcií a obnovu nákupov. Vývojár nezískava čísla kariet ani neposiela históriu na vlastný server. Odstránenie reklám zastaví nové požiadavky na reklamy, ale nevymaže už odoslané informácie.
 
 ## 8. Ukladanie a zdieľanie obrázkov
 
@@ -103,4 +101,4 @@ Táto politika bude aktualizovaná, keď sa zmenia funkcie alebo spracovanie inf
 
 Vývojár: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

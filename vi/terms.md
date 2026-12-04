@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent — Điều khoản sử dụng"
+title: "Cutout Widget — Điều khoản sử dụng"
 lang: "vi"
 text_direction: ltr
 permalink: /vi/terms/
 ---
 
-# Accent — Điều khoản sử dụng
+# Cutout Widget — Điều khoản sử dụng
 
 
-Các điều khoản này đặt ra các điều kiện để sử dụng Accent ("Ứng dụng"), được cung cấp bởi Reo Morishige (森重 玲生, "Nhà phát triển"). Vui lòng đọc chúng trước khi sử dụng Ứng dụng.
+Các điều khoản này đặt ra các điều kiện để sử dụng Cutout Widget ("Ứng dụng"), được cung cấp bởi Reo Morishige (森重 玲生, "Nhà phát triển"). Vui lòng đọc chúng trước khi sử dụng Ứng dụng.
 
-Cập nhật lần cuối: 19 tháng 10 năm 2026
+Cập nhật lần cuối: 2026-12-05
 
 ## 1. Tính năng và yêu cầu
 
-Ứng dụng cho phép bạn nhập hoặc chụp ảnh, cắt ảnh và tách chủ thể khỏi nền, quản lý chất liệu, kết hợp ảnh, văn bản và hình vẽ tay thành thiết kế, xuất hình ảnh và hiển thị tiện ích. Ảnh tách nền được xử lý trên thiết bị của bạn; thiết kế cũng được lưu trên thiết bị.
+Tách chủ thể khỏi ảnh để làm sticker cho tiện ích trên Màn hình chính. Chọn một sticker để nhận ba thiết kế với bố cục, màu sắc và họa tiết khác nhau.
 
 Ứng dụng yêu cầu iPhone hoặc iPad chạy iOS / iPadOS 26.0 trở lên. Vị trí, giao diện và thời gian làm mới của tiện ích phụ thuộc vào thiết bị và hệ điều hành. Ứng dụng không đảm bảo rằng mọi bức ảnh đều có thể được cắt ra hoặc hiển thị chính xác như dự định.
 
@@ -31,13 +31,9 @@ Không sử dụng Ứng dụng vi phạm luật hiện hành hoặc trật tự
 
 ## 4. Mua trong ứng dụng
 
-Xóa quảng cáo và phối cảnh tổng thể là hai giao dịch mua một lần riêng biệt. Giá gồm thuế áp dụng được hiển thị trước khi mua. Các tính năng miễn phí hiển thị quảng cáo biểu ngữ nếu chưa mua tính năng xóa quảng cáo.
+Giá gồm thuế áp dụng được hiển thị trước khi mua. Các tính năng miễn phí hiển thị quảng cáo biểu ngữ nếu chưa mua tính năng xóa quảng cáo. Bản miễn phí cho phép tạo tối đa 5 widget.
 
-Tạo hình nền và tiện ích đồng bộ cho toàn bộ Màn hình chính. Tính năng xóa quảng cáo được bán riêng.
-
-Ẩn quảng cáo biểu ngữ trong Accent. Phối cảnh tổng thể được bán riêng.
-
-Cả hai đều là giao dịch mua vĩnh viễn. Không đăng ký hay tự động gia hạn.
+Ẩn quảng cáo biểu ngữ và tạo widget không giới hạn. Mua một lần. Không đăng ký.
 
 Thanh toán qua App Store của Apple và được tính vào Tài khoản Apple khi bạn xác nhận mua.
 
@@ -77,4 +73,4 @@ Các điều khoản này được điều chỉnh bởi luật pháp Nhật B�
 
 Nhà phát triển: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

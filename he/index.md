@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — תמיכה ומידע משפטי"
+title: "Cutout Widget — תמיכה ומידע משפטי"
 lang: "he"
 text_direction: rtl
 permalink: /he/
 ---
 
-# Accent — תמיכה ומידע משפטי
+# Cutout Widget — תמיכה ומידע משפטי
 
-צור ווידג'טים למסך הבית ולמסך הנעילה מגזרות תמונות וטקסט, ישירות במכשיר שלך.
+גזרו נושאים מהתמונות והפכו אותם למדבקות לווידג׳טים במסך הבית. ממדבקה אחת תקבלו שלוש הצעות עם פריסות, צבעים ודוגמאות שונות.
 
 - [תנאי שימוש](terms/)
 
@@ -16,4 +16,4 @@ permalink: /he/
 
 לצפייה בגילוי המידע הנדרש לפי החוק היפני בדבר עסקאות מסחריות מסוימות, פתח באפליקציה את **הגדרות ← תמיכה ומידע משפטי ← גילוי עסקאות מסחריות**.
 
-ליצירת קשר: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+ליצירת קשר: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

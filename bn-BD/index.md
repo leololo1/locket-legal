@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — সহায়তা ও আইনি তথ্য"
+title: "Cutout Widget — সহায়তা ও আইনি তথ্য"
 lang: "bn-BD"
 text_direction: ltr
 permalink: /bn-BD/
 ---
 
-# Accent — সহায়তা ও আইনি তথ্য
+# Cutout Widget — সহায়তা ও আইনি তথ্য
 
-সরাসরি আপনার ডিভাইসে ফটো কাটআউট এবং টেক্সট থেকে হোম স্ক্রীন এবং লক স্ক্রীন উইজেট তৈরি করুন।
+ছবির পছন্দের অংশ কেটে হোম স্ক্রিনের উইজেটের জন্য স্টিকার বানান। একটি স্টিকার থেকে ভিন্ন বিন্যাস, রং ও প্যাটার্নের তিনটি ডিজাইন পান।
 
 - [ব্যবহারের শর্তাবলী](terms/)
 
@@ -16,4 +16,4 @@ permalink: /bn-BD/
 
 জাপানের নির্দিষ্ট বাণিজ্যিক লেনদেন সংক্রান্ত আইনের অধীনে দেওয়া তথ্য দেখতে অ্যাপের **সেটিংস → সমর্থন এবং আইনি → বাণিজ্যিক লেনদেন প্রকাশ** খুলুন।
 
-যোগাযোগ: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+যোগাযোগ: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

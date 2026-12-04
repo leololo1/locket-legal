@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Politica de confidențialitate"
+title: "Cutout Widget Politica de confidențialitate"
 lang: "ro"
 text_direction: ltr
 permalink: /ro/privacy/
 ---
 
-# Accent Politica de confidențialitate
+# Cutout Widget Politica de confidențialitate
 
 
-Reo Morishige (森重 玲生, „Dezvoltatorul”) descrie mai jos modul în care sunt gestionate informațiile în Accent („Aplicația”).
+Reo Morishige (森重 玲生, „Dezvoltatorul”) descrie mai jos modul în care sunt gestionate informațiile în Cutout Widget („Aplicația”).
 
-Ultima actualizare: 19 octombrie 2026
+Ultima actualizare: 2026-12-05
 
 ## 1. Prezentare generală
 
-Aplicația creează widgeturi din decupaje foto, text și desene scrise de mână. Fotografiile sunt procesate și modelele sunt stocate pe dispozitivul dvs. Aplicația nu are nicio funcție de înregistrare a contului sau caracteristică care trimite fotografii, materiale sau modele către un server operat de Dezvoltator.
+Decupează elemente din fotografii și creează abțibilduri pentru widgeturile de pe ecranul principal. Un abțibild îți oferă trei propuneri de aranjare, culori și modele.
 
-Eliminarea reclamelor și coordonarea totală sunt achiziții unice separate. Prețurile cu taxele aplicabile sunt afișate înainte de cumpărare. Funcțiile gratuite afișează bannere fără achiziția eliminării reclamelor.
+Fotografiile sunt procesate și modelele sunt stocate pe dispozitivul dvs. Aplicația nu are nicio funcție de înregistrare a contului sau caracteristică care trimite fotografii, materiale sau modele către un server operat de Dezvoltator.
 
 ## 2. Informații utilizate pe dispozitivul dvs
 
@@ -25,11 +25,7 @@ Aplicația gestionează local următoarele informații pentru a oferi caracteris
 
 - Fotografiile selectate sau realizate de dvs., imaginile decupate și subiectele separate de fundal, pentru crearea, afișarea și editarea materialelor.
 
-- Desene de mână și datele liniilor trasate cu stiloul, pentru afișarea, editarea și reutilizarea desenelor.
-
 - Nume materiale și foldere, text și setări de design, cum ar fi poziția, culoarea și stilul, pentru a gestiona materialele și a edita sau redeschide modelele.
-
-- Imagini și setări widget, pentru a afișa modele pe ecranele de pornire și de blocare.
 
 - Mișcarea dispozitivului, cum ar fi înclinarea, în timp ce se afișează efectele acceptate, pentru a varia reflexiile. Mișcarea nu este salvată ca istoric în curs sau trimisă dezvoltatorului.
 
@@ -47,6 +43,8 @@ Fotografiile sunt importate folosind selectorul de fotografii al sistemului de o
 
 Permisiunile sunt solicitate prin sistemul de operare și pot fi modificate în setările dispozitivului. Refuzarea permisiunii poate împiedica funcționarea funcției relevante.
 
+Citește calendarul pentru a afișa evenimentele de astăzi în widget. Cutout Widget nu modifică și nu trimite evenimentele către un server.
+
 ## 5. Conexiuni externe și servicii de la terți
 
 Decupajele foto sunt procesate pe dispozitivul dvs. Aplicația comunică cu serviciile Google descrise mai jos pentru anunțuri și consimțământ. Nu este integrat niciun serviciu separat de analiză comportamentală.
@@ -57,7 +55,7 @@ Diagnosticarea sistemului de operare, backup-urile dispozitivului și sincroniza
 
 ## 6. Google AdMob reclame și consimțământ
 
-Aplicația afișează anunțuri banner folosind SDK-ul Google Mobile Ads și folosește SDK-ul Google UMP pentru consimțământ și opțiuni de confidențialitate, în funcție de regiune și circumstanțe. Anunțurile apar în interfața aplicației; nu sunt incluse în widgeturile ecranului principal sau ecranului de blocare sau imaginile salvate sau partajate din aplicație.
+Aplicația afișează anunțuri banner folosind SDK-ul Google Mobile Ads și folosește SDK-ul Google UMP pentru consimțământ și opțiuni de confidențialitate, în funcție de regiune și circumstanțe.
 
 În funcție de setările SDK, de consimțământul dvs. și de permisiunile sistemului de operare, informații precum adrese IP, informații și identificatori despre dispozitiv și aplicații, afișări și interacțiuni publicitare și diagnostice pot fi trimise la Google. Locația aproximativă poate fi dedusă dintr-o adresă IP. Aceste informații sunt utilizate pentru livrarea și măsurarea reclamelor, prevenirea fraudei, întreținerea și îmbunătățirea serviciilor și gestionarea consimțământului. Aplicația nu transmite fotografii, materiale decupate, conținut text sau design sau mișcarea dispozitivului către SDK-ul publicitar.
 
@@ -73,7 +71,7 @@ La lansare, aplicația solicită o stare actualizată a consimțământului de l
 
 ## 7. Achiziții în aplicație
 
-Apple procesează plățile. Accent folosește identificatorii produselor și istoricul verificat al cumpărăturilor de pe dispozitiv pentru a activa funcții plătite și a restaura achiziții. Dezvoltatorul nu primește numere de card și nu trimite istoricul unui server propriu. Eliminarea reclamelor oprește cererile noi, dar nu șterge informațiile deja trimise.
+Apple procesează plățile. Cutout Widget folosește identificatorii produselor și istoricul verificat al cumpărăturilor de pe dispozitiv pentru a activa funcții plătite și a restaura achiziții. Dezvoltatorul nu primește numere de card și nu trimite istoricul unui server propriu. Eliminarea reclamelor oprește cererile noi, dar nu șterge informațiile deja trimise.
 
 ## 8. Salvarea și partajarea imaginilor
 
@@ -103,4 +101,4 @@ Această politică va fi actualizată când caracteristicile sau gestionarea inf
 
 Dezvoltator: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

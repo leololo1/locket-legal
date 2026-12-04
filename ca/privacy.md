@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Política de privadesa de Accent"
+title: "Política de privadesa de Cutout Widget"
 lang: "ca"
 text_direction: ltr
 permalink: /ca/privacy/
 ---
 
-# Política de privadesa de Accent
+# Política de privadesa de Cutout Widget
 
 
-Reo Morishige (森重 玲生, el "Desenvolupador") descriu a continuació com es gestiona la informació a Accent (l'"Aplicació").
+Reo Morishige (森重 玲生, el "Desenvolupador") descriu a continuació com es gestiona la informació a Cutout Widget (l'"Aplicació").
 
-Última actualització: 19 d’octubre de 2026
+Última actualització: 2026-12-05
 
 ## 1. Visió general
 
-L'aplicació crea ginys a partir de retalls de fotos, text i dibuixos a mà. Les fotos es processen i els dissenys s'emmagatzemen al dispositiu. L'aplicació no ofereix registre de compte ni cap funció per enviar fotos, materials o dissenys a un servidor gestionat pel desenvolupador.
+Retalla les teves fotos i crea adhesius per als ginys de la pantalla d’inici. Tria un adhesiu i obtén tres propostes amb composicions, colors i motius diferents.
 
-L’eliminació d’anuncis i la coordinació total són compres úniques separades. Els preus amb els impostos aplicables es mostren abans de comprar. Sense comprar l’eliminació d’anuncis, les funcions gratuïtes mostren bàners.
+Les fotos es processen i els dissenys s'emmagatzemen al dispositiu. L'aplicació no ofereix registre de compte ni cap funció per enviar fotos, materials o dissenys a un servidor gestionat pel desenvolupador.
 
 ## 2. Informació utilitzada al dispositiu
 
@@ -25,11 +25,7 @@ L'aplicació gestiona la informació següent localment per oferir les seves fun
 
 - Fotos que seleccioneu o feu, i imatges retallades o amb el fons eliminat, per crear, mostrar i editar materials.
 
-- Dibuixos a mà i dades dels traços, per mostrar, editar i reutilitzar dibuixos.
-
 - Noms de materials i carpetes, text i ajustos de disseny com la posició, el color i l'estil, per gestionar materials i editar o reobrir dissenys.
-
-- Imatges i ajustos dels ginys, per mostrar dissenys a les pantalles d'inici i de bloqueig.
 
 - Moviments del dispositiu, com la inclinació, durant la visualització d'efectes compatibles, per variar els reflexos. El moviment no es desa com un historial continu ni s'envia al desenvolupador.
 
@@ -47,6 +43,8 @@ Les fotos s'importen mitjançant el selector de fotos del sistema operatiu; l'ap
 
 Els permisos es demanen a través del sistema operatiu i es poden canviar a la configuració del dispositiu. Denegar el permís pot impedir que la funció rellevant funcioni.
 
+Llegeix el teu calendari per mostrar els esdeveniments d’avui al widget. Cutout Widget no modifica ni envia esdeveniments a un servidor.
+
 ## 5. Connexions externes i serveis de tercers
 
 Els retalls de fotos es processen al dispositiu. L'aplicació es comunica amb els serveis de Google que es descriuen a continuació per obtenir anuncis i consentiment. No s'integra cap servei d'anàlisi del comportament independent.
@@ -57,7 +55,7 @@ Els diagnòstics del sistema operatiu, les còpies de seguretat del dispositiu i
 
 ## 6. Anuncis i consentiment Google AdMob
 
-L'aplicació mostra anuncis de bàner amb el Google Mobile Ads SDK i utilitza el Google UMP SDK per al consentiment i les opcions de privadesa, segons la vostra regió i circumstàncies. Els anuncis apareixen a la interfície de l'aplicació; no s'inclouen als ginys de la pantalla d'inici o de bloqueig, ni a les imatges desades o compartides des de l'aplicació.
+L'aplicació mostra anuncis de bàner amb el Google Mobile Ads SDK i utilitza el Google UMP SDK per al consentiment i les opcions de privadesa, segons la vostra regió i circumstàncies.
 
 Segons la configuració de l'SDK, el vostre consentiment i els permisos del sistema operatiu, es pot enviar a Google informació com ara adreces IP, informació i identificadors de dispositius i aplicacions, impressions i interaccions d'anuncis i diagnòstics. La ubicació aproximada es pot deduir d'una adreça IP. Aquesta informació s'utilitza per a l'entrega i mesura de publicitat, la prevenció del frau, el manteniment i la millora del servei i la gestió del consentiment. L'aplicació no passa fotos, materials retallats, contingut de text o disseny, ni moviment del dispositiu a l'SDK publicitari.
 
@@ -73,7 +71,7 @@ En iniciar-se, l'aplicació demana a UMP l'estat de consentiment actualitzat i m
 
 ## 7. Compres integrades
 
-Apple processa els pagaments. L’Accent utilitza identificadors de producte i l’historial verificat al dispositiu per activar funcions de pagament i restaurar compres. El desenvolupador no rep números de targeta ni envia l’historial a un servidor propi. Eliminar anuncis atura les noves sol·licituds publicitàries, però no esborra la informació ja enviada.
+Apple processa els pagaments. L’Cutout Widget utilitza identificadors de producte i l’historial verificat al dispositiu per activar funcions de pagament i restaurar compres. El desenvolupador no rep números de targeta ni envia l’historial a un servidor propi. Eliminar anuncis atura les noves sol·licituds publicitàries, però no esborra la informació ja enviada.
 
 ## 8. Desar i compartir imatges
 
@@ -103,4 +101,4 @@ Aquesta política s'actualitzarà quan canviïn les característiques o la gesti
 
 Desenvolupador: Reo Morishige (森重 玲生)
 
-Correu electrònic: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Correu electrònic: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — 지원 및 법적 고지"
+title: "Cutout Widget — 지원 및 법적 고지"
 lang: "ko"
 text_direction: ltr
 permalink: /ko/
 ---
 
-# Accent — 지원 및 법적 고지
+# Cutout Widget — 지원 및 법적 고지
 
-장치에서 바로 사진 컷아웃과 텍스트로 홈 화면과 잠금 화면 위젯을 만드세요.
+사진에서 피사체를 오려 홈 화면 위젯에 쓸 스티커를 만드세요. 스티커 한 장을 고르면 배치, 색상, 배경 무늬가 다른 디자인 3가지를 제안합니다.
 
 - [이용약관](terms/)
 
@@ -16,4 +16,4 @@ permalink: /ko/
 
 일본 특정상거래법에 따른 정보를 보려면 앱에서 **설정 → 지원 및 법적 고지 → 상업 거래 공개**를 여세요.
 
-연락처: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+연락처: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

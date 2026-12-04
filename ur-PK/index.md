@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — معاونت اور قانونی"
+title: "Cutout Widget — معاونت اور قانونی"
 lang: "ur-PK"
 text_direction: rtl
 permalink: /ur-PK/
 ---
 
-# Accent — معاونت اور قانونی
+# Cutout Widget — معاونت اور قانونی
 
-اپنے آلے پر ہی فوٹو کٹ آؤٹ اور ٹیکسٹ سے ہوم اسکرین اور لاک اسکرین ویجیٹس بنائیں۔
+اپنی تصاویر سے اسٹیکر بنائیں اور ہوم اسکرین کے وجٹس میں لگائیں۔ ایک اسٹیکر سے مختلف ترتیب، رنگ اور نقش والے تین ڈیزائن ملتے ہیں۔
 
 - [استعمال کی شرائط](terms/)
 
@@ -16,4 +16,4 @@ permalink: /ur-PK/
 
 جاپان کے مخصوص تجارتی لین دین کے قانون کے تحت معلومات دیکھنے کے لیے ایپ میں **ترتیبات ← مدد اور قانونی معلومات ← تجارتی لین دین کی معلومات** کھولیں۔
 
-رابطہ: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+رابطہ: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

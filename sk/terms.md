@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Podmienky používania"
+title: "Cutout Widget Podmienky používania"
 lang: "sk"
 text_direction: ltr
 permalink: /sk/terms/
 ---
 
-# Accent Podmienky používania
+# Cutout Widget Podmienky používania
 
 
-Tieto podmienky stanovujú podmienky používania Accent („Aplikácia“), ktorú poskytuje Reo Morishige (森重 玲生, „Vývojár“). Pred použitím aplikácie si ich prečítajte.
+Tieto podmienky stanovujú podmienky používania Cutout Widget („Aplikácia“), ktorú poskytuje Reo Morishige (森重 玲生, „Vývojár“). Pred použitím aplikácie si ich prečítajte.
 
-Posledná aktualizácia: 19. októbra 2026
+Posledná aktualizácia: 2026-12-05
 
 ## 1. Funkcie a požiadavky
 
-Aplikácia vám umožňuje importovať alebo fotografovať, orezávať a vystrihovať predmety, spravovať materiály, skladať návrhy s fotografiami, textom a ručne písanými kresbami, exportovať obrázky a zobrazovať widgety. Výrezy fotografií a uložené návrhy sú spracované a uložené vo vašom zariadení.
+Vystrihnite motívy z fotiek a vytvorte nálepky pre widgety na ploche. Z jednej nálepky získate tri návrhy s rôznym rozložením, farbami a vzormi.
 
 Aplikácia vyžaduje iPhone alebo iPad so systémom iOS / iPadOS 26.0 alebo novším. Umiestnenie miniaplikácie, vzhľad a čas obnovenia závisia od zariadenia a operačného systému. Aplikácia nezaručuje, že každá fotografia môže byť vystrihnutá alebo zobrazená presne podľa plánu.
 
@@ -31,13 +31,9 @@ Nepoužívajte aplikáciu v rozpore s platnými zákonmi alebo verejným poriadk
 
 ## 4. Nákupy v apke
 
-Odstránenie reklám a celkové zladenie sú samostatné jednorazové nákupy. Ceny vrátane príslušných daní sa zobrazia pred nákupom. Bez zakúpenia odstránenia reklám sa pri bezplatných funkciách zobrazujú bannery.
+Ceny vrátane príslušných daní sa zobrazia pred nákupom. Bez zakúpenia odstránenia reklám sa pri bezplatných funkciách zobrazujú bannery. Bezplatná verzia umožňuje najviac 5 widgetov.
 
-Vytvorte zladené tapety a widgety pre celú plochu. Odstránenie reklám sa predáva samostatne.
-
-Skryte bannerové reklamy v Accente. Celkové zladenie sa predáva samostatne.
-
-Oba nákupy sú trvalé. Bez predplatného a automatického obnovenia.
+Skryte bannerové reklamy a tvorte neobmedzený počet widgetov. Jednorazový nákup. Bez predplatného.
 
 Platba prebieha cez App Store spoločnosti Apple a účtuje sa vášmu Apple účtu pri potvrdení nákupu.
 
@@ -77,4 +73,4 @@ Tieto podmienky sa riadia japonským právom bez obmedzenia ochrany, ktorú vám
 
 Vývojár: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

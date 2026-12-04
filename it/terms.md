@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Condizioni d'uso"
+title: "Cutout Widget Condizioni d'uso"
 lang: "it"
 text_direction: ltr
 permalink: /it/terms/
 ---
 
-# Accent Condizioni d'uso
+# Cutout Widget Condizioni d'uso
 
 
-I presenti termini stabiliscono le condizioni per l'utilizzo di Accent (l'"App"), fornita da Reo Morishige (森重 玲生, lo "Sviluppatore"). Si prega di leggerli prima di utilizzare l'App.
+I presenti termini stabiliscono le condizioni per l'utilizzo di Cutout Widget (l'"App"), fornita da Reo Morishige (森重 玲生, lo "Sviluppatore"). Si prega di leggerli prima di utilizzare l'App.
 
-Ultimo aggiornamento: 19 ottobre 2026
+Ultimo aggiornamento: 2026-12-05
 
 ## 1. Caratteristiche e requisiti
 
-L’app ti consente di importare o scattare foto, ritagliarle e separare i soggetti dallo sfondo, gestire materiali, comporre progetti con foto, testo e disegni a mano, esportare immagini e visualizzare widget. I ritagli di foto e i progetti salvati vengono elaborati e archiviati sul tuo dispositivo.
+Ritaglia le tue foto e crea adesivi per i widget della schermata Home. Da un solo adesivo ottieni tre proposte con layout, colori e motivi diversi.
 
 L'app richiede un iPhone o iPad con iOS / iPadOS 26.0 o versione successiva. Il posizionamento, l'aspetto e i tempi di aggiornamento dei widget dipendono dal dispositivo e dal sistema operativo. L'App non garantisce che ogni foto possa essere ritagliata o visualizzata esattamente come previsto.
 
@@ -31,13 +31,9 @@ Non utilizzare l’app per violare la legge applicabile o l’ordine pubblico, i
 
 ## 4. Acquisti in-app
 
-Rimozione pubblicità e coordinamento totale sono acquisti singoli separati. I prezzi con le imposte applicabili sono mostrati prima dell’acquisto. Senza rimozione pubblicità, le funzioni gratuite mostrano banner pubblicitari.
+I prezzi con le imposte applicabili sono mostrati prima dell’acquisto. Senza rimozione pubblicità, le funzioni gratuite mostrano banner pubblicitari. La versione gratuita consente fino a 5 widget.
 
-Crea sfondi e widget coordinati per tutta la schermata Home. Rimozione pubblicità venduta separatamente.
-
-Nascondi i banner pubblicitari in Accent. Il coordinamento totale è venduto separatamente.
-
-Entrambi sono acquisti permanenti, senza abbonamento né rinnovo automatico.
+Nascondi i banner e crea tutti i widget che vuoi. Acquisto singolo. Nessun abbonamento.
 
 Il pagamento avviene tramite l’App Store di Apple e viene addebitato al tuo Apple Account alla conferma dell’acquisto.
 
@@ -77,4 +73,4 @@ I presenti termini sono regolati dalla legge giapponese, senza limitare le tutel
 
 Sviluppatore: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — การสนับสนุนและกฎหมาย"
+title: "Cutout Widget — การสนับสนุนและกฎหมาย"
 lang: "th"
 text_direction: ltr
 permalink: /th/
 ---
 
-# Accent — การสนับสนุนและกฎหมาย
+# Cutout Widget — การสนับสนุนและกฎหมาย
 
-สร้างวิดเจ็ตหน้าจอหลักและหน้าจอล็อกจากการตัดรูปภาพและข้อความบนอุปกรณ์ของคุณโดยตรง
+ตัดตัวแบบจากรูปให้เป็นสติกเกอร์สำหรับวิดเจ็ตบนหน้าจอโฮม ใช้สติกเกอร์หนึ่งชิ้นเพื่อรับสามดีไซน์ที่มีการจัดวาง สี และลายพื้นหลังต่างกัน
 
 - [ข้อกำหนดการใช้งาน](terms/)
 
@@ -16,4 +16,4 @@ permalink: /th/
 
 ข้อมูลตามกฎหมายว่าด้วยธุรกรรมทางการค้าเฉพาะของญี่ปุ่นอยู่ในแอปที่ **การตั้งค่า → ความช่วยเหลือและข้อมูลกฎหมาย → การเปิดเผยธุรกรรมทางการค้า**
 
-ติดต่อ: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+ติดต่อ: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

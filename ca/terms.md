@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Condicions d'ús de Accent"
+title: "Condicions d'ús de Cutout Widget"
 lang: "ca"
 text_direction: ltr
 permalink: /ca/terms/
 ---
 
-# Condicions d'ús de Accent
+# Condicions d'ús de Cutout Widget
 
 
-Aquests termes estableixen les condicions per utilitzar Accent (l'"Aplicació"), proporcionades per Reo Morishige (森重 玲生, el "Desenvolupador"). Si us plau, llegiu-los abans d'utilitzar l'aplicació.
+Aquests termes estableixen les condicions per utilitzar Cutout Widget (l'"Aplicació"), proporcionades per Reo Morishige (森重 玲生, el "Desenvolupador"). Si us plau, llegiu-los abans d'utilitzar l'aplicació.
 
-Última actualització: 19 d’octubre de 2026
+Última actualització: 2026-12-05
 
 ## 1. Característiques i requisits
 
-L'aplicació permet importar o fer fotos, retallar-les i separar-ne els motius del fons, gestionar materials, compondre dissenys amb fotos, text i dibuixos a mà, exportar imatges i mostrar ginys. Els retalls de fotos i els dissenys desats es processen i s'emmagatzemen al dispositiu.
+Retalla les teves fotos i crea adhesius per als ginys de la pantalla d’inici. Tria un adhesiu i obtén tres propostes amb composicions, colors i motius diferents.
 
 L'aplicació requereix un iPhone o iPad amb iOS / iPadOS 26.0 o posterior. La ubicació, l'aparença i el temps d'actualització del widget depenen del dispositiu i del sistema operatiu. L'aplicació no garanteix que totes les fotos es puguin retallar o mostrar exactament com es pretén.
 
@@ -31,13 +31,9 @@ No utilitzeu l'aplicació per infringir la legislació aplicable o l'ordre públ
 
 ## 4. Compres integrades
 
-L’eliminació d’anuncis i la coordinació total són compres úniques separades. Els preus amb els impostos aplicables es mostren abans de comprar. Sense comprar l’eliminació d’anuncis, les funcions gratuïtes mostren bàners.
+Els preus amb els impostos aplicables es mostren abans de comprar. Sense comprar l’eliminació d’anuncis, les funcions gratuïtes mostren bàners. La versió gratuïta permet fins a 5 ginys.
 
-Crea fons i ginys a joc per a tota la pantalla d’inici. L’eliminació d’anuncis es ven per separat.
-
-Amaga els bàners publicitaris de l’Accent. La coordinació total es ven per separat.
-
-Totes dues compres són permanents. Sense subscripció ni renovació automàtica.
+Amaga els bàners i crea ginys sense límits. Compra única. Sense subscripció.
 
 El pagament es fa a través de l’App Store d’Apple i es carrega al teu compte d’Apple en confirmar la compra.
 
@@ -77,4 +73,4 @@ Aquestes condicions es regeixen per la llei japonesa, sense limitar les protecci
 
 Desenvolupador: Reo Morishige (森重 玲生)
 
-Correu electrònic: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Correu electrònic: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

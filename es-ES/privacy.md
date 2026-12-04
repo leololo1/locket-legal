@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Política de Privacidad"
+title: "Cutout Widget Política de Privacidad"
 lang: "es-ES"
 text_direction: ltr
 permalink: /es-ES/privacy/
 ---
 
-# Accent Política de Privacidad
+# Cutout Widget Política de Privacidad
 
 
-Reo Morishige (森重 玲生, el "Desarrollador") describe a continuación cómo se maneja la información en Accent (la "Aplicación").
+Reo Morishige (森重 玲生, el "Desarrollador") describe a continuación cómo se maneja la información en Cutout Widget (la "Aplicación").
 
-Última actualización: 19 de octubre de 2026
+Última actualización: 2026-12-05
 
 ## 1. Descripción general
 
-La aplicación crea widgets a partir de recortes de fotografías, texto y dibujos escritos a mano. Las fotos se procesan y los diseños se almacenan en su dispositivo. La Aplicación no tiene ninguna función de registro de cuenta ni función que envíe fotos, materiales o diseños a un servidor operado por el Desarrollador.
+Recorta objetos de tus fotos y conviértelos en pegatinas para los widgets de inicio. Elige una pegatina y obtén tres propuestas de composición, color y fondo.
 
-Eliminar anuncios y la coordinación total son compras únicas independientes. Los precios con los impuestos aplicables se muestran antes de comprar. Las funciones gratuitas muestran anuncios de banner si no compras la eliminación de anuncios.
+Las fotos se procesan y los diseños se almacenan en su dispositivo. La Aplicación no tiene ninguna función de registro de cuenta ni función que envíe fotos, materiales o diseños a un servidor operado por el Desarrollador.
 
 ## 2. Información utilizada en su dispositivo
 
@@ -25,11 +25,7 @@ La aplicación maneja la siguiente información localmente para brindar sus func
 
 - Las fotografías seleccionadas o tomadas, las imágenes recortadas y los sujetos separados del fondo, para crear, mostrar y editar materiales.
 
-- Dibujos a mano y datos de los trazos, para mostrar, editar y reutilizar dibujos.
-
 - nombres de materiales y carpetas, texto y configuraciones de diseño, como posición, color y estilo, para administrar materiales y editar o reabrir diseños.
-
-- imágenes y configuraciones de widgets para mostrar diseños en las pantallas de inicio y de bloqueo.
 
 - movimiento del dispositivo, como inclinación, mientras se muestran los efectos admitidos, para variar los reflejos. El movimiento no se guarda como un historial continuo ni se envía al desarrollador.
 
@@ -47,6 +43,8 @@ Las fotos se importan utilizando el selector de fotos del sistema operativo; la 
 
 Los permisos se solicitan a través del sistema operativo y se pueden cambiar en la configuración del dispositivo. Denegar el permiso puede impedir que funcione la función correspondiente.
 
+Lee tu calendario para mostrar los eventos de hoy en tu widget. Cutout Widget no modifica ni envía eventos a un servidor.
+
 ## 5. Conexiones externas y servicios de terceros
 
 Los recortes de fotografías se procesan en su dispositivo. La aplicación se comunica con los servicios de Google que se describen a continuación para obtener anuncios y consentimiento. No se integra ningún servicio de análisis de comportamiento independiente.
@@ -57,7 +55,7 @@ Los diagnósticos del sistema operativo, las copias de seguridad del dispositivo
 
 ## 6. Google AdMob anuncios y consentimiento
 
-La aplicación muestra anuncios publicitarios utilizando Google Mobile Ads SDK y utiliza el SDK Google UMP para opciones de consentimiento y privacidad según su región y circunstancias. Los anuncios aparecen dentro de la interfaz de la aplicación; no están incluidos en los widgets de la pantalla de inicio o de la pantalla de bloqueo, ni en las imágenes guardadas o compartidas desde la aplicación.
+La aplicación muestra anuncios publicitarios utilizando Google Mobile Ads SDK y utiliza el SDK Google UMP para opciones de consentimiento y privacidad según su región y circunstancias.
 
 Dependiendo de la configuración del SDK, su consentimiento y los permisos del sistema operativo, se puede enviar a Google información como direcciones IP, información e identificadores de dispositivos y aplicaciones, impresiones e interacciones de anuncios y diagnósticos. La ubicación aproximada se puede inferir a partir de una dirección IP. Esta información se utiliza para la entrega y medición de publicidad, la prevención de fraude, el mantenimiento y mejora del servicio y la gestión del consentimiento. La aplicación no transfiere fotografías, materiales recortados, texto o contenido de diseño, ni movimiento del dispositivo al SDK de publicidad.
 
@@ -73,7 +71,7 @@ Al iniciar la aplicación, la aplicación solicita un estado de consentimiento a
 
 ## 7. Compras integradas
 
-Apple procesa los pagos. Accent utiliza los identificadores de producto y el historial verificado en tu dispositivo para activar funciones de pago y restaurar compras. El desarrollador no recibe tu número de tarjeta ni envía el historial a un servidor propio. Eliminar anuncios detiene nuevas solicitudes publicitarias, pero no borra la información ya enviada.
+Apple procesa los pagos. Cutout Widget utiliza los identificadores de producto y el historial verificado en tu dispositivo para activar funciones de pago y restaurar compras. El desarrollador no recibe tu número de tarjeta ni envía el historial a un servidor propio. Eliminar anuncios detiene nuevas solicitudes publicitarias, pero no borra la información ya enviada.
 
 ## 8. Guardar y compartir imágenes
 
@@ -103,4 +101,4 @@ Esta política se actualizará cuando cambien las características o el manejo d
 
 Desarrollador: Reo Morishige (森重 玲生)
 
-Correo electrónico: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Correo electrónico: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

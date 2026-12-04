@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Syarat Penggunaan"
+title: "Cutout Widget Syarat Penggunaan"
 lang: "ms"
 text_direction: ltr
 permalink: /ms/terms/
 ---
 
-# Accent Syarat Penggunaan
+# Cutout Widget Syarat Penggunaan
 
 
-Terma ini menetapkan syarat untuk menggunakan Accent ("Apl"), yang disediakan oleh Reo Morishige (森重 玲生, "Pembangun"). Sila baca syarat ini sebelum menggunakan Apl.
+Terma ini menetapkan syarat untuk menggunakan Cutout Widget ("Apl"), yang disediakan oleh Reo Morishige (森重 玲生, "Pembangun"). Sila baca syarat ini sebelum menggunakan Apl.
 
-Kemas kini terakhir: 19 Oktober 2026
+Kemas kini terakhir: 2026-12-05
 
 ## 1. Ciri dan keperluan
 
-Apl ini membolehkan anda mengimport atau mengambil foto, memangkas foto dan memisahkan subjek daripada latar belakang, mengurus bahan, menyusun reka bentuk dengan foto, teks dan lukisan tangan, mengeksport imej serta memaparkan widget. Potongan foto dan reka bentuk yang disimpan diproses dan disimpan pada peranti anda.
+Potong subjek daripada foto untuk membuat pelekat bagi widget Skrin Utama. Pilih satu pelekat untuk mendapat tiga reka bentuk dengan susun atur, warna dan corak berbeza.
 
 Aplikasi memerlukan iPhone atau iPad yang menjalankan iOS / iPadOS 26.0 atau lebih baru. Peletakan widget, penampilan dan masa muat semula bergantung pada peranti dan sistem pengendalian. Aplikasi ini tidak menjamin bahawa setiap foto boleh dipotong atau dipaparkan tepat seperti yang dimaksudkan.
 
@@ -31,13 +31,9 @@ Jangan gunakan Apl yang melanggar undang-undang yang terpakai atau ketenteraman 
 
 ## 4. Pembelian Dalam App
 
-Pembuangan iklan dan penyelarasan menyeluruh ialah pembelian sekali sahaja yang berasingan. Harga termasuk cukai yang berkenaan dipaparkan sebelum pembelian. Ciri percuma memaparkan iklan sepanduk tanpa pembelian pembuangan iklan.
+Harga termasuk cukai yang berkenaan dipaparkan sebelum pembelian. Ciri percuma memaparkan iklan sepanduk tanpa pembelian pembuangan iklan. Versi percuma membenarkan sehingga 5 widget.
 
-Cipta kertas dinding dan widget sepadan untuk seluruh Skrin Utama. Pembuangan iklan dijual berasingan.
-
-Sembunyikan iklan sepanduk dalam Accent. Penyelarasan menyeluruh dijual berasingan.
-
-Kedua-dua pembelian adalah kekal. Tiada langganan atau pembaharuan automatik.
+Sembunyikan iklan sepanduk dan cipta widget tanpa had. Pembelian sekali sahaja. Tiada langganan.
 
 Bayaran dibuat melalui App Store Apple dan dicaj kepada Akaun Apple apabila anda mengesahkan pembelian.
 
@@ -77,4 +73,4 @@ Terma ini dikawal oleh undang-undang Jepun, tanpa mengehadkan perlindungan yang 
 
 Pembangun: Reo Morishige (森重 玲生)
 
-E-mel: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mel: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

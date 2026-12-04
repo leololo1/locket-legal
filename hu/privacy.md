@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Adatvédelmi szabályzat"
+title: "Cutout Widget Adatvédelmi szabályzat"
 lang: "hu"
 text_direction: ltr
 permalink: /hu/privacy/
 ---
 
-# Accent Adatvédelmi szabályzat
+# Cutout Widget Adatvédelmi szabályzat
 
 
-Reo Morishige (森重 玲生, a "Fejlesztő") az alábbiakban ismerteti, hogyan kezeli az információkat a Accent (az "alkalmazás").
+Reo Morishige (森重 玲生, a "Fejlesztő") az alábbiakban ismerteti, hogyan kezeli az információkat a Cutout Widget (az "alkalmazás").
 
-Utoljára frissítve: 2026. október 19.
+Utoljára frissítve: 2026-12-05
 
 ## 1. Áttekintés
 
-Az alkalmazás widgeteket hoz létre fotókivágásokból, szövegekből és kézzel írt rajzokból. A fényképeket a rendszer feldolgozza, és a terveket az eszközön tárolja. Az alkalmazás nem rendelkezik fiókregisztrációs funkcióval, vagy olyan funkcióval, amely fényképeket, anyagokat vagy terveket küldene a Fejlesztő által üzemeltetett szerverre.
+Vágj ki részleteket a fotóidból, és készíts matricákat a főképernyő widgetjeihez. Egy matricához három különböző elrendezést, színpalettát és mintát kapsz.
 
-A reklámok eltávolítása és a teljes összeállítás külön egyszeri vásárlás. Az árak az alkalmazandó adókkal együtt vásárlás előtt láthatók. Reklámeltávolítás nélkül az ingyenes funkciók szalaghirdetéseket jelenítenek meg.
+A fényképeket a rendszer feldolgozza, és a terveket az eszközön tárolja. Az alkalmazás nem rendelkezik fiókregisztrációs funkcióval, vagy olyan funkcióval, amely fényképeket, anyagokat vagy terveket küldene a Fejlesztő által üzemeltetett szerverre.
 
 ## 2. Az eszközön használt információk
 
@@ -25,11 +25,7 @@ Az alkalmazás a következő információkat kezeli helyben a funkcióinak bizto
 
 - Az Ön által kiválasztott vagy készített fényképek, valamint a körülvágott és a háttértől elválasztott képek az anyagok létrehozásához, megjelenítéséhez és szerkesztéséhez.
 
-- Kézzel rajzolt grafikák és a tollvonások adatai a rajzok megjelenítéséhez, szerkesztéséhez és újbóli felhasználásához.
-
 - Anyag- és mappanevek, szöveg- és tervezési beállítások, például pozíció, szín és stílus az anyagok kezeléséhez, valamint a tervek szerkesztéséhez vagy újbóli megnyitásához.
-
-- Widget-képek és -beállítások a tervek megjelenítéséhez a Főképernyőn és a zárolási képernyőn.
 
 - Az eszköz mozgása, például dőlés, miközben támogatott effektusokat jelenít meg, a tükröződés megváltoztatásához. A mozgás nem mentődik folyamatos előzményként, és nem kerül elküldésre a Fejlesztőnek.
 
@@ -47,6 +43,8 @@ A fényképek importálása az operációs rendszer fotóválasztójával tört�
 
 Az engedélyeket az operációs rendszeren keresztül kérik, és az eszközbeállításokban módosíthatók. Az engedély megtagadása megakadályozhatja a vonatkozó funkció működését.
 
+Beolvassa a naptárát, hogy megjelenítse a mai eseményeket a widgetben. A Cutout Widget nem módosítja és nem tölti fel az eseményeket.
+
 ## 5. Külső kapcsolatok és harmadik féltől származó szolgáltatások
 
 A fotókivágások feldolgozása az eszközön történik. Az Alkalmazás a hirdetések és a beleegyezés érdekében kommunikál az alább leírt Google-szolgáltatásokkal. Nincs integrálva különálló viselkedéselemző szolgáltatás.
@@ -57,7 +55,7 @@ Az operációs rendszer diagnosztikáját, az eszközök biztonsági mentését 
 
 ## 6. Google AdMob hirdetések és hozzájárulás
 
-Az alkalmazás szalaghirdetéseket jelenít meg a Google Mobile Ads SDK használatával, és a Google UMP SDK-t használja a beleegyezéshez és az adatvédelmi döntésekhez az Ön régiójától és körülményeitől függően. A hirdetések az alkalmazás felületén jelennek meg; nem szerepelnek a Főképernyő vagy a zárolási képernyő widgetjeiben, illetve az alkalmazásból mentett vagy megosztott képekben.
+Az alkalmazás szalaghirdetéseket jelenít meg a Google Mobile Ads SDK használatával, és a Google UMP SDK-t használja a beleegyezéshez és az adatvédelmi döntésekhez az Ön régiójától és körülményeitől függően.
 
 Az SDK-beállításoktól, az Ön hozzájárulásától és az operációs rendszer engedélyeitől függően olyan információk is elküldhetők a Google-nak, mint az IP-címek, az eszköz- és alkalmazásinformációk és -azonosítók, a hirdetésmegjelenítések és -interakciók, valamint a diagnosztika. A hozzávetőleges hely egy IP-címből következtethető. Ezeket az információkat a hirdetések megjelenítésére és mérésére, a csalások megelőzésére, a szolgáltatások karbantartására és fejlesztésére, valamint a hozzájáruláskezelésre használjuk fel. Az Alkalmazás nem ad át fényképeket, kivágott anyagokat, szöveget vagy tervezési tartalmat, illetve az eszköz mozgását a hirdetési SDK-nak.
 
@@ -73,7 +71,7 @@ Indításkor az alkalmazás frissített hozzájárulási állapotot kér az UMP-
 
 ## 7. Alkalmazáson belüli vásárlások
 
-A fizetéseket az Apple kezeli. Az Accent a termékazonosítókat és az ellenőrzött vásárlási előzményeket az eszközödön használja a fizetős funkciók aktiválásához és a vásárlások visszaállításához. A fejlesztő nem kap kártyaszámokat, és nem küldi az előzményeket saját szerverre. A reklámok eltávolítása leállítja az új reklámkéréseket, de nem törli a már elküldött adatokat.
+A fizetéseket az Apple kezeli. Az Cutout Widget a termékazonosítókat és az ellenőrzött vásárlási előzményeket az eszközödön használja a fizetős funkciók aktiválásához és a vásárlások visszaállításához. A fejlesztő nem kap kártyaszámokat, és nem küldi az előzményeket saját szerverre. A reklámok eltávolítása leállítja az új reklámkéréseket, de nem törli a már elküldött adatokat.
 
 ## 8. Képek mentése és megosztása
 
@@ -103,4 +101,4 @@ Ez a szabályzat frissül, ha a funkciók vagy az információkezelés megválto
 
 Fejlesztő: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

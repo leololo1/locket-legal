@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Gizlilik Politikası"
+title: "Cutout Widget Gizlilik Politikası"
 lang: "tr"
 text_direction: ltr
 permalink: /tr/privacy/
 ---
 
-# Accent Gizlilik Politikası
+# Cutout Widget Gizlilik Politikası
 
 
-Reo Morishige (森重 玲生, "Geliştirici") aşağıda bilgilerin Accent'de ("Uygulama") nasıl işlendiğini açıklamaktadır.
+Reo Morishige (森重 玲生, "Geliştirici") aşağıda bilgilerin Cutout Widget'de ("Uygulama") nasıl işlendiğini açıklamaktadır.
 
-Son güncelleme: 19 Ekim 2026
+Son güncelleme: 2026-12-05
 
 ## 1. Genel Bakış
 
-Uygulama, arka planı kaldırılmış fotoğraflar, metin ve elle çizilmiş resimlerden araç takımları oluşturur. Fotoğraflar cihazınızda işlenir ve tasarımlar cihazınızda saklanır. Hesap kaydı özelliği yoktur. Fotoğrafları, malzemeleri veya tasarımları Geliştiricinin işlettiği bir sunucuya gönderen bir özellik de yoktur.
+Fotoğraflarındaki nesneleri kesip Ana Ekran araç takımları için çıkartmaya dönüştür. Bir çıkartmayla farklı düzen, renk ve desenlere sahip üç tasarım al.
 
-Reklam kaldırma ve bütünsel düzenleme ayrı tek seferlik satın almalardır. Geçerli vergileri içeren fiyatlar satın almadan önce gösterilir. Reklam kaldırma alınmadığında ücretsiz özelliklerde banner reklamlar gösterilir.
+Fotoğraflar cihazınızda işlenir ve tasarımlar cihazınızda saklanır. Hesap kaydı özelliği yoktur. Fotoğrafları, malzemeleri veya tasarımları Geliştiricinin işlettiği bir sunucuya gönderen bir özellik de yoktur.
 
 ## 2. Cihazınızda kullanılan bilgiler
 
@@ -25,11 +25,7 @@ Uygulama, özelliklerini sağlamak için aşağıdaki bilgileri yerel olarak iş
 
 - Materyal oluşturmak, görüntülemek ve düzenlemek için seçtiğiniz veya çektiğiniz fotoğraflar ve kırpılmış veya kesilmiş görüntüler.
 
-- Çizimleri görüntülemek, düzenlemek ve yeniden kullanmak için elle çizilmiş resimler ve kalem çizgisi verileri.
-
 - Malzemeleri yönetmek ve tasarımları düzenlemek veya yeniden açmak için malzeme ve klasör adları, metin ve konum, renk ve stil gibi tasarım ayarları.
-
-- Tasarımları Ana Ekran ve Kilit Ekranı üzerinde görüntülemek için araç takımı görüntüleri ve ayarları.
 
 - Yansımaları değiştirmek için desteklenen efektleri görüntülerken eğim gibi cihaz hareketi. Hareket devam eden bir geçmiş olarak kaydedilmez veya Geliştiriciye gönderilmez.
 
@@ -47,6 +43,8 @@ Fotoğraflar, işletim sisteminin fotoğraf seçicisi kullanılarak içe aktarı
 
 İzinler işletim sistemi aracılığıyla istenir ve cihaz ayarlarından değiştirilebilir. İznin reddedilmesi ilgili özelliğin çalışmasını engelleyebilir.
 
+Bugünün etkinliklerini araç takımınızda göstermek için takviminizi okur. Cutout Widget etkinlikleri değiştirmez veya sunucuya yüklemez.
+
 ## 5. Harici bağlantılar ve üçüncü taraf hizmetleri
 
 Arka planı kaldırılmış fotoğraflar cihazınızda işlenir. Uygulama, reklamlar ve izinler için aşağıda açıklanan Google hizmetleriyle iletişim kurar. Ayrı bir davranışsal analiz hizmeti entegre edilmemiştir.
@@ -57,7 +55,7 @@ Kullanım Koşullarını veya bu politikayı uygulama içi tarayıcıda açmak G
 
 ## 6. Google AdMob reklamları ve onay
 
-Uygulama, banner reklamları Google Mobile Ads SDK'sını kullanarak görüntüler ve bölgenize ve koşullarınıza bağlı olarak izin ve gizlilik seçenekleri için Google UMP SDK'yı kullanır. Reklamlar Uygulamanın arayüzünde görünür; ana ekrana veya kilit ekranı araç takımlarına veya Uygulamadan kaydedilen veya paylaşılan resimlere dahil edilmezler.
+Uygulama, banner reklamları Google Mobile Ads SDK'sını kullanarak görüntüler ve bölgenize ve koşullarınıza bağlı olarak izin ve gizlilik seçenekleri için Google UMP SDK'yı kullanır.
 
 SDK ayarlarınıza, onayınıza ve işletim sistemi izinlerinize bağlı olarak IP adresleri, cihaz ve uygulama bilgileri ve tanımlayıcılar, reklam gösterimleri ve etkileşimleri ile teşhisler gibi bilgiler Google'a gönderilebilir. Bir IP adresinden yaklaşık konum çıkarılabilir. Bu bilgiler, reklam sunumu ve ölçümü, dolandırıcılığın önlenmesi, hizmet bakımı ve iyileştirilmesi ve izin yönetimi için kullanılır. Uygulama, fotoğrafları, kesme malzemelerini, metin veya tasarım içeriğini veya cihaz hareketini reklam SDK'sına aktarmaz.
 
@@ -73,7 +71,7 @@ Uygulama başlatıldığında, UMP'den güncellenmiş bir izin durumu talep eder
 
 ## 7. Uygulama İçi Satın Almalar
 
-Ödemeleri Apple işler. Accent, ücretli özellikleri açmak ve satın almaları geri yüklemek için aygıtınızdaki ürün kimliklerini ve doğrulanmış satın alma geçmişini kullanır. Geliştirici kart numaranızı almaz ve geçmişi kendi sunucusuna göndermez. Reklam kaldırma yeni reklam isteklerini durdurur ancak önceden gönderilen bilgileri silmez.
+Ödemeleri Apple işler. Cutout Widget, ücretli özellikleri açmak ve satın almaları geri yüklemek için aygıtınızdaki ürün kimliklerini ve doğrulanmış satın alma geçmişini kullanır. Geliştirici kart numaranızı almaz ve geçmişi kendi sunucusuna göndermez. Reklam kaldırma yeni reklam isteklerini durdurur ancak önceden gönderilen bilgileri silmez.
 
 ## 8. Görüntüleri kaydetme ve paylaşma
 
@@ -103,4 +101,4 @@ Bu politika, özellikler veya bilgilerin işlenmesi değiştiğinde güncellenec
 
 Geliştirici: Reo Morishige (森重 玲生)
 
-E-posta: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-posta: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

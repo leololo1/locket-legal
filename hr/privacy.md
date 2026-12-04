@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Pravila o privatnosti aplikacije Accent"
+title: "Pravila o privatnosti aplikacije Cutout Widget"
 lang: "hr"
 text_direction: ltr
 permalink: /hr/privacy/
 ---
 
-# Pravila o privatnosti aplikacije Accent
+# Pravila o privatnosti aplikacije Cutout Widget
 
 
-Reo Morishige (森重 玲生, „Razvojni programer”) u nastavku opisuje kako se obrađuju informacije u aplikaciji Accent („Aplikacija”).
+Reo Morishige (森重 玲生, „Razvojni programer”) u nastavku opisuje kako se obrađuju informacije u aplikaciji Cutout Widget („Aplikacija”).
 
-Zadnje ažuriranje: 19. listopada 2026.
+Zadnje ažuriranje: 2026-12-05
 
 ## 1. Pregled
 
-Aplikacija stvara widgete od izrezanih motiva s fotografija, teksta i ručnih crteža. Fotografije se obrađuju, a dizajni pohranjuju na vašem uređaju. Aplikacija ne omogućuje registraciju računa niti slanje fotografija, materijala ili dizajna na poslužitelj kojim upravlja Razvojni programer.
+Izrežite motive s fotografija i napravite naljepnice za widgete na početnom zaslonu. Jedna naljepnica daje tri prijedloga s različitim rasporedom, bojama i uzorcima.
 
-Uklanjanje oglasa i cjelovito uređenje zasebne su jednokratne kupnje. Cijene s primjenjivim porezima prikazuju se prije kupnje. Bez uklanjanja oglasa besplatne značajke prikazuju natpisne oglase.
+Fotografije se obrađuju, a dizajni pohranjuju na vašem uređaju. Aplikacija ne omogućuje registraciju računa niti slanje fotografija, materijala ili dizajna na poslužitelj kojim upravlja Razvojni programer.
 
 ## 2. Podaci koji se koriste na vašem uređaju
 
@@ -25,11 +25,7 @@ Aplikacija obrađuje sljedeće informacije lokalno kako bi pružila svoje znača
 
 - Fotografije koje odaberete ili snimite te obrezane ili izrezane slike za izradu, prikaz i uređivanje materijala.
 
-- Ručni crteži i podaci o potezima, za prikaz, uređivanje i ponovnu uporabu crteža.
-
 - Nazivi materijala i mapa, tekst i postavke dizajna kao što su položaj, boja i stil, za upravljanje materijalima i uređivanje ili ponovno otvaranje dizajna.
-
-- Slike i postavke widgeta za prikaz dizajna na početnom i zaključanom zaslonu.
 
 - Kretanje uređaja, kao što je nagib, dok se prikazuju podržani efekti, za promjenu refleksije. Kretanje se ne sprema kao tekuća povijest niti se šalje razvojnom programeru.
 
@@ -47,6 +43,8 @@ Fotografije se uvoze pomoću alata za odabir fotografija operativnog sustava; ap
 
 Dopuštenja se traže putem operativnog sustava i mogu se promijeniti u postavkama uređaja. Odbijanje dopuštenja može spriječiti rad relevantne značajke.
 
+Čita vaš kalendar za prikaz današnjih događaja u widgetu. Cutout Widget ne mijenja događaje niti ih šalje na poslužitelj.
+
 ## 5. Vanjske veze i usluge trećih strana
 
 Izrezi fotografija obrađuju se na vašem uređaju. Aplikacija komunicira s Googleovim uslugama opisanim u nastavku za oglase i pristanak. Nije integrirana zasebna usluga analitike ponašanja.
@@ -57,7 +55,7 @@ Dijagnostikom operativnog sustava, sigurnosnim kopijama uređaja i sinkronizacij
 
 ## 6. Google AdMob oglasi i pristanak
 
-Aplikacija prikazuje oglase u obliku bannera pomoću Google Mobile Ads SDK-a i koristi Google UMP SDK za pristanak i opcije privatnosti, ovisno o vašoj regiji i okolnostima. Oglasi se prikazuju u sučelju aplikacije; nisu uključeni u widgete početnog ili zaključanog zaslona ni u slike spremljene ili podijeljene iz aplikacije.
+Aplikacija prikazuje oglase u obliku bannera pomoću Google Mobile Ads SDK-a i koristi Google UMP SDK za pristanak i opcije privatnosti, ovisno o vašoj regiji i okolnostima.
 
 Ovisno o postavkama SDK-a, vašem pristanku i dozvolama operativnog sustava, informacije kao što su IP adrese, podaci o uređaju i aplikaciji i identifikatori, pojavljivanja oglasa i interakcije te dijagnostika mogu se slati Googleu. Približna lokacija može se zaključiti iz IP adrese. Ovi se podaci koriste za isporuku i mjerenje oglašavanja, sprječavanje prijevara, održavanje i poboljšanje usluge te upravljanje pristankom. Aplikacija ne prosljeđuje fotografije, izrezane materijale, tekstualne ili dizajnerske sadržaje ili kretanje uređaja SDK-u za oglašavanje.
 
@@ -73,7 +71,7 @@ Prilikom pokretanja aplikacija traži ažurirani status pristanka od UMP-a i po 
 
 ## 7. Kupnje u aplikaciji
 
-Apple obrađuje plaćanja. Accent koristi identifikatore proizvoda i provjerenu povijest kupnji na vašem uređaju za aktivaciju plaćenih značajki i obnovu kupnji. Razvojni programer ne prima brojeve kartica niti šalje povijest na vlastiti poslužitelj. Uklanjanje oglasa zaustavlja nove zahtjeve, ali ne briše već poslane podatke.
+Apple obrađuje plaćanja. Cutout Widget koristi identifikatore proizvoda i provjerenu povijest kupnji na vašem uređaju za aktivaciju plaćenih značajki i obnovu kupnji. Razvojni programer ne prima brojeve kartica niti šalje povijest na vlastiti poslužitelj. Uklanjanje oglasa zaustavlja nove zahtjeve, ali ne briše već poslane podatke.
 
 ## 8. Spremanje i dijeljenje slika
 
@@ -103,4 +101,4 @@ Ova će se politika ažurirati kada se značajke ili rukovanje informacijama pro
 
 Programer: Reo Morishige (森重 玲生)
 
-E-pošta: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-pošta: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Assistance et mentions légales"
+title: "Cutout Widget — Assistance et mentions légales"
 lang: "fr-CA"
 text_direction: ltr
 permalink: /fr-CA/
 ---
 
-# Accent — Assistance et mentions légales
+# Cutout Widget — Assistance et mentions légales
 
-Créez des widgets pour vos écrans d’accueil et verrouillé à partir de photos détourées et de texte, directement sur votre appareil.
+Détourez vos photos pour créer des autocollants à placer dans vos widgets d’accueil. Un seul autocollant donne trois suggestions de disposition, de couleurs et de motifs.
 
 - [Conditions d’utilisation](terms/)
 
@@ -16,4 +16,4 @@ Créez des widgets pour vos écrans d’accueil et verrouillé à partir de phot
 
 Pour consulter les informations prévues par la loi japonaise sur les transactions commerciales spécifiées, ouvrez **Paramètres → Assistance et mentions légales → Informations relatives aux transactions commerciales** dans l’app.
 
-Contact : [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contact : [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Warunki użytkowania"
+title: "Cutout Widget Warunki użytkowania"
 lang: "pl"
 text_direction: ltr
 permalink: /pl/terms/
 ---
 
-# Accent Warunki użytkowania
+# Cutout Widget Warunki użytkowania
 
 
-Niniejsze warunki określają warunki korzystania z Accent („Aplikacja”), dostarczanej przez Reo Morishige (森重 玲生, „Programista”). Prosimy o zapoznanie się z nimi przed skorzystaniem z Aplikacji.
+Niniejsze warunki określają warunki korzystania z Cutout Widget („Aplikacja”), dostarczanej przez Reo Morishige (森重 玲生, „Programista”). Prosimy o zapoznanie się z nimi przed skorzystaniem z Aplikacji.
 
-Ostatnia aktualizacja: 19 października 2026
+Ostatnia aktualizacja: 2026-12-05
 
 ## 1. Funkcje i wymagania
 
-Aplikacja umożliwia importowanie i robienie zdjęć, przycinanie i wycinanie obiektów, zarządzanie materiałami, tworzenie projektów ze zdjęć, tekstu i odręcznych rysunków, eksportowanie obrazów i wyświetlanie widżetów. Wycinki zdjęć i zapisane projekty są przetwarzane i przechowywane na Twoim urządzeniu.
+Wytnij motywy ze zdjęć i stwórz naklejki do widżetów na ekranie początkowym. Z jednej naklejki otrzymasz trzy propozycje z różnymi układami, kolorami i wzorami.
 
 Aplikacja wymaga iPhone'a lub iPada z systemem iOS / iPadOS 26.0 lub nowszym. Umiejscowienie, wygląd i czas odświeżania widżetu zależą od urządzenia i systemu operacyjnego. Aplikacja nie gwarantuje, że każde zdjęcie będzie można wyciąć lub wyświetlić dokładnie zgodnie z przeznaczeniem.
 
@@ -31,13 +31,9 @@ Nie wolno korzystać z Aplikacji naruszając obowiązujące prawo lub porządek 
 
 ## 4. Zakupy w aplikacji
 
-Usuwanie reklam i pełna aranżacja to oddzielne zakupy jednorazowe. Ceny z odpowiednimi podatkami są widoczne przed zakupem. Bez zakupu usuwania reklam bezpłatne funkcje wyświetlają banery reklamowe.
+Ceny z odpowiednimi podatkami są widoczne przed zakupem. Bez zakupu usuwania reklam bezpłatne funkcje wyświetlają banery reklamowe. Bezpłatna wersja pozwala utworzyć do 5 widżetów.
 
-Twórz pasujące tapety i widżety dla całego ekranu początkowego. Usuwanie reklam jest sprzedawane oddzielnie.
-
-Ukryj banery reklamowe w Accent. Pełna aranżacja jest sprzedawana oddzielnie.
-
-Oba zakupy są bezterminowe. Bez subskrypcji i automatycznego odnawiania.
+Ukryj banery reklamowe i twórz widżety bez ograniczeń. Zakup jednorazowy. Bez subskrypcji.
 
 Płatność odbywa się przez App Store Apple. Twoje konto Apple zostanie obciążone po potwierdzeniu zakupu.
 
@@ -77,4 +73,4 @@ Niniejsze warunki podlegają prawu japońskiemu, bez ograniczania ochrony zapewn
 
 Twórca: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

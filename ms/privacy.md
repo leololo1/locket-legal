@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Dasar Privasi"
+title: "Cutout Widget Dasar Privasi"
 lang: "ms"
 text_direction: ltr
 permalink: /ms/privacy/
 ---
 
-# Accent Dasar Privasi
+# Cutout Widget Dasar Privasi
 
 
-Reo Morishige (森重 玲生, "Pembangun") menerangkan di bawah cara maklumat dikendalikan dalam Accent ("Apl").
+Reo Morishige (森重 玲生, "Pembangun") menerangkan di bawah cara maklumat dikendalikan dalam Cutout Widget ("Apl").
 
-Kemas kini terakhir: 19 Oktober 2026
+Kemas kini terakhir: 2026-12-05
 
 ## 1. Gambaran Keseluruhan
 
-Apl mencipta widget daripada potongan foto, teks dan lukisan tangan. Foto diproses dan reka bentuk disimpan pada peranti anda. Apl tidak mempunyai ciri pendaftaran akaun atau mekanisme yang menghantar foto, bahan atau reka bentuk ke pelayan yang dikendalikan oleh Pembangun.
+Potong subjek daripada foto untuk membuat pelekat bagi widget Skrin Utama. Pilih satu pelekat untuk mendapat tiga reka bentuk dengan susun atur, warna dan corak berbeza.
 
-Pembuangan iklan dan penyelarasan menyeluruh ialah pembelian sekali sahaja yang berasingan. Harga termasuk cukai yang berkenaan dipaparkan sebelum pembelian. Ciri percuma memaparkan iklan sepanduk tanpa pembelian pembuangan iklan.
+Foto diproses dan reka bentuk disimpan pada peranti anda. Apl tidak mempunyai ciri pendaftaran akaun atau mekanisme yang menghantar foto, bahan atau reka bentuk ke pelayan yang dikendalikan oleh Pembangun.
 
 ## 2. Maklumat yang digunakan pada peranti anda
 
@@ -25,11 +25,7 @@ Apl mengendalikan maklumat berikut secara tempatan untuk menyediakan ciri-ciriny
 
 - Foto yang anda pilih atau ambil, serta imej yang dipangkas atau dipisahkan daripada latar belakang, untuk mencipta, memaparkan dan mengedit bahan.
 
-- Lukisan tangan dan data garisan pen, untuk memaparkan, mengedit dan menggunakan semula lukisan.
-
 - Nama bahan dan folder, teks, serta tetapan reka bentuk seperti kedudukan, warna dan gaya, untuk mengurus bahan dan mengedit atau membuka semula reka bentuk.
-
-- Imej dan tetapan widget, untuk memaparkan reka bentuk pada skrin utama dan kunci.
 
 - Pergerakan peranti, seperti condong, semasa memaparkan kesan yang disokong, untuk mengubah pantulan. Pergerakan tidak disimpan sebagai sejarah berterusan atau dihantar kepada Pembangun.
 
@@ -47,6 +43,8 @@ Foto diimport menggunakan pemilih foto sistem pengendalian; Apl memproses foto y
 
 Kebenaran diminta melalui sistem pengendalian dan boleh ditukar dalam tetapan peranti. Menolak kebenaran boleh menghalang ciri yang berkaitan daripada berfungsi.
 
+Membaca kalendar untuk memaparkan acara hari ini dalam widget. Cutout Widget tidak mengubah atau memuat naik acara ke pelayan.
+
 ## 5. Sambungan luaran dan perkhidmatan pihak ketiga
 
 Potongan foto diproses pada peranti anda. Apl berkomunikasi dengan perkhidmatan Google yang diterangkan di bawah untuk iklan dan persetujuan. Tiada perkhidmatan analisis tingkah laku berasingan disepadukan.
@@ -57,7 +55,7 @@ Diagnostik sistem pengendalian, sandaran peranti dan penyegerakan foto dikendali
 
 ## 6. Iklan dan persetujuan Google AdMob
 
-Apl memaparkan iklan sepanduk menggunakan Google Mobile Ads SDK dan menggunakan SDK Google UMP untuk pilihan persetujuan dan privasi bergantung pada wilayah dan keadaan anda. Iklan muncul dalam antara muka Apl; ia tidak disertakan dalam widget Skrin Utama atau Skrin Kunci, atau imej yang disimpan atau dikongsi daripada Apl.
+Apl memaparkan iklan sepanduk menggunakan Google Mobile Ads SDK dan menggunakan SDK Google UMP untuk pilihan persetujuan dan privasi bergantung pada wilayah dan keadaan anda.
 
 Bergantung pada tetapan SDK, persetujuan anda dan kebenaran sistem pengendalian, maklumat seperti alamat IP, maklumat peranti dan apl serta pengecam, tera iklan dan interaksi serta diagnostik boleh dihantar kepada Google. Anggaran lokasi boleh disimpulkan daripada alamat IP. Maklumat ini digunakan untuk penghantaran dan pengukuran pengiklanan, pencegahan penipuan, penyelenggaraan dan penambahbaikan perkhidmatan serta pengurusan persetujuan. Apl tidak menghantar foto, bahan potongan, teks atau kandungan reka bentuk, atau gerakan peranti ke SDK pengiklanan.
 
@@ -73,7 +71,7 @@ Semasa pelancaran, Apl meminta status persetujuan yang dikemas kini daripada UMP
 
 ## 7. Pembelian Dalam App
 
-Apple memproses bayaran. Accent menggunakan ID produk dan sejarah pembelian yang disahkan pada peranti anda untuk membuka ciri berbayar dan memulihkan pembelian. Pembangun tidak menerima nombor kad atau menghantar sejarah ke pelayannya sendiri. Pembuangan iklan menghentikan permintaan iklan baharu tetapi tidak memadam maklumat yang sudah dihantar.
+Apple memproses bayaran. Cutout Widget menggunakan ID produk dan sejarah pembelian yang disahkan pada peranti anda untuk membuka ciri berbayar dan memulihkan pembelian. Pembangun tidak menerima nombor kad atau menghantar sejarah ke pelayannya sendiri. Pembuangan iklan menghentikan permintaan iklan baharu tetapi tidak memadam maklumat yang sudah dihantar.
 
 ## 8. Menyimpan dan berkongsi imej
 
@@ -103,4 +101,4 @@ Dasar ini akan dikemas kini apabila ciri atau pengendalian maklumat berubah. Per
 
 Pembangun: Reo Morishige (森重 玲生)
 
-E-mel: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mel: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

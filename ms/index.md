@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Sokongan & Undang-undang"
+title: "Cutout Widget — Sokongan & Undang-undang"
 lang: "ms"
 text_direction: ltr
 permalink: /ms/
 ---
 
-# Accent — Sokongan & Undang-undang
+# Cutout Widget — Sokongan & Undang-undang
 
-Cipta widget Skrin Utama dan Skrin Kunci daripada potongan foto dan teks, terus pada peranti anda.
+Potong subjek daripada foto untuk membuat pelekat bagi widget Skrin Utama. Pilih satu pelekat untuk mendapat tiga reka bentuk dengan susun atur, warna dan corak berbeza.
 
 - [Syarat Penggunaan](terms/)
 
@@ -16,4 +16,4 @@ Cipta widget Skrin Utama dan Skrin Kunci daripada potongan foto dan teks, terus 
 
 Untuk melihat pendedahan di bawah Akta Jepun mengenai Transaksi Komersial Tertentu, buka **Tetapan → Sokongan & Undang-undang → Maklumat Transaksi Komersial** dalam apl.
 
-Hubungi: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Hubungi: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

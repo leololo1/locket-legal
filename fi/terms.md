@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent-sovelluksen käyttöehdot"
+title: "Cutout Widget-sovelluksen käyttöehdot"
 lang: "fi"
 text_direction: ltr
 permalink: /fi/terms/
 ---
 
-# Accent-sovelluksen käyttöehdot
+# Cutout Widget-sovelluksen käyttöehdot
 
 
-Nämä ehdot koskevat Reo Morishigen (森重 玲生, ‘kehittäjä’) tarjoaman Accent-sovelluksen (‘sovellus’) käyttöä. Lue ehdot ennen sovelluksen käyttöä.
+Nämä ehdot koskevat Reo Morishigen (森重 玲生, ‘kehittäjä’) tarjoaman Cutout Widget-sovelluksen (‘sovellus’) käyttöä. Lue ehdot ennen sovelluksen käyttöä.
 
-Päivitetty: 19. lokakuuta 2026
+Päivitetty: 2026-12-05
 
 ## 1. Ominaisuudet ja vaatimukset
 
-Sovelluksella voi tuoda ja ottaa valokuvia, rajata niitä ja irrottaa kohteita, hallita materiaaleja, sommitella kuvia, tekstiä ja käsin tehtyjä piirroksia, viedä kuvia ja näyttää widgetejä. Irrotetut kohteet ja tallennetut sommitelmat käsitellään ja tallennetaan omalla laitteellasi.
+Rajaa kuvistasi kohteita tarroiksi ja asettele ne Koti-valikon widgetteihin. Yhdestä tarrasta saat kolme ehdotusta eri asetteluilla, väreillä ja kuvioilla.
 
 Sovellus vaatii iPhonen tai iPadin, jossa on iOS / iPadOS 26.0 tai uudempi. Widgetien sijainti, ulkoasu ja päivitysaika riippuvat laitteesta ja käyttöjärjestelmästä. Sovellus ei takaa, että jokainen valokuva voidaan leikata tai näyttää täsmälleen tarkoitetulla tavalla.
 
@@ -31,13 +31,9 @@ Oikeudet sovellukseen tuotuihin materiaaleihin ja sommitelmiin säilyvät sinull
 
 ## 4. Apin sisäiset ostot
 
-Mainosten poisto ja kokonaissuunnittelu ovat erillisiä kertaostoja. Hinnat soveltuvine veroineen näkyvät ennen ostoa. Ilmaistoiminnoissa on bannerimainoksia ilman mainosten poiston ostoa.
+Hinnat soveltuvine veroineen näkyvät ennen ostoa. Ilmaistoiminnoissa on bannerimainoksia ilman mainosten poiston ostoa. Ilmaisversiossa voi luoda enintään 5 widgettiä.
 
-Luo yhteensopivat taustakuvat ja widgetit koko Koti-valikkoon. Mainosten poisto myydään erikseen.
-
-Piilota Accent-sovelluksen bannerimainokset. Kokonaissuunnittelu myydään erikseen.
-
-Molemmat ostot ovat pysyviä kertaostoja. Ei tilausta eikä automaattista uusimista.
+Piilota mainosbannerit ja luo rajattomasti widgettejä. Kertaosto. Ei tilausta.
 
 Maksu tehdään Applen App Storen kautta ja veloitetaan Apple-tililtäsi, kun vahvistat oston.
 
@@ -77,4 +73,4 @@ Näitä ehtoja säätelevät Japanin lait rajoittamatta sovellettavien pakottavi
 
 Kehittäjä: Reo Morishige (森重 玲生)
 
-Sähköposti: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Sähköposti: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

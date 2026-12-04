@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent 使用条款"
+title: "Cutout Widget 使用条款"
 lang: "zh-Hans"
 text_direction: ltr
 permalink: /zh-Hans/terms/
 ---
 
-# Accent 使用条款
+# Cutout Widget 使用条款
 
 
-这些条款规定了使用由Reo Morishige（森重 玲生，“开发者”）提供的Accent（“应用程序”）的条件。请在使用该应用程序之前阅读它们。
+这些条款规定了使用由Reo Morishige（森重 玲生，“开发者”）提供的Cutout Widget（“应用程序”）的条件。请在使用该应用程序之前阅读它们。
 
-最后更新：2026年10月19日
+最后更新：2026年12月5日
 
 ## 1.特点及要求
 
-本应用提供照片导入与拍摄、裁剪与抠图、素材管理、照片与文字及手绘内容的组合设计、图片导出和小组件显示功能。照片抠图和作品保存均在设备上完成。
+把照片里的主体抠成贴纸，放进主屏幕小组件。选一张贴纸，即可获得三种不同的布局、配色和背景图案。
 
 该应用程序需要运行 iOS / iPadOS 26.0 或更高版本的 iPhone 或 iPad。小部件的放置、外观和刷新时间取决于设备和操作系统。该应用程序不保证每张照片都能完全按照预期剪切或显示。
 
@@ -31,13 +31,9 @@ permalink: /zh-Hans/terms/
 
 ## 4. App内购买
 
-去除广告和整体搭配是独立的一次性购买项目。含适用税费的价格会在购买前显示。未购买去除广告时，免费功能会显示横幅广告。
+含适用税费的价格会在购买前显示。未购买去除广告时，免费功能会显示横幅广告。 免费版最多可以创建5个小组件。
 
-为整个主屏幕制作搭配的壁纸和小组件。去除广告需单独购买。
-
-隐藏Accent中的横幅广告。整体搭配需单独购买。
-
-两项均为永久有效的一次性购买，无订阅或自动续费。
+隐藏横幅广告，创建不限数量的小组件。 一次性购买，无订阅。
 
 通过Apple的App Store付款，确认购买时将向您的Apple账户收取费用。
 
@@ -77,4 +73,4 @@ Apple确认购买后即可使用付费功能。使用同一Apple账户可在其�
 
 开发者：Reo Morishige(森重 玲生)
 
-电子邮件：[leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+电子邮件：[leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

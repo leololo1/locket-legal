@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Ayuda e información legal"
+title: "Cutout Widget — Ayuda e información legal"
 lang: "es-ES"
 text_direction: ltr
 permalink: /es-ES/
 ---
 
-# Accent — Ayuda e información legal
+# Cutout Widget — Ayuda e información legal
 
-Cree widgets para la pantalla de inicio y la pantalla de bloqueo a partir de recortes de fotos y texto, directamente en su dispositivo.
+Recorta objetos de tus fotos y conviértelos en pegatinas para los widgets de inicio. Elige una pegatina y obtén tres propuestas de composición, color y fondo.
 
 - [Condiciones de uso](terms/)
 
@@ -16,4 +16,4 @@ Cree widgets para la pantalla de inicio y la pantalla de bloqueo a partir de rec
 
 Para ver la divulgación bajo la Ley de Japón sobre Transacciones Comerciales Especificadas, abra **Configuración → Ayuda e información legal → Información sobre transacciones comerciales** en la aplicación.
 
-Contacto: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contacto: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

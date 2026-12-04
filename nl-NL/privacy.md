@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Privacybeleid van Accent"
+title: "Privacybeleid van Cutout Widget"
 lang: "nl-NL"
 text_direction: ltr
 permalink: /nl-NL/privacy/
 ---
 
-# Privacybeleid van Accent
+# Privacybeleid van Cutout Widget
 
 
-Reo Morishige (森重 玲生, de "Ontwikkelaar") beschrijft hieronder hoe informatie wordt verwerkt in Accent (de "App").
+Reo Morishige (森重 玲生, de "Ontwikkelaar") beschrijft hieronder hoe informatie wordt verwerkt in Cutout Widget (de "App").
 
-Laatst bijgewerkt: 19 oktober 2026
+Laatst bijgewerkt: 2026-12-05
 
 ## 1. Overzicht
 
-De App maakt widgets van uitgeknipte fotomotieven, tekst en handgetekende illustraties. Foto's worden op uw apparaat verwerkt en ontwerpen worden daar opgeslagen. De App biedt geen accountregistratie of functie die foto's, materialen of ontwerpen naar een server van de Ontwikkelaar verstuurt.
+Knip onderwerpen uit je foto’s en maak stickers voor widgets op je beginscherm. Kies één sticker en krijg drie ontwerpen met verschillende indelingen, kleuren en patronen.
 
-Advertenties verwijderen en totale coördinatie zijn aparte eenmalige aankopen. Prijzen inclusief toepasselijke belastingen worden vóór aankoop getoond. Zonder advertentieverwijdering tonen gratis functies banneradvertenties.
+Foto's worden op uw apparaat verwerkt en ontwerpen worden daar opgeslagen. De App biedt geen accountregistratie of functie die foto's, materialen of ontwerpen naar een server van de Ontwikkelaar verstuurt.
 
 ## 2. Informatie die op uw apparaat wordt gebruikt
 
@@ -25,11 +25,7 @@ De app verwerkt de volgende informatie lokaal om zijn functies te kunnen bieden:
 
 - Foto's die u selecteert of maakt, en bijgesneden of uitgesneden afbeeldingen, om materiaal te maken, weer te geven en te bewerken.
 
-- Handgetekende illustraties en gegevens over tekenstreken, om tekeningen weer te geven, te bewerken en opnieuw te gebruiken.
-
 - Materiaal- en mapnamen, tekst en ontwerpinstellingen zoals positie, kleur en stijl, om materialen te beheren en ontwerpen te bewerken of opnieuw te openen.
-
-- Widgetafbeeldingen en instellingen om ontwerpen op het beginscherm en toegangsscherm weer te geven.
 
 - Apparaatbeweging, zoals kantelen, terwijl ondersteunde effecten worden weergegeven, om reflecties te variëren. Bewegingen worden niet opgeslagen als doorlopende geschiedenis of naar de ontwikkelaar verzonden.
 
@@ -47,6 +43,8 @@ Foto's worden geïmporteerd met behulp van de fotokiezer van het besturingssyste
 
 Machtigingen worden aangevraagd via het besturingssysteem en kunnen worden gewijzigd in de apparaatinstellingen. Het weigeren van toestemming kan ervoor zorgen dat de betreffende functie niet werkt.
 
+Leest je agenda om de afspraken van vandaag in je widget te tonen. Cutout Widget wijzigt geen afspraken en stuurt ze niet naar een server.
+
 ## 5. Externe verbindingen en diensten van derden
 
 Fotouitsneden worden op uw apparaat verwerkt. De App communiceert met de hieronder beschreven Google-diensten voor advertenties en toestemming. Er is geen aparte dienst voor gedragsanalyse geïntegreerd.
@@ -57,7 +55,7 @@ Diagnostiek van het besturingssysteem, apparaatback-ups en fotosynchronisatie wo
 
 ## 6. Google AdMob-advertenties en toestemming
 
-De App toont banneradvertenties met de Google Mobile Ads SDK en gebruikt de Google UMP SDK voor toestemming en privacykeuzes, afhankelijk van uw regio en omstandigheden. Advertenties verschijnen in de interface van de App; ze worden niet opgenomen in widgets op het beginscherm of toegangsscherm of in afbeeldingen die vanuit de App worden opgeslagen of gedeeld.
+De App toont banneradvertenties met de Google Mobile Ads SDK en gebruikt de Google UMP SDK voor toestemming en privacykeuzes, afhankelijk van uw regio en omstandigheden.
 
 Afhankelijk van de SDK-instellingen, uw toestemming en machtigingen voor het besturingssysteem, kan informatie zoals IP-adressen, apparaat- en app-informatie en -ID's, advertentievertoningen en -interacties en diagnostische gegevens naar Google worden verzonden. De geschatte locatie kan worden afgeleid uit een IP-adres. Deze informatie wordt gebruikt voor het leveren en meten van advertenties, fraudepreventie, serviceonderhoud en -verbetering, en toestemmingsbeheer. De app geeft geen foto's, uitgesneden materialen, tekst- of ontwerpinhoud of apparaatbewegingen door aan de advertentie-SDK.
 
@@ -73,7 +71,7 @@ Bij het starten vraagt de App UMP om een actuele toestemmingsstatus en toont zo 
 
 ## 7. In-app-aankopen
 
-Apple verwerkt betalingen. Accent gebruikt productcodes en de geverifieerde aankoopgeschiedenis op je apparaat om betaalde functies te activeren en aankopen te herstellen. De ontwikkelaar ontvangt geen creditcardnummer en stuurt de geschiedenis niet naar een eigen server. Advertenties verwijderen stopt nieuwe advertentieverzoeken, maar wist geen eerder verzonden informatie.
+Apple verwerkt betalingen. Cutout Widget gebruikt productcodes en de geverifieerde aankoopgeschiedenis op je apparaat om betaalde functies te activeren en aankopen te herstellen. De ontwikkelaar ontvangt geen creditcardnummer en stuurt de geschiedenis niet naar een eigen server. Advertenties verwijderen stopt nieuwe advertentieverzoeken, maar wist geen eerder verzonden informatie.
 
 ## 8. Afbeeldingen opslaan en delen
 
@@ -103,4 +101,4 @@ Dit beleid wordt bijgewerkt wanneer functies of informatieverwerking veranderen.
 
 Ontwikkelaar: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

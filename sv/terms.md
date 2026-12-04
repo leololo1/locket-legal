@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Användarvillkor"
+title: "Cutout Widget Användarvillkor"
 lang: "sv"
 text_direction: ltr
 permalink: /sv/terms/
 ---
 
-# Accent Användarvillkor
+# Cutout Widget Användarvillkor
 
 
-Dessa villkor anger villkoren för att använda Accent ("Appen"), tillhandahållen av Reo Morishige (森重 玲生, "Utvecklaren"). Läs dem innan du använder appen.
+Dessa villkor anger villkoren för att använda Cutout Widget ("Appen"), tillhandahållen av Reo Morishige (森重 玲生, "Utvecklaren"). Läs dem innan du använder appen.
 
-Senast uppdaterad: 19 oktober 2026
+Senast uppdaterad: 2026-12-05
 
 ## 1. Funktioner och krav
 
-Appen låter dig importera eller ta foton, beskära och klippa ut motiv, hantera material, komponera designer med foton, text och handritade teckningar, exportera bilder och visa widgetar. Fotoutklipp och sparade designer bearbetas och lagras på din enhet.
+Frilägg motiv från dina foton och skapa märken till widgetar på hemskärmen. Välj ett märke för att få tre förslag med olika layouter, färger och mönster.
 
 Appen kräver en iPhone eller iPad som kör iOS / iPadOS 26.0 eller senare. Widgetplacering, utseende och uppdateringstid beror på enheten och operativsystemet. Appen garanterar inte att varje bild kan klippas ut eller visas exakt som avsett.
 
@@ -31,13 +31,9 @@ Använd inte appen för att bryta mot tillämplig lag eller allmän ordning, gö
 
 ## 4. Köp inuti appen
 
-Annonsborttagning och helhetsdesign är separata engångsköp. Priser inklusive tillämpliga skatter visas före köpet. Gratisfunktioner visar bannerannonser om annonsborttagning inte köps.
+Priser inklusive tillämpliga skatter visas före köpet. Gratisfunktioner visar bannerannonser om annonsborttagning inte köps. Gratisversionen tillåter upp till 5 widgetar.
 
-Skapa matchande bakgrunder och widgetar för hela hemskärmen. Borttagning av annonser säljs separat.
-
-Dölj bannerannonser i Accent. Helhetsdesign säljs separat.
-
-Båda köpen är permanenta. Ingen prenumeration eller automatisk förnyelse.
+Dölj bannerannonser och skapa obegränsat antal widgetar. Engångsköp. Ingen prenumeration.
 
 Betalning sker via Apples App Store och debiteras ditt Apple-konto när du bekräftar köpet.
 
@@ -77,4 +73,4 @@ Dessa villkor styrs av japansk lag, utan att begränsa det skydd som du får av 
 
 Utvecklare: Reo Morishige (森重 玲生)
 
-E-post: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-post: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Suport & informații legale"
+title: "Cutout Widget — Suport & informații legale"
 lang: "ro"
 text_direction: ltr
 permalink: /ro/
 ---
 
-# Accent — Suport & informații legale
+# Cutout Widget — Suport & informații legale
 
-Creați widgeturi pentru ecranul principal și blocarea ecranului din decupaje foto și text, chiar pe dispozitivul dvs.
+Decupează elemente din fotografii și creează abțibilduri pentru widgeturile de pe ecranul principal. Un abțibild îți oferă trei propuneri de aranjare, culori și modele.
 
 - [Termeni de utilizare](terms/)
 
@@ -16,4 +16,4 @@ Creați widgeturi pentru ecranul principal și blocarea ecranului din decupaje f
 
 Pentru a vedea dezvăluirea conform Legii Japoniei privind tranzacțiile comerciale specificate, deschideți **Setări → Suport & informații legale → Dezvăluirea tranzacțiilor comerciale** în aplicație.
 
-Contact: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contact: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Gebruiksvoorwaarden van Accent"
+title: "Gebruiksvoorwaarden van Cutout Widget"
 lang: "nl-NL"
 text_direction: ltr
 permalink: /nl-NL/terms/
 ---
 
-# Gebruiksvoorwaarden van Accent
+# Gebruiksvoorwaarden van Cutout Widget
 
 
-Deze voorwaarden regelen het gebruik van Accent (de ‘App’), aangeboden door Reo Morishige (森重 玲生, de ‘Ontwikkelaar’). Lees ze voordat u de App gebruikt.
+Deze voorwaarden regelen het gebruik van Cutout Widget (de ‘App’), aangeboden door Reo Morishige (森重 玲生, de ‘Ontwikkelaar’). Lees ze voordat u de App gebruikt.
 
-Laatst bijgewerkt: 19 oktober 2026
+Laatst bijgewerkt: 2026-12-05
 
 ## 1. Kenmerken en vereisten
 
-Met de App kunt u foto's importeren of maken, bijsnijden en motieven uitknippen, materialen beheren, ontwerpen samenstellen met foto's, tekst en handgetekende illustraties, afbeeldingen exporteren en widgets weergeven. Uitgeknipte motieven en opgeslagen ontwerpen worden op uw apparaat verwerkt en opgeslagen.
+Knip onderwerpen uit je foto’s en maak stickers voor widgets op je beginscherm. Kies één sticker en krijg drie ontwerpen met verschillende indelingen, kleuren en patronen.
 
 Voor de app is een iPhone of iPad met iOS / iPadOS 26.0 of hoger vereist. De plaatsing, het uiterlijk en de vernieuwingstijd van de widgets zijn afhankelijk van het apparaat en het besturingssysteem. De App garandeert niet dat elke foto precies zo kan worden uitgesneden of weergegeven als bedoeld.
 
@@ -31,13 +31,9 @@ Gebruik de App niet in strijd met de toepasselijke wetgeving of de openbare orde
 
 ## 4. In-app-aankopen
 
-Advertenties verwijderen en totale coördinatie zijn aparte eenmalige aankopen. Prijzen inclusief toepasselijke belastingen worden vóór aankoop getoond. Zonder advertentieverwijdering tonen gratis functies banneradvertenties.
+Prijzen inclusief toepasselijke belastingen worden vóór aankoop getoond. Zonder advertentieverwijdering tonen gratis functies banneradvertenties. Met de gratis versie kun je tot 5 widgets maken.
 
-Maak bijpassende achtergronden en widgets voor je hele beginscherm. Advertenties verwijderen is apart verkrijgbaar.
-
-Verberg banneradvertenties in Accent. Totale coördinatie is apart verkrijgbaar.
-
-Beide aankopen zijn permanent. Geen abonnement of automatische verlenging.
+Verberg banneradvertenties en maak onbeperkt widgets. Eenmalige aankoop. Geen abonnement.
 
 Betaling verloopt via de App Store van Apple. Je Apple Account wordt belast zodra je de aankoop bevestigt.
 
@@ -77,4 +73,4 @@ Op deze voorwaarden is de Japanse wet van toepassing, zonder de bescherming te b
 
 Ontwikkelaar: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

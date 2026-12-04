@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Uvjeti korištenja aplikacije Accent"
+title: "Uvjeti korištenja aplikacije Cutout Widget"
 lang: "hr"
 text_direction: ltr
 permalink: /hr/terms/
 ---
 
-# Uvjeti korištenja aplikacije Accent
+# Uvjeti korištenja aplikacije Cutout Widget
 
 
-Ovi uvjeti uređuju korištenje aplikacije Accent („Aplikacija”), koju pruža Reo Morishige (森重 玲生, „Razvojni programer”). Pročitajte ih prije korištenja aplikacije.
+Ovi uvjeti uređuju korištenje aplikacije Cutout Widget („Aplikacija”), koju pruža Reo Morishige (森重 玲生, „Razvojni programer”). Pročitajte ih prije korištenja aplikacije.
 
-Zadnje ažuriranje: 19. listopada 2026.
+Zadnje ažuriranje: 2026-12-05
 
 ## 1. Značajke i zahtjevi
 
-Aplikacija vam omogućuje uvoz ili snimanje fotografija, obrezivanje i izrezivanje objekata, upravljanje materijalima, sastavljanje dizajna s fotografijama, tekstom i rukom pisanim crtežima, izvoz slika i prikaz widgeta. Izrezi fotografija i spremljeni dizajni obrađuju se i pohranjuju na vašem uređaju.
+Izrežite motive s fotografija i napravite naljepnice za widgete na početnom zaslonu. Jedna naljepnica daje tri prijedloga s različitim rasporedom, bojama i uzorcima.
 
 Aplikacija zahtijeva iPhone ili iPad koji pokreće iOS / iPadOS 26.0 ili noviji. Položaj widgeta, izgled i vrijeme osvježavanja ovise o uređaju i operativnom sustavu. Aplikacija ne jamči da se svaka fotografija može izrezati ili prikazati točno onako kako je predviđeno.
 
@@ -31,13 +31,9 @@ Nemojte koristiti Aplikaciju u suprotnosti s primjenjivim zakonom ili javnim red
 
 ## 4. Kupnje u aplikaciji
 
-Uklanjanje oglasa i cjelovito uređenje zasebne su jednokratne kupnje. Cijene s primjenjivim porezima prikazuju se prije kupnje. Bez uklanjanja oglasa besplatne značajke prikazuju natpisne oglase.
+Cijene s primjenjivim porezima prikazuju se prije kupnje. Bez uklanjanja oglasa besplatne značajke prikazuju natpisne oglase. Besplatna verzija omogućuje do 5 widgeta.
 
-Izradite usklađene pozadine i widgete za cijeli početni zaslon. Uklanjanje oglasa prodaje se zasebno.
-
-Sakrijte natpisne oglase u Accentu. Cjelovito uređenje prodaje se zasebno.
-
-Obje su kupnje trajne. Bez pretplate i automatske obnove.
+Sakrijte natpisne oglase i stvarajte neograničen broj widgeta. Jednokratna kupnja. Bez pretplate.
 
 Plaćanje se odvija putem Appleova App Storea i naplaćuje se s vašeg Apple računa kada potvrdite kupnju.
 
@@ -77,4 +73,4 @@ Ovi uvjeti regulirani su japanskim zakonom, bez ograničenja zaštite koju vam p
 
 Programer: Reo Morishige (森重 玲生)
 
-E-pošta: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-pošta: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

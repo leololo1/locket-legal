@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent Nutzungsbedingungen"
+title: "Cutout Widget Nutzungsbedingungen"
 lang: "de-DE"
 text_direction: ltr
 permalink: /de-DE/terms/
 ---
 
-# Accent Nutzungsbedingungen
+# Cutout Widget Nutzungsbedingungen
 
 
-Diese Bedingungen regeln die Nutzung von Accent (der „App“), bereitgestellt von Reo Morishige (森重 玲生, der „Entwickler“). Bitte lies sie vor der Nutzung der App.
+Diese Bedingungen regeln die Nutzung von Cutout Widget (der „App“), bereitgestellt von Reo Morishige (森重 玲生, der „Entwickler“). Bitte lies sie vor der Nutzung der App.
 
-Zuletzt aktualisiert: 19. Oktober 2026
+Zuletzt aktualisiert: 2026-12-05
 
 ## 1. Funktionen und Voraussetzungen
 
-Mit der App kannst du Fotos importieren oder aufnehmen, zuschneiden und Motive freistellen, Materialien verwalten, Designs aus Fotos, Text und handschriftlichen Zeichnungen erstellen, Bilder exportieren und Widgets anzeigen. Freigestellte Fotos und gespeicherte Designs werden auf deinem Gerät verarbeitet und gespeichert.
+Stelle Motive aus deinen Fotos frei und gestalte Sticker für Widgets auf dem Home-Bildschirm. Ein Sticker liefert drei Vorschläge mit eigenem Layout, Farben und Mustern.
 
 Die App erfordert ein iPhone oder iPad mit iOS / iPadOS 26.0 oder neuer. Platzierung, Erscheinungsbild und Aktualisierungszeitpunkt von Widgets hängen vom Gerät und Betriebssystem ab. Die App garantiert nicht, dass jedes Foto genau wie gewünscht freigestellt oder angezeigt werden kann.
 
@@ -31,13 +31,9 @@ Verwende die App nicht entgegen geltendem Recht oder der öffentlichen Ordnung, 
 
 ## 4. In-App-Käufe
 
-Werbeentfernung und Gesamtgestaltung sind separate Einmalkäufe. Preise einschließlich anfallender Steuern werden vor dem Kauf angezeigt. Ohne Werbeentfernung zeigen kostenlose Funktionen Bannerwerbung.
+Preise einschließlich anfallender Steuern werden vor dem Kauf angezeigt. Ohne Werbeentfernung zeigen kostenlose Funktionen Bannerwerbung. In der kostenlosen Version sind bis zu 5 Widgets möglich.
 
-Gestalte passende Hintergrundbilder und Widgets für deinen gesamten Home-Bildschirm. Werbeentfernung separat erhältlich.
-
-Blende Bannerwerbung in Accent aus. Die Gesamtgestaltung ist separat erhältlich.
-
-Beide Käufe sind dauerhaft. Kein Abonnement und keine automatische Verlängerung.
+Blende Bannerwerbung aus und erstelle unbegrenzt Widgets. Einmalkauf. Kein Abonnement.
 
 Die Zahlung erfolgt über Apples App Store. Dein Apple Account wird bei der Kaufbestätigung belastet.
 
@@ -77,4 +73,4 @@ Für diese Bedingungen gilt japanisches Recht, ohne den Schutz durch anwendbare 
 
 Entwickler: Reo Morishige (森重 玲生)
 
-E-Mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-Mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

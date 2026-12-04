@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Podrška i pravne informacije"
+title: "Cutout Widget — Podrška i pravne informacije"
 lang: "hr"
 text_direction: ltr
 permalink: /hr/
 ---
 
-# Accent — Podrška i pravne informacije
+# Cutout Widget — Podrška i pravne informacije
 
-Izradite widgete za početni i zaključani zaslon od izrezanih fotografija i teksta, izravno na svom uređaju.
+Izrežite motive s fotografija i napravite naljepnice za widgete na početnom zaslonu. Jedna naljepnica daje tri prijedloga s različitim rasporedom, bojama i uzorcima.
 
 - [Uvjeti korištenja](terms/)
 
@@ -16,4 +16,4 @@ Izradite widgete za početni i zaključani zaslon od izrezanih fotografija i tek
 
 Za prikaz podataka propisanih japanskim Zakonom o određenim komercijalnim transakcijama otvorite **Postavke → Podrška i pravna pitanja → Objava komercijalne transakcije** u aplikaciji.
 
-Kontakt: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Kontakt: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

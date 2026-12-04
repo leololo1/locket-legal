@@ -1,31 +1,29 @@
 ---
 layout: default
-title: Privacy Policy | Accent
+title: Privacy Policy | Cutout Widget
 lang: "en"
 permalink: /en/privacy/
 ---
 
-# Accent Privacy Policy
+# Cutout Widget Privacy Policy
 
 
-Reo Morishige (森重 玲生, the "Developer") describes below how information is handled in Accent (the "App").
+Reo Morishige (森重 玲生, the "Developer") describes below how information is handled in Cutout Widget (the "App").
 
-Last updated: October 19, 2026
+Last updated: 2026-12-05
 
 ## 1. Overview
 
-The App creates widgets from photo cutouts, text, and handwritten drawings. Photos are processed and designs are stored on your device. The App has no account registration feature or feature that sends photos, materials, or designs to a server operated by the Developer.
+Cutout Widget turns photo cutouts into Home Screen widgets. Choose a photo sticker to get three designs with different layouts, colors, and background patterns.
 
-Remove Ads and Total Coordination are separate one-time purchases. Prices including applicable taxes are shown before purchase. Free features display banner ads unless Remove Ads is purchased.
+Photos are processed and designs are stored on your device. The App has no account registration feature or feature that sends photos, materials, or designs to a server operated by the Developer.
 
 ## 2. Information used on your device
 
 The App handles the following information locally to provide its features:
 
 - Photos you select or take, and cropped or cutout images, to create, display, and edit materials.
-- Handwritten drawings and stroke data, to display, edit, and reuse drawings.
 - Material and folder names, text, and design settings such as position, color, and style, to manage materials and edit or reopen designs.
-- Widget images and settings, to display designs on home and lock screens.
 - Device motion, such as tilt, while displaying supported effects, to vary reflections. Motion is not saved as an ongoing history or sent to the Developer.
 
 The Developer cannot view or obtain the photos, materials, or designs stored in the App on your device.
@@ -42,6 +40,8 @@ Photos are imported using the operating system's photo picker; the App processes
 
 Permissions are requested through the operating system and can be changed in device settings. Denying permission may prevent the relevant feature from working.
 
+Reads your calendar to show today’s events in your widget. Cutout Widget does not edit or upload events.
+
 ## 5. External connections and third-party services
 
 Photo cutouts are processed on your device. The App communicates with the Google services described below for ads and consent. No separate behavioral analytics service is integrated.
@@ -52,7 +52,7 @@ Operating system diagnostics, device backups, and photo synchronization are hand
 
 ## 6. Google AdMob ads and consent
 
-The App displays banner ads using the Google Mobile Ads SDK and uses the Google UMP SDK for consent and privacy choices depending on your region and circumstances. Ads appear within the App's interface; they are not included in home screen or lock screen widgets, or images saved or shared from the App.
+The App displays banner ads using the Google Mobile Ads SDK and uses the Google UMP SDK for consent and privacy choices depending on your region and circumstances. Ads appear in the app interface. Widgets and exported designs contain no ads.
 
 Depending on SDK settings, your consent, and operating system permissions, information such as IP addresses, device and app information and identifiers, ad impressions and interactions, and diagnostics may be sent to Google. Approximate location may be inferred from an IP address. This information is used for advertising delivery and measurement, fraud prevention, service maintenance and improvement, and consent management. The App does not pass photos, cutout materials, text or design contents, or device motion to the advertising SDK.
 
@@ -66,7 +66,7 @@ At launch, the App requests an updated consent status from UMP and displays a co
 
 ## 7. Purchases
 
-Apple handles payments. Accent uses product identifiers and verified purchase history to unlock paid features and restore purchases on your device. The developer does not receive your credit card number or send purchase history to a developer-operated server. Removing ads stops new ad requests, but does not delete information already sent to advertising services.
+Apple handles payments. Cutout Widget uses product identifiers and verified purchase history to unlock paid features and restore purchases on your device. The developer does not receive your credit card number or send purchase history to a developer-operated server. Removing ads stops new ad requests, but does not delete information already sent to advertising services.
 
 ## 8. Saving and sharing images
 
@@ -96,6 +96,6 @@ This policy will be updated when features or information handling change. Signif
 
 Developer: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)
 
 [日本語](../../privacy/) · [Terms of Use](../terms/) · [Support & Legal](../)

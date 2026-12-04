@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — 支持与法律信息"
+title: "Cutout Widget — 支持与法律信息"
 lang: "zh-Hans"
 text_direction: ltr
 permalink: /zh-Hans/
 ---
 
-# Accent — 支持与法律信息
+# Cutout Widget — 支持与法律信息
 
-直接在您的设备上从照片剪切和文本创建主屏幕和锁定屏幕小部件。
+把照片里的主体抠成贴纸，放进主屏幕小组件。选一张贴纸，即可获得三种不同的布局、配色和背景图案。
 
 - [使用条款](terms/)
 
@@ -16,4 +16,4 @@ permalink: /zh-Hans/
 
 要查看日本《特定商业交易法》要求披露的信息，请在应用内打开 **设置 → 支持与法律信息 → 商业交易披露**。
 
-联系人：[leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+联系人：[leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

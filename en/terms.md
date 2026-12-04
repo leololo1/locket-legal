@@ -1,20 +1,20 @@
 ---
 layout: default
-title: Terms of Use | Accent
+title: Terms of Use | Cutout Widget
 lang: "en"
 permalink: /en/terms/
 ---
 
-# Accent Terms of Use
+# Cutout Widget Terms of Use
 
 
-These terms set out the conditions for using Accent (the "App"), provided by Reo Morishige (森重 玲生, the "Developer"). Please read them before using the App.
+These terms set out the conditions for using Cutout Widget (the "App"), provided by Reo Morishige (森重 玲生, the "Developer"). Please read them before using the App.
 
-Last updated: October 19, 2026
+Last updated: 2026-12-05
 
 ## 1. Features and requirements
 
-The App lets you import or take photos, crop and cut out subjects, manage materials, compose designs with photos, text, and handwritten drawings, export images, and display widgets. Photo cutouts and saved designs are processed and stored on your device.
+Cutout Widget turns photo cutouts into Home Screen widgets. Choose a photo sticker to get three designs with different layouts, colors, and background patterns.
 
 The App requires an iPhone or iPad running iOS / iPadOS 26.0 or later. Widget placement, appearance, and refresh timing depend on the device and operating system. The App does not guarantee that every photo can be cut out or displayed exactly as intended.
 
@@ -30,13 +30,9 @@ Do not use the App in violation of applicable law or public order, infringe thir
 
 ## 4. Purchases
 
-Remove Ads and Total Coordination are separate one-time purchases. Prices including applicable taxes are shown before purchase. Free features display banner ads unless Remove Ads is purchased.
+Prices including applicable taxes are shown before purchase. Free features display banner ads unless Remove Ads is purchased. The free version allows up to 5 widgets.
 
-Create matching wallpapers and widgets for your whole Home Screen. Ad removal is sold separately.
-
-Hide banner ads throughout Accent. Total Coordination is sold separately.
-
-Both purchases are non-consumable. There is no subscription or automatic renewal.
+Hide banner ads and create unlimited widgets. One-time purchase. No subscription.
 
 Payment is made through Apple’s App Store and charged to your Apple Account when you confirm the purchase.
 
@@ -76,6 +72,6 @@ These terms are governed by Japanese law, without limiting protections afforded 
 
 Developer: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)
 
 [日本語](../../terms/) · [Support & Legal](../)

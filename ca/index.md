@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — Suport i informació legal"
+title: "Cutout Widget — Suport i informació legal"
 lang: "ca"
 text_direction: ltr
 permalink: /ca/
 ---
 
-# Accent — Suport i informació legal
+# Cutout Widget — Suport i informació legal
 
-Creeu ginys per a la pantalla d'inici i la pantalla de bloqueig a partir de retalls de fotos i text, directament al dispositiu.
+Retalla les teves fotos i crea adhesius per als ginys de la pantalla d’inici. Tria un adhesiu i obtén tres propostes amb composicions, colors i motius diferents.
 
 - [Condicions d'ús](terms/)
 
@@ -16,4 +16,4 @@ Creeu ginys per a la pantalla d'inici i la pantalla de bloqueig a partir de reta
 
 Per consultar les dades exigides per la Llei japonesa sobre determinades transaccions comercials, obriu **Configuració → Suport i legal → Divulgació de transaccions comercials** a l'aplicació.
 
-Contacte: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Contacte: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

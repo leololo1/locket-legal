@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Accent — Termos de Uso"
+title: "Cutout Widget — Termos de Uso"
 lang: "pt-BR"
 text_direction: ltr
 permalink: /pt-BR/terms/
 ---
 
-# Accent — Termos de Uso
+# Cutout Widget — Termos de Uso
 
 
-Estes termos estabelecem as condições de uso do Accent (o "Aplicativo"), fornecido por Reo Morishige (森重 玲生, o "Desenvolvedor"). Por favor, leia-os antes de usar o aplicativo.
+Estes termos estabelecem as condições de uso do Cutout Widget (o "Aplicativo"), fornecido por Reo Morishige (森重 玲生, o "Desenvolvedor"). Por favor, leia-os antes de usar o aplicativo.
 
-Última atualização: 19 de outubro de 2026
+Última atualização: 2026-12-05
 
 ## 1. Recursos e requisitos
 
-O aplicativo permite importar ou tirar fotos, recortar fotos e separar os sujeitos do fundo, gerenciar materiais, criar designs com fotos, texto e desenhos feitos à mão, exportar imagens e exibir widgets. Recortes de fotos e designs salvos são processados e armazenados no seu dispositivo.
+Recorte elementos das suas fotos para criar adesivos para widgets da Tela de Início. Escolha um adesivo e receba três sugestões com layouts, cores e padrões diferentes.
 
 O aplicativo requer um iPhone ou iPad executando iOS / iPadOS 26.0 ou posterior. O posicionamento, a aparência e o tempo de atualização do widget dependem do dispositivo e do sistema operacional. O aplicativo não garante que todas as fotos possam ser recortadas ou exibidas exatamente como pretendido.
 
@@ -31,13 +31,9 @@ Não use o aplicativo para violar a lei aplicável ou a ordem pública, infringi
 
 ## 4. Compras no app
 
-A remoção de anúncios e a coordenação total são compras únicas separadas. Os preços com impostos aplicáveis são exibidos antes da compra. As funções gratuitas mostram banners se a remoção de anúncios não for comprada.
+Os preços com impostos aplicáveis são exibidos antes da compra. As funções gratuitas mostram banners se a remoção de anúncios não for comprada. A versão gratuita permite criar até 5 widgets.
 
-Crie papéis de parede e widgets combinando para toda a tela de início. A remoção de anúncios é vendida separadamente.
-
-Oculte os banners de anúncios no Accent. A coordenação total é vendida separadamente.
-
-Ambas são compras permanentes, sem assinatura nem renovação automática.
+Oculte os banners e crie widgets sem limite. Compra única. Sem assinatura.
 
 O pagamento é feito pela App Store da Apple e cobrado da sua Conta Apple ao confirmar a compra.
 
@@ -77,4 +73,4 @@ Estes termos são regidos pela lei japonesa, sem limitar as proteções concedid
 
 Desenvolvedor: Reo Morishige (森重 玲生)
 
-E-mail: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+E-mail: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

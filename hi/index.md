@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Accent — सहायता और कानूनी जानकारी"
+title: "Cutout Widget — सहायता और कानूनी जानकारी"
 lang: "hi"
 text_direction: ltr
 permalink: /hi/
 ---
 
-# Accent — सहायता और कानूनी जानकारी
+# Cutout Widget — सहायता और कानूनी जानकारी
 
-सीधे अपने डिवाइस पर फोटो कटआउट और टेक्स्ट से होम स्क्रीन और लॉक स्क्रीन विजेट बनाएं।
+फ़ोटो से मनपसंद चीज़ काटकर होम स्क्रीन विजेट के लिए स्टिकर बनाएँ। एक स्टिकर चुनें और अलग लेआउट, रंग और पैटर्न वाले तीन डिज़ाइन पाएँ।
 
 - [उपयोग की शर्तें](terms/)
 
@@ -16,4 +16,4 @@ permalink: /hi/
 
 जापान के निर्दिष्ट वाणिज्यिक लेनदेन संबंधी अधिनियम के तहत दी गई जानकारी देखने के लिए, ऐप में **सेटिंग्स → सहायता और कानूनी जानकारी → वाणिज्यिक लेनदेन खुलासा** खोलें।
 
-संपर्क: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+संपर्क: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)

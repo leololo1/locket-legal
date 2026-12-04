@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Accent Kebijakan Privasi"
+title: "Cutout Widget Kebijakan Privasi"
 lang: "id"
 text_direction: ltr
 permalink: /id/privacy/
 ---
 
-# Accent Kebijakan Privasi
+# Cutout Widget Kebijakan Privasi
 
 
-Reo Morishige (森重 玲生, "Pengembang") menjelaskan di bawah ini bagaimana informasi ditangani di Accent ("Aplikasi").
+Reo Morishige (森重 玲生, "Pengembang") menjelaskan di bawah ini bagaimana informasi ditangani di Cutout Widget ("Aplikasi").
 
-Terakhir diperbarui: 19 Oktober 2026
+Terakhir diperbarui: 2026-12-05
 
 ## 1. Ikhtisar
 
-Aplikasi ini membuat widget dari potongan foto, teks, dan gambar tulisan tangan. Foto diproses dan desain disimpan di perangkat Anda. Aplikasi tidak memiliki fitur pendaftaran akun atau fitur yang mengirimkan foto, materi, atau desain ke server yang dioperasikan oleh Pengembang.
+Potong subjek dari foto untuk membuat stiker bagi widget Layar Utama. Pilih satu stiker dan dapatkan tiga desain dengan tata letak, warna, dan pola berbeda.
 
-Hapus Iklan dan Koordinasi Total merupakan pembelian sekali bayar yang terpisah. Harga termasuk pajak yang berlaku ditampilkan sebelum pembelian. Fitur gratis menampilkan iklan banner jika Hapus Iklan tidak dibeli.
+Foto diproses dan desain disimpan di perangkat Anda. Aplikasi tidak memiliki fitur pendaftaran akun atau fitur yang mengirimkan foto, materi, atau desain ke server yang dioperasikan oleh Pengembang.
 
 ## 2. Informasi yang digunakan pada perangkat Anda
 
@@ -25,11 +25,7 @@ Aplikasi menangani informasi berikut secara lokal untuk menyediakan fitur-fiturn
 
 - Foto yang Anda pilih atau ambil, serta gambar yang dipangkas atau dipisahkan dari latar belakang, untuk membuat, menampilkan, dan mengedit materi.
 
-- Gambar tulisan tangan dan data guratan, untuk menampilkan, mengedit, dan menggunakan kembali gambar.
-
 - Nama material dan folder, teks, dan pengaturan desain seperti posisi, warna, dan gaya, untuk mengelola material dan mengedit atau membuka kembali desain.
-
-- Gambar dan pengaturan widget, untuk menampilkan desain di Layar Beranda dan Layar Kunci.
 
 - Gerakan perangkat, seperti miring, saat menampilkan efek yang didukung, untuk memvariasikan pantulan. Gerakan tidak disimpan sebagai riwayat berkelanjutan atau dikirim ke Pengembang.
 
@@ -47,6 +43,8 @@ Foto diimpor menggunakan pemilih foto sistem operasi; Aplikasi memproses foto ya
 
 Izin diminta melalui sistem operasi dan dapat diubah dalam pengaturan perangkat. Menolak izin dapat mencegah fitur yang relevan berfungsi.
 
+Membaca kalender untuk menampilkan acara hari ini di widget. Cutout Widget tidak mengubah atau mengunggah acara ke server.
+
 ## 5. Koneksi eksternal dan layanan pihak ketiga
 
 Potongan foto diproses di perangkat Anda. Aplikasi berkomunikasi dengan layanan Google yang dijelaskan di bawah untuk iklan dan persetujuan. Tidak ada layanan analisis perilaku terpisah yang terintegrasi.
@@ -57,7 +55,7 @@ Diagnostik sistem operasi, pencadangan perangkat, dan sinkronisasi foto ditangan
 
 ## 6. Iklan dan persetujuan Google AdMob
 
-Aplikasi menampilkan iklan banner menggunakan Google Mobile Ads SDK dan menggunakan Google UMP SDK untuk persetujuan dan pilihan privasi sesuai wilayah dan keadaan Anda. Iklan muncul dalam antarmuka aplikasi; iklan tidak disertakan dalam widget Layar Beranda atau Layar Kunci, maupun gambar yang disimpan atau dibagikan dari aplikasi.
+Aplikasi menampilkan iklan banner menggunakan Google Mobile Ads SDK dan menggunakan Google UMP SDK untuk persetujuan dan pilihan privasi sesuai wilayah dan keadaan Anda.
 
 Bergantung pada setelan SDK, persetujuan Anda, dan izin sistem operasi, informasi seperti alamat IP, informasi dan pengidentifikasi perangkat dan aplikasi, tayangan dan interaksi iklan, serta diagnostik dapat dikirim ke Google. Perkiraan lokasi dapat disimpulkan dari alamat IP. Informasi ini digunakan untuk penayangan dan pengukuran iklan, pencegahan penipuan, pemeliharaan dan peningkatan layanan, serta pengelolaan persetujuan. Aplikasi tidak meneruskan foto, materi potongan, konten teks atau desain, atau gerakan perangkat ke SDK periklanan.
 
@@ -73,7 +71,7 @@ Saat peluncuran, Aplikasi meminta status persetujuan yang diperbarui dari UMP da
 
 ## 7. Pembelian Dalam App
 
-Apple memproses pembayaran. Accent menggunakan ID produk dan riwayat pembelian terverifikasi di perangkat untuk membuka fitur berbayar dan memulihkan pembelian. Pengembang tidak menerima nomor kartu atau mengirim riwayat ke server sendiri. Penghapusan iklan menghentikan permintaan iklan baru, tetapi tidak menghapus informasi yang sudah dikirim.
+Apple memproses pembayaran. Cutout Widget menggunakan ID produk dan riwayat pembelian terverifikasi di perangkat untuk membuka fitur berbayar dan memulihkan pembelian. Pengembang tidak menerima nomor kartu atau mengirim riwayat ke server sendiri. Penghapusan iklan menghentikan permintaan iklan baru, tetapi tidak menghapus informasi yang sudah dikirim.
 
 ## 8. Menyimpan dan berbagi gambar
 
@@ -103,4 +101,4 @@ Kebijakan ini akan diperbarui ketika fitur atau penanganan informasi berubah. Pe
 
 Pengembang: Reo Morishige (森重 玲生)
 
-Email: [leo.indieappworks+locket@gmail.com](mailto:leo.indieappworks+locket@gmail.com)
+Email: [leo.indieappworks+cutoutwidget@gmail.com](mailto:leo.indieappworks+cutoutwidget@gmail.com)
